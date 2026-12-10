@@ -1,0 +1,34 @@
+{
+  "name": "ricksvi-3d-shorts",
+  "version": "2.0.0",
+  "private": true,
+  "description": "RicksVi: Rick's Clips-style vertical 2D-in-3D comedy animated shorts pipeline (720x1280, 30fps CFR) starring our unique 10-character animal cast inside detailed realistically lit Three.js PBR 3D worlds with Remotion.",
+  "scripts": {
+    "build:cast": "python3 scripts/build_cast_rigs.py",
+    "typecheck": "tsc --noEmit",
+    "bundle": "node scripts/render.mjs bundle --rebundle",
+    "stills:verify": "node scripts/render.mjs verify-stills --rebundle",
+    "timeline:fryscraper": "node scripts/export_timeline.mjs --story src/scenes/fryscraperStory.ts --out out/fryscraper/timeline.json",
+    "audio:fryscraper": "python3 audio/mix.py --timeline out/fryscraper/timeline.json --out out/fryscraper/mix.wav",
+    "render:fryscraper": "node scripts/render.mjs render-shots --comp FryscraperShort --timeline out/fryscraper/timeline.json --audio out/fryscraper/mix.wav --out out/fryscraper/fryscraper-720p.mp4",
+    "qa:fryscraper": "python3 scripts/short_qa.py out/fryscraper/fryscraper-720p.mp4 out/fryscraper/qa out/fryscraper/shots_qa.json"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "@remotion/three": "4.0.545",
+    "postprocessing": "6.39.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.545",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.8.3"
+  }
+}
