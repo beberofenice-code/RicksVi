@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 780" width="380" height="780"><g><defs>
+    <radialGradient id="hamish-front-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#ffbaaa"/><stop offset="0.7" stop-color="#e8a090"/><stop offset="1" stop-color="#c07868"/></radialGradient>
+    <radialGradient id="hamish-front-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#ffdfd4"/><stop offset="1" stop-color="#dcbbb0"/></radialGradient>
+    <linearGradient id="hamish-front-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#517d4c"/><stop offset="1" stop-color="#2a4a26"/></linearGradient>
+    <linearGradient id="hamish-front-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6c6c5c"/><stop offset="1" stop-color="#404030"/></linearGradient>
+    <linearGradient id="hamish-front-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="hamish-front-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="hamish-front-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#5a2d28" flood-opacity="0.32"/></filter>
+    <filter id="hamish-front-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#5a2d28" flood-opacity="0.3"/></filter>
+    <filter id="hamish-front-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="207.79610194902554" ry="14" fill="#5a2d28" opacity="0.25" filter="url(#hamish-front-blur)"/><path d="M236,578.8689655172413 c-10,-16 -28,-10 -22,6 c6,16 24,6 14,-6 c-6,-8 -16,0 -8,6" stroke="#e8a090" stroke-width="9" fill="none" stroke-linecap="round" filter="url(#hamish-front-bsh2)"/></g><g class="layer" data-depth="2"><path d="M107.82608695652172,574.8689655172413 h60.44977511244379 v117.13103448275862 h-60.44977511244379Z" fill="url(#hamish-front-pants)" filter="url(#hamish-front-bsh2)"/><path d="M122.05097451274361,692 h32 v12 q0,8 -8,8 h-16 q-8,0 -8,-8Z" fill="#6e413c" filter="url(#hamish-front-bsh2)"/><path d="M138.0509745127436,692 v18" stroke="#461914" stroke-width="2"/><path d="M211.7241379310345,574.8689655172413 h60.44977511244379 v117.13103448275862 h-60.44977511244379Z" fill="url(#hamish-front-pants)" filter="url(#hamish-front-bsh2)"/><path d="M225.9490254872564,692 h32 v12 q0,8 -8,8 h-16 q-8,0 -8,-8Z" fill="#6e413c" filter="url(#hamish-front-bsh2)"/><path d="M241.9490254872564,692 v18" stroke="#461914" stroke-width="2"/></g><g class="layer" data-depth="3"><path d="M97.43628185907046,362.41379310344826 C41.99061469265368,476.6413793103448 51.482929160419786,570.8689655172413 86.04722638680659,590.8689655172413 L293.9527736131934,590.8689655172413 C328.51707083958024,570.8689655172413 338.0093853073463,476.6413793103448 282.56371814092955,362.41379310344826Z" fill="url(#hamish-front-shirt)" filter="url(#hamish-front-bsh)"/><path d="M148.3463268365817,362.41379310344826 L138.0236131934033,594.8689655172413 M231.6536731634183,362.41379310344826 L241.9763868065967,594.8689655172413" stroke="url(#hamish-front-cloth)" stroke-width="12"/><circle cx="138.0236131934033" cy="590.8689655172413" r="5" fill="#c9a24a"/><circle cx="241.9763868065967" cy="590.8689655172413" r="5" fill="#c9a24a"/><path d="M82.04722638680659,590.8689655172413 h215.90554722638683" stroke="#323222" stroke-width="8"/><path d="M97.43628185907046,362.41379310344826 C41.99061469265368,476.6413793103448 51.482929160419786,570.8689655172413 86.04722638680659,590.8689655172413 L293.9527736131934,590.8689655172413 C328.51707083958024,570.8689655172413 338.0093853073463,476.6413793103448 282.56371814092955,362.41379310344826Z" fill="url(#hamish-front-rimL)" opacity="0.5"/></g><g class="layer" data-depth="5"><g transform="translate(95.58500749625188,376.41379310344826) rotate(-7)" filter="url(#hamish-front-bsh2)">
+    <path d="M-22.215292353823088,0 h44.430584707646176 v185.76055172413794 q0,22.215292353823088 -22.215292353823088,22.215292353823088 q-22.215292353823088,0 -22.215292353823088,-22.215292353823088Z" fill="url(#hamish-front-shirt)"/>
+    <rect x="-22.215292353823088" y="169.76055172413794" width="44.430584707646176" height="10" fill="#e8a090"/>
+    <g transform="translate(0,195.76055172413794)"><ellipse rx="31.101409295352322" ry="35.544467766116945" fill="url(#hamish-front-bfur)"/><g fill="#feb6a6"><circle cx="-8" cy="22.215292353823088" r="4"/><circle cx="0" cy="26.658350824587703" r="4"/><circle cx="8" cy="22.215292353823088" r="4"/></g></g></g><g transform="translate(284.4149925037481,376.41379310344826) rotate(7)" filter="url(#hamish-front-bsh2)">
+    <path d="M-22.215292353823088,0 h44.430584707646176 v185.76055172413794 q0,22.215292353823088 -22.215292353823088,22.215292353823088 q-22.215292353823088,0 -22.215292353823088,-22.215292353823088Z" fill="url(#hamish-front-shirt)"/>
+    <rect x="-22.215292353823088" y="169.76055172413794" width="44.430584707646176" height="10" fill="#e8a090"/>
+    <g transform="translate(0,195.76055172413794)"><ellipse rx="31.101409295352322" ry="35.544467766116945" fill="url(#hamish-front-bfur)"/><g fill="#feb6a6"><circle cx="-8" cy="22.215292353823088" r="4"/><circle cx="0" cy="26.658350824587703" r="4"/><circle cx="8" cy="22.215292353823088" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(190,372.41379310344826) scale(0.9445277361319341,0.9445277361319341) translate(-200,-317)"><g transform="">
+  <defs>
+    <radialGradient id="hamish-front-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#ffbcac"/><stop offset="0.65" stop-color="#e8a090"/><stop offset="1" stop-color="#c27a6a"/>
+    </radialGradient>
+    <radialGradient id="hamish-front-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ffe1d6"/><stop offset="1" stop-color="#dab9ae"/>
+    </radialGradient>
+    <linearGradient id="hamish-front-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fab2a2"/><stop offset="1" stop-color="#ca8272"/>
+    </linearGradient>
+    <linearGradient id="hamish-front-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="hamish-front-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7b4a"/><stop offset="1" stop-color="#2a4a26"/>
+    </linearGradient>
+    <radialGradient id="hamish-front-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#7ba7ec"/><stop offset="0.7" stop-color="#3f6bb0"/><stop offset="1" stop-color="#00256a"/>
+    </radialGradient>
+    <radialGradient id="hamish-front-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#a0736e"/><stop offset="1" stop-color="#5a2d28"/>
+    </radialGradient>
+    <linearGradient id="hamish-front-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hamish-front-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c5d3c4"/><stop offset="1" stop-color="#829f7f"/>
+    </radialGradient>
+    <filter id="hamish-front-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#5a2d28" flood-opacity="0.28"/></filter>
+    <filter id="hamish-front-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#5a2d28" flood-opacity="0.35"/></filter>
+    <filter id="hamish-front-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#5a2d28" flood-opacity="0.35"/></filter>
+    <filter id="hamish-front-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="hamish-front-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="hamish-front-h-clipHead"><ellipse cx="200" cy="225" rx="100" ry="92"/></clipPath>
+  </defs>
+    <g transform="translate(130,176.76) rotate(-28)">
+          <path d="M-30,20 C-36,-20 -14,-56 6,-54 C30,-50 36,-8 20,30 Q0,50 -30,20 Z" fill="url(#hamish-front-h-ear)"/>
+          <path d="M-16,16 C-20,-12 -6,-38 6,-36 C20,-32 22,-4 12,22 Q0,36 -16,16 Z" fill="#cf8777" opacity="0.85"/>
+        </g><g transform="translate(270,176.76) rotate(28)">
+          <path d="M-30,20 C-36,-20 -14,-56 6,-54 C30,-50 36,-8 20,30 Q0,50 -30,20 Z" fill="url(#hamish-front-h-ear)"/>
+          <path d="M-16,16 C-20,-12 -6,-38 6,-36 C20,-32 22,-4 12,22 Q0,36 -16,16 Z" fill="#cf8777" opacity="0.85"/>
+        </g>
+    <path d="M300,225L299.1,237L296.6,248.8L296.1,261.6L286.6,271L282.5,283.2L270.7,290.1L263.3,300.9L250,304.7L238.3,310L225.9,313.9L213.1,316.2L200,317L186.9,316.2L174.1,313.9L161.7,310L148,307.9L139.1,298L126.5,292.7L120.7,281L109.9,272.8L107.6,260.2L103.4,248.8L100.9,237L100,225L100.9,213L103.4,201.2L107.6,189.8L113.4,179L120.7,169L129.3,159.9L139.1,152L150,145.3L161.7,140L174.1,136.1L186.9,133.8L200,133L213.1,133.8L225.9,136.1L238.3,140L250,145.3L260.9,152L270.7,159.9L279.3,169L286.6,179L292.4,189.8L296.6,201.2L299.1,213Z" fill="url(#hamish-front-h-fur)" filter="url(#hamish-front-h-sh2)"/>
+    <g clip-path="url(#hamish-front-h-clipHead)"><g fill="#ac6454" opacity="0.6"><circle cx="142" cy="245" r="2.4"/><circle cx="134" cy="255" r="2.4"/><circle cx="150" cy="257" r="2.4"/><circle cx="258" cy="245" r="2.4"/><circle cx="266" cy="255" r="2.4"/><circle cx="250" cy="257" r="2.4"/></g><path d="M300,225L299.1,237L296.6,248.8L296.1,261.6L286.6,271L282.5,283.2L270.7,290.1L263.3,300.9L250,304.7L238.3,310L225.9,313.9L213.1,316.2L200,317L186.9,316.2L174.1,313.9L161.7,310L148,307.9L139.1,298L126.5,292.7L120.7,281L109.9,272.8L107.6,260.2L103.4,248.8L100.9,237L100,225L100.9,213L103.4,201.2L107.6,189.8L113.4,179L120.7,169L129.3,159.9L139.1,152L150,145.3L161.7,140L174.1,136.1L186.9,133.8L200,133L213.1,133.8L225.9,136.1L238.3,140L250,145.3L260.9,152L270.7,159.9L279.3,169L286.6,179L292.4,189.8L296.6,201.2L299.1,213Z" fill="url(#hamish-front-h-rim)" opacity="0.5"/></g>
+    
+    <ellipse cx="200" cy="277" rx="60" ry="44" fill="url(#hamish-front-h-fur2)" filter="url(#hamish-front-h-sh3)"/><ellipse cx="200" cy="269" rx="34" ry="24" fill="#ca8272" filter="url(#hamish-front-h-sh3)"/>
+            <ellipse cx="200" cy="267" rx="30" ry="20" fill="#ebaea1"/>
+            <ellipse cx="189" cy="269" rx="6" ry="8" fill="#985040"/>
+            <ellipse cx="211" cy="269" rx="6" ry="8" fill="#985040"/><defs><linearGradient id="hamish-front-h-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2d28" stop-opacity="0.6"/><stop offset="0.35" stop-color="#5a2d28" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="hamish-front-h-eyeL"><path d="M138.5,213 A23.5,24.675 0 1 1 185.5,213 A23.5,24.675 0 1 1 138.5,213Z"/></clipPath>
+      <path d="M138.5,213 A23.5,24.675 0 1 1 185.5,213 A23.5,24.675 0 1 1 138.5,213Z" fill="#fbfaf6" filter="url(#hamish-front-h-sh3)"/>
+      <g clip-path="url(#hamish-front-h-eyeL)">
+        <circle cx="161" cy="214" r="12.408000000000001" fill="url(#hamish-front-h-iris)"/>
+        <circle cx="161" cy="214" r="12.408000000000001" fill="none" stroke="#001b60" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="6.204000000000001" fill="#120c0a"/>
+        
+        <circle cx="156.6572" cy="209.0368" r="3.474240000000001" fill="#fff" opacity="0.9"/>
+        <circle cx="164.7224" cy="218.3428" r="1.48896" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M138.5,213 A23.5,24.675 0 1 1 185.5,213 A23.5,24.675 0 1 1 138.5,213Z" fill="url(#hamish-front-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M138.5,213 A23.5,24.675 0 1 1 185.5,213 A23.5,24.675 0 1 1 138.5,213Z" fill="none" stroke="#5a2d28" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="hamish-front-h-eyeR"><path d="M214.5,213 A23.5,24.675 0 1 1 261.5,213 A23.5,24.675 0 1 1 214.5,213Z"/></clipPath>
+      <path d="M214.5,213 A23.5,24.675 0 1 1 261.5,213 A23.5,24.675 0 1 1 214.5,213Z" fill="#fbfaf6" filter="url(#hamish-front-h-sh3)"/>
+      <g clip-path="url(#hamish-front-h-eyeR)">
+        <circle cx="239" cy="214" r="12.408000000000001" fill="url(#hamish-front-h-iris)"/>
+        <circle cx="239" cy="214" r="12.408000000000001" fill="none" stroke="#001b60" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="6.204000000000001" fill="#120c0a"/>
+        
+        <circle cx="234.6572" cy="209.0368" r="3.474240000000001" fill="#fff" opacity="0.9"/>
+        <circle cx="242.7224" cy="218.3428" r="1.48896" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.5,213 A23.5,24.675 0 1 1 261.5,213 A23.5,24.675 0 1 1 214.5,213Z" fill="url(#hamish-front-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M214.5,213 A23.5,24.675 0 1 1 261.5,213 A23.5,24.675 0 1 1 214.5,213Z" fill="none" stroke="#5a2d28" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,0) rotate(0,162,179)" stroke="#5a2d28" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,0) rotate(0,238,179)" stroke="#5a2d28" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M178.4,305 Q200,315 221.6,305" stroke="#5a2d28" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    
+  </g></g></g></g></svg>

@@ -1,7 +1,7 @@
 // Generates the animal cast: 2.5D layered SVG portraits, one per character per emotion,
 // expression sheets, a character bible and the interactive gallery (index.html).
 // Run: node tools/build-characters.mjs
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -746,6 +746,23 @@ function effects(c, u, emo, ex, ey, baseR) {
 }
 
 // Assemble one portrait. layers carry data-depth for parallax in the gallery.
+export function headOnly(c, emo, uid, { mirror = false, hideFace = false } = {}) {
+  const u = (k) => `${uid}-${k}`;
+  const e = eyes(c, u, emo);
+  const face = hideFace ? '' : `${muzzleAndNose(c, u, emo)}${e.svg}${brows(c, u, emo, e.ex, e.ey)}${mouth(c, u, emo)}${accessory(c, u, emo, 'face')}`;
+  let earsSvg = ears(c, u, emo);
+  if (hideFace) earsSvg = earsSvg.replace(/fill="url\(#[^"]*-earIn\)"/g, `fill="${shade(c.fur, -22)}"`);
+  return `<g transform="${mirror ? `translate(${W},0) scale(-1,1)` : ''}">${defs(c, uid)}
+    ${antlers(c, u)}${earsSvg}
+    <path d="${headPath(c)}" fill="url(#${u('fur')})" filter="url(#${u('sh2')})"/>
+    <g clip-path="url(#${u('clipHead')})">${hideFace ? '' : markings(c, u)}<path d="${headPath(c)}" fill="url(#${u('rim')})" opacity="0.5"/></g>
+    ${c.ears === 'frog' ? earsSvg : ''}
+    ${face}
+    ${accessory(c, u, emo, 'head')}
+  </g>`;
+}
+export { ears, accessory, antlers, shade, mix, W, H, CX, CY };
+
 export function portrait(c, emo, { background = true, uid } = {}) {
   const u = (k) => `${uid || c.id}-${emo.id}-${k}`;
   const uidFull = `${uid || c.id}-${emo.id}`;
@@ -802,8 +819,9 @@ function bible() {
   for (const c of CAST) {
     md += `## ${c.name} the ${c.species}\n\n`;
     md += `![${c.name} neutral](./${c.id}/neutral.svg)\n\n`;
-    md += `- **Age / pronouns:** ${c.age}, ${c.pronouns}\n- **Role:** ${c.role}\n- **Personality:** ${c.personality}\n- **Human habits:** ${c.human}\n- **Flaw:** ${c.flaw}\n- **Wants:** ${c.want}\n- **Needs:** ${c.need}\n- **Voice:** ${c.voice}\n- **Palette:** fur ${c.fur}, light fur ${c.fur2}, dark ${c.dark}, accent ${c.accent}\n- **Files:** [expression sheet](./${c.id}/sheet.svg), one SVG per reaction in \`characters/${c.id}/\`\n\n`;
+    md += `- **Age / pronouns:** ${c.age}, ${c.pronouns}\n- **Role:** ${c.role}\n- **Personality:** ${c.personality}\n- **Human habits:** ${c.human}\n- **Flaw:** ${c.flaw}\n- **Wants:** ${c.want}\n- **Needs:** ${c.need}\n- **Voice:** ${c.voice}\n- **Palette:** fur ${c.fur}, light fur ${c.fur2}, dark ${c.dark}, accent ${c.accent}\n- **Files:** [expression sheet](./${c.id}/sheet.svg), [full-body turnaround](./${c.id}/turnaround.svg), one SVG per reaction and per body view in \`characters/${c.id}/\`\n\n![${c.name} turnaround](./${c.id}/turnaround.svg)\n\n`;
   }
+  md += `## Full bodies\n\nEvery character also has a four-view turnaround (front, three-quarter, side, back) in a neutral standing pose, drawn with the same head rig scaled onto a chibi body of roughly three heads. Heights are relative to Bramble, the tallest: see [lineup.svg](./lineup.svg). Body builds, outfits, tails and feet are set per character in \`tools/build-turnarounds.mjs\`.\n\n![Cast lineup](./lineup.svg)\n\n`;
   md += `## Relationships\n\n- **Rook and Lorne** start as rivals (courier vs. the guard who keeps catching him cutting through the mill yard) and become the closest friendship in the show.\n- **Bramble** is the town's quiet father figure. Pip rents his garage; he pretends not to notice when she blows the fuses.\n- **Ottoline** taught half the cast at school and still grades their decisions.\n- **Dex and Cleo** bicker like siblings. Cleo made his beanie. He will never admit it.\n- **Sable** is in love with the idea of Lorne. Lorne has not noticed. Everyone else has.\n- **Tad** reviews Bramble's bakery every single week and has never given it fewer than three stars.\n- **Hamish** runs the town meetings nobody attends and the harvest festival everybody does.\n`;
   return md;
 }
@@ -817,7 +835,7 @@ function gallery(data) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The cast</title>
-<meta name="claude:search" content="A character gallery for an animated series: ten cartoon-realistic animal characters built as 2.5D layered portraits. Pick a character, then pick one of sixteen human emotions to see their face change; move the mouse over the portrait to see the paper-cutout depth parallax. Includes each character's role, personality, human habits and voice notes, and an expression sheet. Also called a character bible, model sheet or cast lineup.">
+<meta name="claude:search" content="A character gallery for an animated series: ten cartoon-realistic animal characters built as 2.5D layered portraits. Pick a character, then pick one of sixteen human emotions to see their face change; move the mouse over the portrait to see the paper-cutout depth parallax. Includes each character's role, personality, human habits and voice notes, an expression sheet, full-body turnarounds (front, three-quarter, side, back) and a cast height lineup. Also called a character bible, model sheet or cast lineup.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -867,6 +885,13 @@ dd{margin:0}
 .grid figure:hover{border-color:var(--accent)}
 .grid svg{width:100%;height:auto;display:block;border-radius:10px}
 .grid figcaption{font-family:var(--display);font-weight:700;font-size:13px;text-align:center;padding:4px 0 2px}
+.turn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.turn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.turn figure{margin:0;background:var(--paper);border-radius:14px;padding:6px;color:var(--ink)}
+.turn svg{width:100%;height:auto;display:block}
+.turn figcaption{font-family:var(--display);font-weight:700;font-size:14px;text-align:center;padding:4px 0 2px}
+.lineup{background:var(--paper);border-radius:14px;padding:8px;overflow-x:auto}
+.lineup svg{min-width:1100px;width:100%;height:auto;display:block}
 .view{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
 .view button{background:transparent;border:2px solid var(--line);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer;font-family:var(--display);font-weight:700}
 .view button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
@@ -891,6 +916,10 @@ footer{padding:0 24px 40px;color:var(--muted);font-size:14px;max-width:70ch}
     <div class="card" id="bio"></div>
   </aside>
 </main>
+<section class="sheet" id="turn">
+  <h2>Full-body turnaround</h2>
+  <div class="turn" id="turnGrid"></div>
+</section>
 <section class="sheet">
   <div class="view" role="group" aria-label="Sheet view">
     <button id="viewChar" aria-pressed="true">All reactions of this character</button>
@@ -899,6 +928,7 @@ footer{padding:0 24px 40px;color:var(--muted);font-size:14px;max-width:70ch}
   <h2 id="sheetTitle"></h2>
   <div class="grid" id="grid"></div>
 </section>
+<section class="sheet" id="lineupWrap"><h2>Cast height lineup</h2><div class="lineup" id="lineup"></div></section>
 <footer>Every portrait is eight stacked layers: background, body and collar, ears, head and markings, muzzle and effects, eyes brows and mouth, headwear, hands. The same order is kept for every character so rigs cut together.</footer>
 <script id="data" type="application/json">${safeJson}</script>
 <script>
@@ -939,6 +969,10 @@ footer{padding:0 24px 40px;color:var(--muted);font-size:14px;max-width:70ch}
     $('bio').innerHTML = '<h2>' + c.name + '</h2><dl>' +
       ['Age', c.age + ', ' + c.pronouns, 'Role', c.role, 'Personality', c.personality, 'Human habits', c.human, 'Flaw', c.flaw, 'Wants', c.want, 'Needs', c.need, 'Voice', c.voice]
       .map((v,i) => i % 2 ? '<dd>' + v + '</dd>' : '<dt>' + v + '</dt>').join('') + '</dl>';
+    const tg = $('turnGrid'); tg.innerHTML = '';
+    const body = DATA.body && DATA.body[charId];
+    if (body) ['front','three-quarter','side','back'].forEach(v => { const f = document.createElement('figure'); f.innerHTML = body[v] + '<figcaption>' + v.charAt(0).toUpperCase() + v.slice(1) + '</figcaption>'; tg.appendChild(f); });
+    $('turn').style.display = body ? '' : 'none';
     $('viewChar').setAttribute('aria-pressed', String(view === 'char'));
     $('viewEmo').setAttribute('aria-pressed', String(view === 'emo'));
     const grid = $('grid'); grid.innerHTML = '';
@@ -981,6 +1015,7 @@ footer{padding:0 24px 40px;color:var(--muted);font-size:14px;max-width:70ch}
     applyParallax(nx, ny);
   });
   frame.addEventListener('pointerleave', resetParallax);
+  if (DATA.lineup) $('lineup').innerHTML = DATA.lineup; else $('lineupWrap').style.display = 'none';
   render();
 })();
 </script>
@@ -989,6 +1024,7 @@ footer{padding:0 24px 40px;color:var(--muted);font-size:14px;max-width:70ch}
 }
 
 // ---------- write everything ----------
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
 mkdirSync(OUT, { recursive: true });
 const art = {};
 for (const c of CAST) {
@@ -1005,5 +1041,14 @@ for (const c of CAST) {
 writeFileSync(join(OUT, 'CHARACTER_BIBLE.md'), bible());
 writeFileSync(join(OUT, 'cast.json'), JSON.stringify({ cast: CAST, emotions: EMOTIONS }, null, 2));
 const slim = CAST.map(({ id, name, species, age, pronouns, role, personality, human, flaw, want, need, voice, accent }) => ({ id, name, species, age, pronouns, role, personality, human, flaw, want, need, voice, accent }));
-writeFileSync(join(ROOT, 'index.html'), gallery({ cast: slim, emotions: EMOTIONS.map(({ id, label, note }) => ({ id, label, note })), art }));
+const body = {};
+for (const c of CAST) {
+  const views = {};
+  for (const v of ['front', 'three-quarter', 'side', 'back']) { const f = join(OUT, c.id, `body-${v}.svg`); if (existsSync(f)) views[v] = readFileSync(f, 'utf8'); }
+  if (Object.keys(views).length === 4) body[c.id] = views;
+}
+const lineupFile = join(OUT, 'lineup.svg');
+const lineup = existsSync(lineupFile) ? readFileSync(lineupFile, 'utf8') : null;
+writeFileSync(join(ROOT, 'index.html'), gallery({ cast: slim, emotions: EMOTIONS.map(({ id, label, note }) => ({ id, label, note })), art, body: Object.keys(body).length ? body : null, lineup }));
 console.log(`wrote ${CAST.length} characters × ${EMOTIONS.length} emotions`);
+}

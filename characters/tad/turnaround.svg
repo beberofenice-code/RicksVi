@@ -1,0 +1,356 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 900" width="1620" height="900">
+  <rect width="1620" height="900" fill="#efe9dd"/>
+  <text x="20" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Tad · Frog</text>
+  <text x="20" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Full-body turnaround · 2.5 heads tall · 68% of Bramble's height · neutral pose</text>
+  <g transform="translate(20,100)"><rect width="380" height="780" rx="18" fill="#fff"/>
+      <line x1="0" y1="710" x2="380" y2="710" stroke="#d8d2c6" stroke-width="2"/>
+      <line x1="0" y1="329.2" x2="380" y2="329.2" stroke="#d8d2c6" stroke-width="1" stroke-dasharray="6 6"/>
+      <line x1="0" y1="466.288" x2="380" y2="466.288" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="0" y1="636.8864000000001" x2="380" y2="636.8864000000001" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <svg x="0" y="0" width="380" height="780" viewBox="0 0 380 780"><g><defs>
+    <radialGradient id="tad-front-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#79c464"/><stop offset="0.7" stop-color="#5faa4a"/><stop offset="1" stop-color="#378222"/></radialGradient>
+    <radialGradient id="tad-front-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#e1f4a2"/><stop offset="1" stop-color="#bdd07e"/></radialGradient>
+    <linearGradient id="tad-front-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd44d"/><stop offset="1" stop-color="#b8891c"/></linearGradient>
+    <linearGradient id="tad-front-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5c4d3c"/><stop offset="1" stop-color="#302110"/></linearGradient>
+    <linearGradient id="tad-front-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="tad-front-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="tad-front-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1f3a1a" flood-opacity="0.32"/></filter>
+    <filter id="tad-front-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1f3a1a" flood-opacity="0.3"/></filter>
+    <filter id="tad-front-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="167.55199999999996" ry="14" fill="#1f3a1a" opacity="0.25" filter="url(#tad-front-blur)"/></g><g class="layer" data-depth="2"><path d="M123.74080000000004,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-front-pants)" filter="url(#tad-front-bsh2)"/><g filter="url(#tad-front-bsh2)"><path d="M118.11200000000002,710 Q118.11200000000002,684 144.11200000000002,684 Q182.11200000000002,684 182.11200000000002,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="128.11200000000002" cy="706" r="6"/><circle cx="150.11200000000002" cy="704" r="6"/><circle cx="172.11200000000002" cy="706" r="6"/></g></g><path d="M207.5168,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-front-pants)" filter="url(#tad-front-bsh2)"/><g filter="url(#tad-front-bsh2)"><path d="M201.88799999999998,710 Q201.88799999999998,684 235.88799999999998,684 Q265.888,684 265.888,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="211.88799999999998" cy="706" r="6"/><circle cx="233.88799999999998" cy="704" r="6"/><circle cx="255.88799999999998" cy="706" r="6"/></g></g></g><g class="layer" data-depth="3"><path d="M121.09333333333333,466.288 C87.05344000000001,554.5872 86.46580000000003,622.8864000000001 106.84000000000002,642.8864000000001 L273.15999999999997,642.8864000000001 C293.53419999999994,622.8864000000001 292.94656,554.5872 258.90666666666664,466.288Z" fill="url(#tad-front-shirt)" filter="url(#tad-front-bsh)"/><path d="M124.53866666666667,476.288 L176,502.288 L180,642.8864000000001 L106.84000000000002,642.8864000000001 C86.46580000000003,622.8864000000001 87.05344000000001,554.5872 124.53866666666667,476.288Z M255.46133333333333,476.288 L204,502.288 L200,642.8864000000001 L273.15999999999997,642.8864000000001 C293.53419999999994,622.8864000000001 292.94656,554.5872 255.46133333333333,476.288Z" fill="url(#tad-front-cloth)" filter="url(#tad-front-bsh2)"/><g transform="translate(190,484.288)"><path d="M-22,-10 L0,-2 L-22,8Z M22,-10 L0,-2 L22,8Z" fill="#dcae27"/><rect x="-5" y="-8" width="10" height="12" rx="3" fill="#c89a13"/></g><path d="M121.09333333333333,466.288 C87.05344000000001,554.5872 86.46580000000003,622.8864000000001 106.84000000000002,642.8864000000001 L273.15999999999997,642.8864000000001 C293.53419999999994,622.8864000000001 292.94656,554.5872 258.90666666666664,466.288Z" fill="url(#tad-front-rimL)" opacity="0.5"/></g><g class="layer" data-depth="5"><g transform="translate(119.7152,480.288) rotate(-7)" filter="url(#tad-front-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-front-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-front-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g><g transform="translate(260.2848,480.288) rotate(7)" filter="url(#tad-front-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-front-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-front-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(190,476.288) scale(0.9066666666666666,0.9066666666666666) translate(-200,-309)"><g transform="">
+  <defs>
+    <radialGradient id="tad-front-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7bc666"/><stop offset="0.65" stop-color="#5faa4a"/><stop offset="1" stop-color="#398424"/>
+    </radialGradient>
+    <radialGradient id="tad-front-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e3f6a4"/><stop offset="1" stop-color="#bbce7c"/>
+    </radialGradient>
+    <linearGradient id="tad-front-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#71bc5c"/><stop offset="1" stop-color="#418c2c"/>
+    </linearGradient>
+    <linearGradient id="tad-front-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="tad-front-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd24b"/><stop offset="1" stop-color="#b8891c"/>
+    </linearGradient>
+    <radialGradient id="tad-front-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffe577"/><stop offset="0.7" stop-color="#f0a93b"/><stop offset="1" stop-color="#aa6300"/>
+    </radialGradient>
+    <radialGradient id="tad-front-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#658060"/><stop offset="1" stop-color="#1f3a1a"/>
+    </radialGradient>
+    <linearGradient id="tad-front-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tad-front-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#fbedc4"/><stop offset="1" stop-color="#f5d780"/>
+    </radialGradient>
+    <filter id="tad-front-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1f3a1a" flood-opacity="0.28"/></filter>
+    <filter id="tad-front-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-front-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-front-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="tad-front-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="tad-front-h-clipHead"><ellipse cx="200" cy="225" rx="100" ry="84"/></clipPath>
+  </defs>
+    <g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-front-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-front-h-fur)"/>
+        </g>
+    <path d="M300,225L299.1,236L296.6,246.7L296.1,258.4L286.6,267L282.5,278.2L270.7,284.4L263.3,294.3L250,297.7L238.3,302.6L225.9,306.1L213.1,308.3L200,309L186.9,308.3L174.1,306.1L161.7,302.6L148,300.7L139.1,291.6L126.5,286.8L120.7,276.1L109.9,268.7L107.6,257.1L103.4,246.7L100.9,236L100,225L100.9,214L103.4,203.3L107.6,192.9L113.4,183L120.7,173.9L129.3,165.6L139.1,158.4L150,152.3L161.7,147.4L174.1,143.9L186.9,141.7L200,141L213.1,141.7L225.9,143.9L238.3,147.4L250,152.3L260.9,158.4L270.7,165.6L279.3,173.9L286.6,183L292.4,192.9L296.6,203.3L299.1,214Z" fill="url(#tad-front-h-fur)" filter="url(#tad-front-h-sh2)"/>
+    <g clip-path="url(#tad-front-h-clipHead)"><g fill="#3c8727" opacity="0.55"><circle cx="140" cy="205" r="8"/><circle cx="128" cy="235" r="5"/><circle cx="266" cy="211" r="7"/><circle cx="274" cy="241" r="4"/><circle cx="200" cy="155" r="6"/><circle cx="170" cy="275" r="5"/><circle cx="234" cy="279" r="4"/></g><path d="M300,225L299.1,236L296.6,246.7L296.1,258.4L286.6,267L282.5,278.2L270.7,284.4L263.3,294.3L250,297.7L238.3,302.6L225.9,306.1L213.1,308.3L200,309L186.9,308.3L174.1,306.1L161.7,302.6L148,300.7L139.1,291.6L126.5,286.8L120.7,276.1L109.9,268.7L107.6,257.1L103.4,246.7L100.9,236L100,225L100.9,214L103.4,203.3L107.6,192.9L113.4,183L120.7,173.9L129.3,165.6L139.1,158.4L150,152.3L161.7,147.4L174.1,143.9L186.9,141.7L200,141L213.1,141.7L225.9,143.9L238.3,147.4L250,152.3L260.9,158.4L270.7,165.6L279.3,173.9L286.6,183L292.4,192.9L296.6,203.3L299.1,214Z" fill="url(#tad-front-h-rim)" opacity="0.5"/></g>
+    <g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-front-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-front-h-fur)"/>
+        </g>
+    <path d="M116,257 Q200,265 284,257 Q270,313 200,317 Q130,313 116,257Z" fill="url(#tad-front-h-fur2)" opacity="0.9"/><circle cx="186" cy="249" r="3" fill="#1f3a1a" opacity="0.6"/><circle cx="214" cy="249" r="3" fill="#1f3a1a" opacity="0.6"/><defs><linearGradient id="tad-front-h-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a1a" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1f3a1a" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="tad-front-h-eyeL"><path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z"/></clipPath>
+      <path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z" fill="#fbfaf6" filter="url(#tad-front-h-sh3)"/>
+      <g clip-path="url(#tad-front-h-eyeL)">
+        <circle cx="137" cy="205.52" r="18.018" fill="url(#tad-front-h-iris)"/>
+        <circle cx="137" cy="205.52" r="18.018" fill="none" stroke="#a05900" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="137" cy="205.52" r="9.009" fill="#120c0a"/>
+        
+        <circle cx="130.6937" cy="198.3128" r="5.045040000000001" fill="#fff" opacity="0.9"/>
+        <circle cx="142.4054" cy="211.8263" r="2.16216" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z" fill="url(#tad-front-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z" fill="none" stroke="#1f3a1a" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="tad-front-h-eyeR"><path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z"/></clipPath>
+      <path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z" fill="#fbfaf6" filter="url(#tad-front-h-sh3)"/>
+      <g clip-path="url(#tad-front-h-eyeR)">
+        <circle cx="263" cy="205.52" r="18.018" fill="url(#tad-front-h-iris)"/>
+        <circle cx="263" cy="205.52" r="18.018" fill="none" stroke="#a05900" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="263" cy="205.52" r="9.009" fill="#120c0a"/>
+        
+        <circle cx="256.6937" cy="198.3128" r="5.045040000000001" fill="#fff" opacity="0.9"/>
+        <circle cx="268.4054" cy="211.8263" r="2.16216" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z" fill="url(#tad-front-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z" fill="none" stroke="#1f3a1a" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M123,178.52 Q138,168.52 153,176.52" transform="translate(0,0) rotate(0,138,174.52)" stroke="#1f3a1a" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M247,178.52 Q262,168.52 277,176.52" transform="translate(0,0) rotate(0,262,174.52)" stroke="#1f3a1a" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M158,295 Q200,305 242,295" stroke="#1f3a1a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    
+  </g></g></g></g></svg>
+      <text x="190" y="758" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Front</text></g><g transform="translate(420,100)"><rect width="380" height="780" rx="18" fill="#fff"/>
+      <line x1="0" y1="710" x2="380" y2="710" stroke="#d8d2c6" stroke-width="2"/>
+      <line x1="0" y1="329.2" x2="380" y2="329.2" stroke="#d8d2c6" stroke-width="1" stroke-dasharray="6 6"/>
+      <line x1="0" y1="466.288" x2="380" y2="466.288" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="0" y1="636.8864000000001" x2="380" y2="636.8864000000001" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <svg x="0" y="0" width="380" height="780" viewBox="0 0 380 780"><g><defs>
+    <radialGradient id="tad-three-quarter-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#79c464"/><stop offset="0.7" stop-color="#5faa4a"/><stop offset="1" stop-color="#378222"/></radialGradient>
+    <radialGradient id="tad-three-quarter-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#e1f4a2"/><stop offset="1" stop-color="#bdd07e"/></radialGradient>
+    <linearGradient id="tad-three-quarter-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd44d"/><stop offset="1" stop-color="#b8891c"/></linearGradient>
+    <linearGradient id="tad-three-quarter-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5c4d3c"/><stop offset="1" stop-color="#302110"/></linearGradient>
+    <linearGradient id="tad-three-quarter-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="tad-three-quarter-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="tad-three-quarter-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1f3a1a" flood-opacity="0.32"/></filter>
+    <filter id="tad-three-quarter-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1f3a1a" flood-opacity="0.3"/></filter>
+    <filter id="tad-three-quarter-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="167.55199999999996" ry="14" fill="#1f3a1a" opacity="0.25" filter="url(#tad-three-quarter-blur)"/></g><g class="layer" data-depth="2"><g transform="translate(127.98400000000001,480.288) rotate(-6)" filter="url(#tad-three-quarter-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-three-quarter-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-three-quarter-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g></g><g class="layer" data-depth="3"><path d="M138.9728,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-three-quarter-pants)" filter="url(#tad-three-quarter-bsh2)"/><path d="M138.9728,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="#1f3a1a" opacity="0.18"/><g filter="url(#tad-three-quarter-bsh2)"><path d="M133.344,710 Q133.344,684 159.344,684 Q197.344,684 197.344,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="143.344" cy="706" r="6"/><circle cx="165.344" cy="704" r="6"/><circle cx="187.344" cy="706" r="6"/></g></g><path d="M199.9008,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-three-quarter-pants)" filter="url(#tad-three-quarter-bsh2)"/><g filter="url(#tad-three-quarter-bsh2)"><path d="M194.272,710 Q194.272,684 228.272,684 Q258.272,684 258.272,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="204.272" cy="706" r="6"/><circle cx="226.272" cy="704" r="6"/><circle cx="248.272" cy="706" r="6"/></g></g></g><g class="layer" data-depth="4"><path d="M133.984,466.288 C103.34809600000003,554.5872 102.81922000000003,622.8864000000001 121.15600000000002,642.8864000000001 L270.844,642.8864000000001 C289.18077999999997,622.8864000000001 288.65190399999994,554.5872 258.016,466.288Z" fill="url(#tad-three-quarter-shirt)" filter="url(#tad-three-quarter-bsh)"/><path d="M137.0848,476.288 L182,502.288 L186,642.8864000000001 L121.15600000000002,642.8864000000001 C102.81922000000003,622.8864000000001 103.34809600000003,554.5872 137.0848,476.288Z M254.9152,476.288 L210,502.288 L206,642.8864000000001 L270.844,642.8864000000001 C289.18077999999997,622.8864000000001 288.65190399999994,554.5872 254.9152,476.288Z" fill="url(#tad-three-quarter-cloth)" filter="url(#tad-three-quarter-bsh2)"/><g transform="translate(196,484.288)"><path d="M-22,-10 L0,-2 L-22,8Z M22,-10 L0,-2 L22,8Z" fill="#dcae27"/><rect x="-5" y="-8" width="10" height="12" rx="3" fill="#c89a13"/></g><path d="M133.984,466.288 C103.34809600000003,554.5872 102.81922000000003,622.8864000000001 121.15600000000002,642.8864000000001 L270.844,642.8864000000001 C289.18077999999997,622.8864000000001 288.65190399999994,554.5872 258.016,466.288Z" fill="url(#tad-three-quarter-rimL)" opacity="0.5"/></g><g class="layer" data-depth="5"><g transform="translate(241.68,478.288) rotate(12)" filter="url(#tad-three-quarter-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-three-quarter-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-three-quarter-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(200,476.288) scale(0.816,0.9066666666666666) translate(-200,-309)"><g transform="">
+  <defs>
+    <radialGradient id="tad-three-quarter-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7bc666"/><stop offset="0.65" stop-color="#5faa4a"/><stop offset="1" stop-color="#398424"/>
+    </radialGradient>
+    <radialGradient id="tad-three-quarter-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e3f6a4"/><stop offset="1" stop-color="#bbce7c"/>
+    </radialGradient>
+    <linearGradient id="tad-three-quarter-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#71bc5c"/><stop offset="1" stop-color="#418c2c"/>
+    </linearGradient>
+    <linearGradient id="tad-three-quarter-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="tad-three-quarter-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd24b"/><stop offset="1" stop-color="#b8891c"/>
+    </linearGradient>
+    <radialGradient id="tad-three-quarter-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffe577"/><stop offset="0.7" stop-color="#f0a93b"/><stop offset="1" stop-color="#aa6300"/>
+    </radialGradient>
+    <radialGradient id="tad-three-quarter-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#658060"/><stop offset="1" stop-color="#1f3a1a"/>
+    </radialGradient>
+    <linearGradient id="tad-three-quarter-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tad-three-quarter-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#fbedc4"/><stop offset="1" stop-color="#f5d780"/>
+    </radialGradient>
+    <filter id="tad-three-quarter-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1f3a1a" flood-opacity="0.28"/></filter>
+    <filter id="tad-three-quarter-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-three-quarter-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-three-quarter-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="tad-three-quarter-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="tad-three-quarter-h-clipHead"><ellipse cx="200" cy="225" rx="100" ry="84"/></clipPath>
+  </defs>
+    <g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-three-quarter-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-three-quarter-h-fur)"/>
+        </g>
+    <path d="M300,225L299.1,236L296.6,246.7L296.1,258.4L286.6,267L282.5,278.2L270.7,284.4L263.3,294.3L250,297.7L238.3,302.6L225.9,306.1L213.1,308.3L200,309L186.9,308.3L174.1,306.1L161.7,302.6L148,300.7L139.1,291.6L126.5,286.8L120.7,276.1L109.9,268.7L107.6,257.1L103.4,246.7L100.9,236L100,225L100.9,214L103.4,203.3L107.6,192.9L113.4,183L120.7,173.9L129.3,165.6L139.1,158.4L150,152.3L161.7,147.4L174.1,143.9L186.9,141.7L200,141L213.1,141.7L225.9,143.9L238.3,147.4L250,152.3L260.9,158.4L270.7,165.6L279.3,173.9L286.6,183L292.4,192.9L296.6,203.3L299.1,214Z" fill="url(#tad-three-quarter-h-fur)" filter="url(#tad-three-quarter-h-sh2)"/>
+    <g clip-path="url(#tad-three-quarter-h-clipHead)"><g fill="#3c8727" opacity="0.55"><circle cx="140" cy="205" r="8"/><circle cx="128" cy="235" r="5"/><circle cx="266" cy="211" r="7"/><circle cx="274" cy="241" r="4"/><circle cx="200" cy="155" r="6"/><circle cx="170" cy="275" r="5"/><circle cx="234" cy="279" r="4"/></g><path d="M300,225L299.1,236L296.6,246.7L296.1,258.4L286.6,267L282.5,278.2L270.7,284.4L263.3,294.3L250,297.7L238.3,302.6L225.9,306.1L213.1,308.3L200,309L186.9,308.3L174.1,306.1L161.7,302.6L148,300.7L139.1,291.6L126.5,286.8L120.7,276.1L109.9,268.7L107.6,257.1L103.4,246.7L100.9,236L100,225L100.9,214L103.4,203.3L107.6,192.9L113.4,183L120.7,173.9L129.3,165.6L139.1,158.4L150,152.3L161.7,147.4L174.1,143.9L186.9,141.7L200,141L213.1,141.7L225.9,143.9L238.3,147.4L250,152.3L260.9,158.4L270.7,165.6L279.3,173.9L286.6,183L292.4,192.9L296.6,203.3L299.1,214Z" fill="url(#tad-three-quarter-h-rim)" opacity="0.5"/></g>
+    <g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-three-quarter-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-three-quarter-h-fur)"/>
+        </g>
+    <path d="M116,257 Q200,265 284,257 Q270,313 200,317 Q130,313 116,257Z" fill="url(#tad-three-quarter-h-fur2)" opacity="0.9"/><circle cx="186" cy="249" r="3" fill="#1f3a1a" opacity="0.6"/><circle cx="214" cy="249" r="3" fill="#1f3a1a" opacity="0.6"/><defs><linearGradient id="tad-three-quarter-h-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a1a" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1f3a1a" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="tad-three-quarter-h-eyeL"><path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z"/></clipPath>
+      <path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z" fill="#fbfaf6" filter="url(#tad-three-quarter-h-sh3)"/>
+      <g clip-path="url(#tad-three-quarter-h-eyeL)">
+        <circle cx="137" cy="205.52" r="18.018" fill="url(#tad-three-quarter-h-iris)"/>
+        <circle cx="137" cy="205.52" r="18.018" fill="none" stroke="#a05900" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="137" cy="205.52" r="9.009" fill="#120c0a"/>
+        
+        <circle cx="130.6937" cy="198.3128" r="5.045040000000001" fill="#fff" opacity="0.9"/>
+        <circle cx="142.4054" cy="211.8263" r="2.16216" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z" fill="url(#tad-three-quarter-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M117,204.52 A21,24.255000000000003 0 1 1 159,204.52 A21,24.255000000000003 0 1 1 117,204.52Z" fill="none" stroke="#1f3a1a" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="tad-three-quarter-h-eyeR"><path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z"/></clipPath>
+      <path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z" fill="#fbfaf6" filter="url(#tad-three-quarter-h-sh3)"/>
+      <g clip-path="url(#tad-three-quarter-h-eyeR)">
+        <circle cx="263" cy="205.52" r="18.018" fill="url(#tad-three-quarter-h-iris)"/>
+        <circle cx="263" cy="205.52" r="18.018" fill="none" stroke="#a05900" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="263" cy="205.52" r="9.009" fill="#120c0a"/>
+        
+        <circle cx="256.6937" cy="198.3128" r="5.045040000000001" fill="#fff" opacity="0.9"/>
+        <circle cx="268.4054" cy="211.8263" r="2.16216" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z" fill="url(#tad-three-quarter-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M241,204.52 A21,24.255000000000003 0 1 1 283,204.52 A21,24.255000000000003 0 1 1 241,204.52Z" fill="none" stroke="#1f3a1a" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M123,178.52 Q138,168.52 153,176.52" transform="translate(0,0) rotate(0,138,174.52)" stroke="#1f3a1a" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M247,178.52 Q262,168.52 277,176.52" transform="translate(0,0) rotate(0,262,174.52)" stroke="#1f3a1a" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M158,295 Q200,305 242,295" stroke="#1f3a1a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    
+  </g></g></g></g></svg>
+      <text x="190" y="758" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Three-quarter</text></g><g transform="translate(820,100)"><rect width="380" height="780" rx="18" fill="#fff"/>
+      <line x1="0" y1="710" x2="380" y2="710" stroke="#d8d2c6" stroke-width="2"/>
+      <line x1="0" y1="329.2" x2="380" y2="329.2" stroke="#d8d2c6" stroke-width="1" stroke-dasharray="6 6"/>
+      <line x1="0" y1="466.288" x2="380" y2="466.288" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="0" y1="636.8864000000001" x2="380" y2="636.8864000000001" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <svg x="0" y="0" width="380" height="780" viewBox="0 0 380 780"><g><defs>
+    <radialGradient id="tad-side-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#79c464"/><stop offset="0.7" stop-color="#5faa4a"/><stop offset="1" stop-color="#378222"/></radialGradient>
+    <radialGradient id="tad-side-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#e1f4a2"/><stop offset="1" stop-color="#bdd07e"/></radialGradient>
+    <linearGradient id="tad-side-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd44d"/><stop offset="1" stop-color="#b8891c"/></linearGradient>
+    <linearGradient id="tad-side-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5c4d3c"/><stop offset="1" stop-color="#302110"/></linearGradient>
+    <linearGradient id="tad-side-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="tad-side-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="tad-side-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1f3a1a" flood-opacity="0.32"/></filter>
+    <filter id="tad-side-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1f3a1a" flood-opacity="0.3"/></filter>
+    <filter id="tad-side-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="167.55199999999996" ry="14" fill="#1f3a1a" opacity="0.25" filter="url(#tad-side-blur)"/></g><g class="layer" data-depth="2"><path d="M157.6288,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-side-pants)" filter="url(#tad-side-bsh2)"/><path d="M157.6288,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="#1f3a1a" opacity="0.18"/><g filter="url(#tad-side-bsh2)"><path d="M152,710 Q152,684 186,684 Q216,684 216,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="162" cy="706" r="6"/><circle cx="184" cy="704" r="6"/><circle cx="206" cy="706" r="6"/></g></g><path d="M173.6288,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-side-pants)" filter="url(#tad-side-bsh2)"/><g filter="url(#tad-side-bsh2)"><path d="M168,710 Q168,684 202,684 Q232,684 232,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="178" cy="706" r="6"/><circle cx="200" cy="704" r="6"/><circle cx="222" cy="706" r="6"/></g></g></g><g class="layer" data-depth="3"><path d="M147.27786666666668,466.288 C121.1331328,554.5872 120.76879600000001,622.8864000000001 138.44080000000002,642.8864000000001 L241.55919999999998,642.8864000000001 C279.39120399999996,622.8864000000001 266.4268672,554.5872 232.72213333333332,466.288Z" fill="url(#tad-side-shirt)" filter="url(#tad-side-bsh)"/><path d="M149.41397333333333,476.288 L176,502.288 L180,642.8864000000001 L138.44080000000002,642.8864000000001 C125.80879600000002,622.8864000000001 126.1731328,554.5872 149.41397333333333,476.288Z M230.58602666666667,476.288 L204,502.288 L200,642.8864000000001 L241.55919999999998,642.8864000000001 C279.39120399999996,622.8864000000001 266.4268672,554.5872 230.58602666666667,476.288Z" fill="url(#tad-side-cloth)" filter="url(#tad-side-bsh2)"/><g transform="translate(190,484.288)"><path d="M-22,-10 L0,-2 L-22,8Z M22,-10 L0,-2 L22,8Z" fill="#dcae27"/><rect x="-5" y="-8" width="10" height="12" rx="3" fill="#c89a13"/></g><path d="M147.27786666666668,466.288 C121.1331328,554.5872 120.76879600000001,622.8864000000001 138.44080000000002,642.8864000000001 L241.55919999999998,642.8864000000001 C279.39120399999996,622.8864000000001 266.4268672,554.5872 232.72213333333332,466.288Z" fill="url(#tad-side-rimL)" opacity="0.5"/></g><g class="layer" data-depth="4"><g transform="translate(192,480.288) rotate(4)" filter="url(#tad-side-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-side-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-side-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(194,476.288) scale(0.9066666666666666) translate(-200,-309)"><defs>
+    <radialGradient id="tad-side-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7bc666"/><stop offset="0.65" stop-color="#5faa4a"/><stop offset="1" stop-color="#398424"/>
+    </radialGradient>
+    <radialGradient id="tad-side-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e3f6a4"/><stop offset="1" stop-color="#bbce7c"/>
+    </radialGradient>
+    <linearGradient id="tad-side-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#71bc5c"/><stop offset="1" stop-color="#418c2c"/>
+    </linearGradient>
+    <linearGradient id="tad-side-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="tad-side-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd24b"/><stop offset="1" stop-color="#b8891c"/>
+    </linearGradient>
+    <radialGradient id="tad-side-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffe577"/><stop offset="0.7" stop-color="#f0a93b"/><stop offset="1" stop-color="#aa6300"/>
+    </radialGradient>
+    <radialGradient id="tad-side-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#658060"/><stop offset="1" stop-color="#1f3a1a"/>
+    </radialGradient>
+    <linearGradient id="tad-side-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tad-side-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#fbedc4"/><stop offset="1" stop-color="#f5d780"/>
+    </radialGradient>
+    <filter id="tad-side-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1f3a1a" flood-opacity="0.28"/></filter>
+    <filter id="tad-side-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-side-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-side-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="tad-side-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="tad-side-h-clipHead"><ellipse cx="200" cy="225" rx="100" ry="84"/></clipPath>
+  </defs>
+    <g transform="translate(178,0) scale(0.85,1) translate(-200,0)"><g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-side-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-side-h-fur)"/>
+        </g></g>
+    <g filter="url(#tad-side-h-sh2)"><g fill="url(#tad-side-h-fur)"><ellipse cx="190" cy="225" rx="92" ry="84"/><ellipse cx="245" cy="251.88" rx="52" ry="35.28"/></g></g>
+    <g fill="url(#tad-side-h-fur2)" opacity="0.95"><ellipse cx="251" cy="260.28" rx="46.800000000000004" ry="25.2"/></g>
+    
+    <circle cx="283" cy="241.88" r="3" fill="#1f3a1a" opacity="0.6"/><path d="M287,261.96 Q267,277.08 224.2,267" stroke="#1f3a1a" stroke-width="3.5" fill="none" stroke-linecap="round"/><g><ellipse cx="242" cy="213" rx="16" ry="20" fill="#fbfaf6" filter="url(#tad-side-h-sh3)"/>
+    <clipPath id="tad-side-h-peye"><ellipse cx="242" cy="213" rx="16" ry="20"/></clipPath>
+    <g clip-path="url(#tad-side-h-peye)"><circle cx="246" cy="214" r="17.160000000000004" fill="url(#tad-side-h-iris)"/><circle cx="246" cy="214" r="8.580000000000002" fill="#120c0a"/><circle cx="243" cy="206.136" r="4.804800000000001" fill="#fff" opacity="0.9"/></g>
+    <ellipse cx="242" cy="213" rx="16" ry="20" fill="none" stroke="#1f3a1a" stroke-width="2.2" opacity="0.85"/>
+    <path d="M224,175 Q242,165 260,177" stroke="#1f3a1a" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/></g>
+    </g></g></g></svg>
+      <text x="190" y="758" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Side</text></g><g transform="translate(1220,100)"><rect width="380" height="780" rx="18" fill="#fff"/>
+      <line x1="0" y1="710" x2="380" y2="710" stroke="#d8d2c6" stroke-width="2"/>
+      <line x1="0" y1="329.2" x2="380" y2="329.2" stroke="#d8d2c6" stroke-width="1" stroke-dasharray="6 6"/>
+      <line x1="0" y1="466.288" x2="380" y2="466.288" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="0" y1="636.8864000000001" x2="380" y2="636.8864000000001" stroke="#e5e0d6" stroke-width="1" stroke-dasharray="4 6"/>
+      <svg x="0" y="0" width="380" height="780" viewBox="0 0 380 780"><g><defs>
+    <radialGradient id="tad-back-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#79c464"/><stop offset="0.7" stop-color="#5faa4a"/><stop offset="1" stop-color="#378222"/></radialGradient>
+    <radialGradient id="tad-back-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#e1f4a2"/><stop offset="1" stop-color="#bdd07e"/></radialGradient>
+    <linearGradient id="tad-back-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd44d"/><stop offset="1" stop-color="#b8891c"/></linearGradient>
+    <linearGradient id="tad-back-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5c4d3c"/><stop offset="1" stop-color="#302110"/></linearGradient>
+    <linearGradient id="tad-back-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="tad-back-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="tad-back-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1f3a1a" flood-opacity="0.32"/></filter>
+    <filter id="tad-back-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1f3a1a" flood-opacity="0.3"/></filter>
+    <filter id="tad-back-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="167.55199999999996" ry="14" fill="#1f3a1a" opacity="0.25" filter="url(#tad-back-blur)"/></g><g class="layer" data-depth="2"><path d="M123.74080000000004,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-back-pants)" filter="url(#tad-back-bsh2)"/><g filter="url(#tad-back-bsh2)"><path d="M118.11200000000002,710 Q118.11200000000002,684 144.11200000000002,684 Q182.11200000000002,684 182.11200000000002,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="128.11200000000002" cy="706" r="6"/><circle cx="150.11200000000002" cy="704" r="6"/><circle cx="172.11200000000002" cy="706" r="6"/></g></g><path d="M207.5168,626.8864000000001 h48.74239999999999 v65.1136 h-48.74239999999999Z" fill="url(#tad-back-pants)" filter="url(#tad-back-bsh2)"/><g filter="url(#tad-back-bsh2)"><path d="M201.88799999999998,710 Q201.88799999999998,684 235.88799999999998,684 Q265.888,684 265.888,710Z" fill="#6bb656"/><g fill="#7dc868"><circle cx="211.88799999999998" cy="706" r="6"/><circle cx="233.88799999999998" cy="704" r="6"/><circle cx="255.88799999999998" cy="706" r="6"/></g></g></g><g class="layer" data-depth="3"><path d="M121.09333333333333,466.288 C87.05344000000001,554.5872 86.46580000000003,622.8864000000001 106.84000000000002,642.8864000000001 L273.15999999999997,642.8864000000001 C293.53419999999994,622.8864000000001 292.94656,554.5872 258.90666666666664,466.288Z" fill="url(#tad-back-shirt)" filter="url(#tad-back-bsh)"/><path d="M124.53866666666667,476.288 L176,502.288 L180,642.8864000000001 L106.84000000000002,642.8864000000001 C86.46580000000003,622.8864000000001 87.05344000000001,554.5872 124.53866666666667,476.288Z M255.46133333333333,476.288 L204,502.288 L200,642.8864000000001 L273.15999999999997,642.8864000000001 C293.53419999999994,622.8864000000001 292.94656,554.5872 255.46133333333333,476.288Z" fill="url(#tad-back-cloth)" filter="url(#tad-back-bsh2)"/><g transform="translate(190,484.288)"><path d="M-22,-10 L0,-2 L-22,8Z M22,-10 L0,-2 L22,8Z" fill="#dcae27"/><rect x="-5" y="-8" width="10" height="12" rx="3" fill="#c89a13"/></g><path d="M121.09333333333333,466.288 C87.05344000000001,554.5872 86.46580000000003,622.8864000000001 106.84000000000002,642.8864000000001 L273.15999999999997,642.8864000000001 C293.53419999999994,622.8864000000001 292.94656,554.5872 258.90666666666664,466.288Z" fill="url(#tad-back-rimL)" opacity="0.5"/></g><g class="layer" data-depth="5"><g transform="translate(119.7152,480.288) rotate(-7)" filter="url(#tad-back-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-back-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-back-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g><g transform="translate(260.2848,480.288) rotate(7)" filter="url(#tad-back-bsh2)">
+    <path d="M-16.537599999999998,0 h33.075199999999995 v140.12659200000002 q0,16.537599999999998 -16.537599999999998,16.537599999999998 q-16.537599999999998,0 -16.537599999999998,-16.537599999999998Z" fill="url(#tad-back-shirt)"/>
+    <rect x="-16.537599999999998" y="124.12659200000002" width="33.075199999999995" height="10" fill="#5faa4a"/>
+    <g transform="translate(0,150.12659200000002)"><ellipse rx="23.152639999999995" ry="26.46016" fill="url(#tad-back-bfur)"/><g fill="#75c060"><circle cx="-8" cy="16.537599999999998" r="4"/><circle cx="0" cy="19.845119999999998" r="4"/><circle cx="8" cy="16.537599999999998" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(190,476.288) scale(0.9066666666666666,0.9066666666666666) translate(-200,-309)"><g transform="">
+  <defs>
+    <radialGradient id="tad-back-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7bc666"/><stop offset="0.65" stop-color="#5faa4a"/><stop offset="1" stop-color="#398424"/>
+    </radialGradient>
+    <radialGradient id="tad-back-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e3f6a4"/><stop offset="1" stop-color="#bbce7c"/>
+    </radialGradient>
+    <linearGradient id="tad-back-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#71bc5c"/><stop offset="1" stop-color="#418c2c"/>
+    </linearGradient>
+    <linearGradient id="tad-back-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="tad-back-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd24b"/><stop offset="1" stop-color="#b8891c"/>
+    </linearGradient>
+    <radialGradient id="tad-back-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffe577"/><stop offset="0.7" stop-color="#f0a93b"/><stop offset="1" stop-color="#aa6300"/>
+    </radialGradient>
+    <radialGradient id="tad-back-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#658060"/><stop offset="1" stop-color="#1f3a1a"/>
+    </radialGradient>
+    <linearGradient id="tad-back-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tad-back-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#fbedc4"/><stop offset="1" stop-color="#f5d780"/>
+    </radialGradient>
+    <filter id="tad-back-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1f3a1a" flood-opacity="0.28"/></filter>
+    <filter id="tad-back-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-back-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1f3a1a" flood-opacity="0.35"/></filter>
+    <filter id="tad-back-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="tad-back-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="tad-back-h-clipHead"><ellipse cx="200" cy="225" rx="100" ry="84"/></clipPath>
+  </defs>
+    <g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-back-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-back-h-fur)"/>
+        </g>
+    <path d="M300,225L299.1,236L296.6,246.7L296.1,258.4L286.6,267L282.5,278.2L270.7,284.4L263.3,294.3L250,297.7L238.3,302.6L225.9,306.1L213.1,308.3L200,309L186.9,308.3L174.1,306.1L161.7,302.6L148,300.7L139.1,291.6L126.5,286.8L120.7,276.1L109.9,268.7L107.6,257.1L103.4,246.7L100.9,236L100,225L100.9,214L103.4,203.3L107.6,192.9L113.4,183L120.7,173.9L129.3,165.6L139.1,158.4L150,152.3L161.7,147.4L174.1,143.9L186.9,141.7L200,141L213.1,141.7L225.9,143.9L238.3,147.4L250,152.3L260.9,158.4L270.7,165.6L279.3,173.9L286.6,183L292.4,192.9L296.6,203.3L299.1,214Z" fill="url(#tad-back-h-fur)" filter="url(#tad-back-h-sh2)"/>
+    <g clip-path="url(#tad-back-h-clipHead)"><path d="M300,225L299.1,236L296.6,246.7L296.1,258.4L286.6,267L282.5,278.2L270.7,284.4L263.3,294.3L250,297.7L238.3,302.6L225.9,306.1L213.1,308.3L200,309L186.9,308.3L174.1,306.1L161.7,302.6L148,300.7L139.1,291.6L126.5,286.8L120.7,276.1L109.9,268.7L107.6,257.1L103.4,246.7L100.9,236L100,225L100.9,214L103.4,203.3L107.6,192.9L113.4,183L120.7,173.9L129.3,165.6L139.1,158.4L150,152.3L161.7,147.4L174.1,143.9L186.9,141.7L200,141L213.1,141.7L225.9,143.9L238.3,147.4L250,152.3L260.9,158.4L270.7,165.6L279.3,173.9L286.6,183L292.4,192.9L296.6,203.3L299.1,214Z" fill="url(#tad-back-h-rim)" opacity="0.5"/></g>
+    <g transform="translate(134,204.52)">
+          <circle r="40" fill="url(#tad-back-h-fur)"/>
+        </g><g transform="translate(266,204.52)">
+          <circle r="40" fill="url(#tad-back-h-fur)"/>
+        </g>
+    
+    
+  </g></g></g></g></svg>
+      <text x="190" y="758" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Back</text></g></svg>

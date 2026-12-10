@@ -43,7 +43,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To let someone rely on him back.
 - **Voice:** Light tenor, fast, clipped consonants, laughs mid-sentence.
 - **Palette:** fur #d9682a, light fur #f6e6cf, dark #3a2418, accent #2f8a6d
-- **Files:** [expression sheet](./rook/sheet.svg), one SVG per reaction in `characters/rook/`
+- **Files:** [expression sheet](./rook/sheet.svg), [full-body turnaround](./rook/turnaround.svg), one SVG per reaction and per body view in `characters/rook/`
+
+![Rook turnaround](./rook/turnaround.svg)
 
 ## Bramble the Bear
 
@@ -58,7 +60,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To say what he feels before it is too late.
 - **Voice:** Deep, warm, unhurried. Long pauses that mean he is thinking, not finished.
 - **Palette:** fur #7a4a2a, light fur #c9976a, dark #2b1a10, accent #e9d8b4
-- **Files:** [expression sheet](./bramble/sheet.svg), one SVG per reaction in `characters/bramble/`
+- **Files:** [expression sheet](./bramble/sheet.svg), [full-body turnaround](./bramble/turnaround.svg), one SVG per reaction and per body view in `characters/bramble/`
+
+![Bramble turnaround](./bramble/turnaround.svg)
 
 ## Pip the Rabbit
 
@@ -73,7 +77,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To believe she belongs in the room.
 - **Voice:** Bright, breathy, speeds up when nervous, cracks on high notes.
 - **Palette:** fur #b9aecb, light fur #f1ecf5, dark #3b3146, accent #f0a73b
-- **Files:** [expression sheet](./pip/sheet.svg), one SVG per reaction in `characters/pip/`
+- **Files:** [expression sheet](./pip/sheet.svg), [full-body turnaround](./pip/turnaround.svg), one SVG per reaction and per body view in `characters/pip/`
+
+![Pip turnaround](./pip/turnaround.svg)
 
 ## Professor Ottoline the Owl
 
@@ -88,7 +94,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To let the young ones make their own mistakes.
 - **Voice:** Low alto, measured, every consonant placed. Devastating one-liners delivered flat.
 - **Palette:** fur #9a6a3c, light fur #ead9b8, dark #3a2a18, accent #5a3e8a
-- **Files:** [expression sheet](./ottoline/sheet.svg), one SVG per reaction in `characters/ottoline/`
+- **Files:** [expression sheet](./ottoline/sheet.svg), [full-body turnaround](./ottoline/turnaround.svg), one SVG per reaction and per body view in `characters/ottoline/`
+
+![Professor Ottoline turnaround](./ottoline/turnaround.svg)
 
 ## Dex the Raccoon
 
@@ -103,7 +111,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** A place he is not afraid of being thrown out of.
 - **Voice:** Raspy baritone, lazy drawl, sudden bursts of speed when excited.
 - **Palette:** fur #8c8d93, light fur #dfe0e4, dark #26262c, accent #d94b5a
-- **Files:** [expression sheet](./dex/sheet.svg), one SVG per reaction in `characters/dex/`
+- **Files:** [expression sheet](./dex/sheet.svg), [full-body turnaround](./dex/turnaround.svg), one SVG per reaction and per body view in `characters/dex/`
+
+![Dex turnaround](./dex/turnaround.svg)
 
 ## Sable the Deer
 
@@ -118,7 +128,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To love the ordinary days too.
 - **Voice:** Soft mezzo, musical, trailing sentences that end in questions.
 - **Palette:** fur #c48c58, light fur #f3e3cc, dark #3f2a18, accent #d96b8a
-- **Files:** [expression sheet](./sable/sheet.svg), one SVG per reaction in `characters/sable/`
+- **Files:** [expression sheet](./sable/sheet.svg), [full-body turnaround](./sable/turnaround.svg), one SVG per reaction and per body view in `characters/sable/`
+
+![Sable turnaround](./sable/turnaround.svg)
 
 ## Lorne the Wolf
 
@@ -133,7 +145,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To be known.
 - **Voice:** Gravel bass, quiet, every word costs him something.
 - **Palette:** fur #5a5f6b, light fur #c9ccd4, dark #1e2026, accent #2e4a7a
-- **Files:** [expression sheet](./lorne/sheet.svg), one SVG per reaction in `characters/lorne/`
+- **Files:** [expression sheet](./lorne/sheet.svg), [full-body turnaround](./lorne/turnaround.svg), one SVG per reaction and per body view in `characters/lorne/`
+
+![Lorne turnaround](./lorne/turnaround.svg)
 
 ## Tad the Frog
 
@@ -148,7 +162,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To be liked when he is quiet.
 - **Voice:** Nasal, elastic, swoops from whisper to bellow in one word.
 - **Palette:** fur #5faa4a, light fur #d9ec9a, dark #1f3a1a, accent #f0c23b
-- **Files:** [expression sheet](./tad/sheet.svg), one SVG per reaction in `characters/tad/`
+- **Files:** [expression sheet](./tad/sheet.svg), [full-body turnaround](./tad/turnaround.svg), one SVG per reaction and per body view in `characters/tad/`
+
+![Tad turnaround](./tad/turnaround.svg)
 
 ## Cleo the Cat
 
@@ -163,7 +179,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To be soft in public.
 - **Voice:** Smoky, slow, purrs on vowels, bites off the ends of words she disapproves of.
 - **Palette:** fur #c77f3d, light fur #f6e8d6, dark #3b2412, accent #3b2d6b
-- **Files:** [expression sheet](./cleo/sheet.svg), one SVG per reaction in `characters/cleo/`
+- **Files:** [expression sheet](./cleo/sheet.svg), [full-body turnaround](./cleo/turnaround.svg), one SVG per reaction and per body view in `characters/cleo/`
+
+![Cleo turnaround](./cleo/turnaround.svg)
 
 ## Hamish the Pig
 
@@ -178,7 +196,15 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To let the town carry him once in a while.
 - **Voice:** Booming, breathy, rolls his vowels, every sentence sounds like a toast.
 - **Palette:** fur #e8a090, light fur #f8d7cc, dark #5a2d28, accent #3f6b3a
-- **Files:** [expression sheet](./hamish/sheet.svg), one SVG per reaction in `characters/hamish/`
+- **Files:** [expression sheet](./hamish/sheet.svg), [full-body turnaround](./hamish/turnaround.svg), one SVG per reaction and per body view in `characters/hamish/`
+
+![Hamish turnaround](./hamish/turnaround.svg)
+
+## Full bodies
+
+Every character also has a four-view turnaround (front, three-quarter, side, back) in a neutral standing pose, drawn with the same head rig scaled onto a chibi body of roughly three heads. Heights are relative to Bramble, the tallest: see [lineup.svg](./lineup.svg). Body builds, outfits, tails and feet are set per character in `tools/build-turnarounds.mjs`.
+
+![Cast lineup](./lineup.svg)
 
 ## Relationships
 
