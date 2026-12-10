@@ -291,7 +291,105 @@ export function createPoolDeckMaps(repeatX = 6, repeatY = 6): PBRMaterialMaps {
   };
 }
 
-export type EnvPreset = "london_sunny" | "london_overcast" | "science_studio" | "vegas_pool";
+/** Procedural warm walnut/oak wood planks for corporate office floors & conference tables. */
+export function createWoodMaps(repeatX = 4, repeatY = 4, dark = false): PBRMaterialMaps {
+  const sz = 256;
+  const [ac, ag] = makeCanvas(sz, sz);
+  const [rc, rg] = makeCanvas(sz, sz);
+  const h = new Float32Array(sz * sz).fill(0.5);
+  const rnd = seededRand(dark ? 505 : 606);
+
+  const baseR = dark ? 72 : 124;
+  const baseG = dark ? 44 : 84;
+  const baseB = dark ? 28 : 54;
+  ag.fillStyle = `rgb(${baseR},${baseG},${baseB})`;
+  ag.fillRect(0, 0, sz, sz);
+  rg.fillStyle = dark ? "#585858" : "#787878";
+  rg.fillRect(0, 0, sz, sz);
+
+  const planks = 6;
+  const ph = sz / planks;
+  for (let p = 0; p < planks; p++) {
+    const shade = Math.round((rnd() - 0.5) * 18);
+    ag.fillStyle = `rgb(${baseR + shade},${baseG + Math.round(shade * 0.7)},${baseB + Math.round(shade * 0.5)})`;
+    ag.fillRect(0, p * ph + 1, sz, ph - 2);
+    for (let g = 0; g < 18; g++) {
+      const y = p * ph + rnd() * ph;
+      ag.fillStyle = `rgba(24,14,8,${(0.06 + rnd() * 0.1).toFixed(2)})`;
+      ag.fillRect(0, y, sz, 1.5);
+    }
+    // Plank seam
+    ag.fillStyle = "rgba(18,10,6,0.45)";
+    ag.fillRect(0, p * ph, sz, 2);
+    for (let x = 0; x < sz; x++) {
+      const yi = Math.min(sz - 1, Math.floor(p * ph));
+      h[yi * sz + x] = 0.15;
+    }
+  }
+  const normalMap = buildNormalFromHeight(h, sz, sz, 1.5);
+  normalMap.repeat.set(repeatX, repeatY);
+  return {
+    map: finishTex(ac, repeatX, repeatY, true),
+    roughnessMap: finishTex(rc, repeatX, repeatY, false),
+    normalMap,
+  };
+}
+
+/** Procedural polished dark executive marble tile for the 40th-floor CEO boardroom. */
+export function createMarbleMaps(repeatX = 5, repeatY = 5): PBRMaterialMaps {
+  const sz = 256;
+  const [ac, ag] = makeCanvas(sz, sz);
+  const [rc, rg] = makeCanvas(sz, sz);
+  const h = new Float32Array(sz * sz).fill(0.7);
+  const rnd = seededRand(707);
+
+  ag.fillStyle = "#262c38";
+  ag.fillRect(0, 0, sz, sz);
+  rg.fillStyle = "#363636";
+  rg.fillRect(0, 0, sz, sz);
+
+  // Subtle gold/cream marble veining
+  for (let v = 0; v < 22; v++) {
+    ag.strokeStyle = v % 3 === 0 ? "rgba(218,192,140,0.16)" : "rgba(165,180,205,0.12)";
+    ag.lineWidth = 1 + rnd() * 2.2;
+    ag.beginPath();
+    let x = rnd() * sz;
+    let y = rnd() * sz;
+    ag.moveTo(x, y);
+    for (let s = 0; s < 5; s++) {
+      x += (rnd() - 0.35) * 70;
+      y += (rnd() - 0.35) * 70;
+      ag.lineTo(x, y);
+    }
+    ag.stroke();
+  }
+  // Subtle tile grout lines
+  ag.strokeStyle = "rgba(12,14,20,0.45)";
+  ag.lineWidth = 2;
+  for (const p of [0, 128]) {
+    ag.beginPath();
+    ag.moveTo(p, 0);
+    ag.lineTo(p, sz);
+    ag.moveTo(0, p);
+    ag.lineTo(sz, p);
+    ag.stroke();
+  }
+  const normalMap = buildNormalFromHeight(h, sz, sz, 1.1);
+  normalMap.repeat.set(repeatX, repeatY);
+  return {
+    map: finishTex(ac, repeatX, repeatY, true),
+    roughnessMap: finishTex(rc, repeatX, repeatY, false),
+    normalMap,
+  };
+}
+
+export type EnvPreset =
+  | "london_sunny"
+  | "london_overcast"
+  | "science_studio"
+  | "vegas_pool"
+  | "office_sunset"
+  | "boardroom_gold";
 
 /** Build a procedural PMREM environment texture for glossy clearcoat cars, glass towers, and water. */
 export function createProceduralEnvMap(gl: THREE.WebGLRenderer, preset: EnvPreset): THREE.Texture {
@@ -303,6 +401,8 @@ export function createProceduralEnvMap(gl: THREE.WebGLRenderer, preset: EnvPrese
     london_overcast: { sky: "#7e8fa3", ground: "#4a4e54", sun: "#d6e0eb", sunPos: [2, 10, 4] },
     science_studio: { sky: "#203459", ground: "#181d2b", sun: "#ffdf99", sunPos: [6, 8, 6] },
     vegas_pool: { sky: "#5ab0f5", ground: "#d6be96", sun: "#fff6cc", sunPos: [-7, 13, -5] },
+    office_sunset: { sky: "#a8c7e8", ground: "#544032", sun: "#ffe7bd", sunPos: [9, 10, -8] },
+    boardroom_gold: { sky: "#2b3e64", ground: "#221d1a", sun: "#ffd480", sunPos: [-8, 9, -9] },
   };
   const cfg = configs[preset];
 

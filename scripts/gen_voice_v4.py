@@ -36,17 +36,29 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--text", required=True, help="Narration text or path to text/markdown file")
     ap.add_argument("--out-dir", required=True)
-    ap.add_argument("--voice-id", default="pNInz6obpgDQGcFmaJgB", help="ElevenLabs voice ID (default Adam)")
+    ap.add_argument("--voice-id", default="", help="ElevenLabs voice ID (defaults to ELEVENLABS_VOICE_ID or Adam)")
     ap.add_argument("--model", default="eleven_v4")
     ap.add_argument("--speed", type=float, default=1.12)
     args = ap.parse_args()
 
-    api_key = os.environ.get("ELEVEN_API_KEY") or os.environ.get("ELEVENLABS_API_KEY")
+    raw_key = os.environ.get("ELEVENLABS_API_KEY") or os.environ.get("ELEVEN_API_KEY") or ""
+    api_key = ""
+    env_voice_id = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+    if "\n" in raw_key or "=" in raw_key:
+        for line in raw_key.splitlines():
+            line = line.strip()
+            if line.startswith("ELEVENLABS_API_KEY="):
+                api_key = line.split("=", 1)[1].strip()
+            elif line.startswith("ELEVENLABS_VOICE_ID=") and not env_voice_id:
+                env_voice_id = line.split("=", 1)[1].strip()
+    if not api_key:
+        api_key = raw_key.strip()
     if not api_key:
         raise SystemExit("Missing ELEVEN_API_KEY or ELEVENLABS_API_KEY in environment.")
+    voice_id = args.voice_id or env_voice_id or "pNInz6obpgDQGcFmaJgB"
 
     text = open(args.text, "r", encoding="utf-8").read().strip() if os.path.exists(args.text) else args.text
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{args.voice_id}/with-timestamps"
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps"
     payload = json.dumps({
         "text": text,
         "model_id": args.model,

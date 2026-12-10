@@ -118,6 +118,80 @@ function drawHeldProp(ctx: CanvasRenderingContext2D, prop: AnimalFrameState["hel
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
+  } else if (prop === "resume") {
+    ctx.rotate(-0.14);
+    ctx.fillStyle = "#faf8f2";
+    ctx.strokeStyle = "#141418";
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.roundRect(-14, -44, 62, 82, 5);
+    ctx.fill();
+    ctx.stroke();
+    // Header bar
+    ctx.fillStyle = "#3b2d6b";
+    ctx.fillRect(-4, -34, 42, 10);
+    // Resume lines
+    ctx.fillStyle = "#2b2b34";
+    ctx.fillRect(-4, -16, 36, 5);
+    ctx.fillRect(-4, -5, 42, 5);
+    ctx.fillRect(-4, 6, 30, 5);
+    ctx.fillStyle = "#e05a3a";
+    ctx.fillRect(-4, 20, 26, 7);
+  } else if (prop === "coffee_mug") {
+    ctx.fillStyle = "#f4f6fa";
+    ctx.strokeStyle = "#141418";
+    ctx.lineWidth = 4;
+    // Handle
+    ctx.beginPath();
+    ctx.arc(38, 0, 14, -Math.PI * 0.5, Math.PI * 0.5);
+    ctx.stroke();
+    // Cup body
+    ctx.beginPath();
+    ctx.roundRect(-6, -24, 46, 50, 8);
+    ctx.fill();
+    ctx.stroke();
+    // Coffee top
+    ctx.fillStyle = "#4b2e1b";
+    ctx.fillRect(0, -20, 34, 8);
+    ctx.fillStyle = "#141418";
+    ctx.font = "900 13px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("HR", 17, 10);
+  } else if (prop === "ceo_trophy") {
+    ctx.rotate(-0.1);
+    ctx.fillStyle = "#f5c542";
+    ctx.strokeStyle = "#141418";
+    ctx.lineWidth = 4;
+    // Cup
+    ctx.beginPath();
+    ctx.roundRect(-8, -42, 52, 42, [6, 6, 20, 20]);
+    ctx.fill();
+    ctx.stroke();
+    // Stem + base
+    ctx.fillRect(12, 0, 12, 16);
+    ctx.strokeRect(12, 0, 12, 16);
+    ctx.fillStyle = "#4a2e18";
+    ctx.beginPath();
+    ctx.roundRect(-4, 14, 44, 14, 4);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = "#141418";
+    ctx.font = "900 14px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("CEO", 18, -16);
+  } else if (prop === "laser_pointer") {
+    ctx.rotate(-0.45);
+    ctx.fillStyle = "#cfd6e0";
+    ctx.strokeStyle = "#141418";
+    ctx.lineWidth = 3.5;
+    ctx.beginPath();
+    ctx.roundRect(-8, -6, 68, 12, 6);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = "#ff2424";
+    ctx.beginPath();
+    ctx.arc(62, 0, 6, 0, Math.PI * 2);
+    ctx.fill();
   }
   ctx.restore();
 }
@@ -162,10 +236,10 @@ export class AnimalRig2D {
 
     this.texture = new THREE.CanvasTexture(this.canvas);
     this.texture.colorSpace = THREE.SRGBColorSpace;
-    this.texture.anisotropy = 8;
-    this.texture.minFilter = THREE.LinearMipmapLinearFilter;
+    this.texture.anisotropy = 4;
+    this.texture.minFilter = THREE.LinearFilter;
     this.texture.magFilter = THREE.LinearFilter;
-    this.texture.generateMipmaps = true;
+    this.texture.generateMipmaps = false;
 
     const geo = new THREE.PlaneGeometry(this.worldW, this.worldH);
 

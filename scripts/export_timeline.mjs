@@ -69,7 +69,7 @@ for (const s of shots) {
   if (s.label.includes("cloudy")) {
     sfxEvents.push({ frame: s.a, type: "rain", dur: (s.b - s.a) / fps, gain: 0.85 });
   }
-  if (s.label.includes("946")) {
+  if (s.label.includes("946") || s.label.includes("coins")) {
     sfxEvents.push({ frame: s.a + 12, type: "coins", gain: 0.95 });
     sfxEvents.push({ frame: s.a + 15, type: "pop", gain: 0.9 });
   }

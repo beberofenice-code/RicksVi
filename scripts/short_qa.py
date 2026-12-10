@@ -58,9 +58,9 @@ def main() -> None:
         _, _, a_err = run_cmd([
             "ffmpeg", "-i", mp4, "-af", "ebur128=peak=true", "-vn", "-f", "null", "-"
         ])
-        m = re.search(r"I:\s*([-\d.]+)\s*LUFS", a_err)
-        if m:
-            lufs = float(m.group(1))
+        matches = re.findall(r"I:\s*([-\d.]+)\s*LUFS", a_err)
+        if matches:
+            lufs = float(matches[-1])
             if not (-16.0 <= lufs <= -12.0):
                 issues.append(f"Integrated loudness {lufs} LUFS outside [-16, -12] target")
 

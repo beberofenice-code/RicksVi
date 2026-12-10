@@ -11,7 +11,11 @@
     "timeline:fryscraper": "node scripts/export_timeline.mjs --story src/scenes/fryscraperStory.ts --out out/fryscraper/timeline.json",
     "audio:fryscraper": "python3 audio/mix.py --timeline out/fryscraper/timeline.json --out out/fryscraper/mix.wav",
     "render:fryscraper": "node scripts/render.mjs render-shots --comp FryscraperShort --timeline out/fryscraper/timeline.json --audio out/fryscraper/mix.wav --out out/fryscraper/fryscraper-720p.mp4",
-    "qa:fryscraper": "python3 scripts/short_qa.py out/fryscraper/fryscraper-720p.mp4 out/fryscraper/qa out/fryscraper/shots_qa.json"
+    "qa:fryscraper": "python3 scripts/short_qa.py out/fryscraper/fryscraper-720p.mp4 out/fryscraper/qa out/fryscraper/shots_qa.json",
+    "timeline:cat-ceo": "node scripts/export_timeline.mjs --story src/scenes/catCeoStory.ts --out out/cat-ceo/timeline.json",
+    "audio:cat-ceo": "python3 audio/mix.py --timeline out/cat-ceo/timeline.json --voice voice/cat-ceo/voice.wav --out out/cat-ceo/mix.wav",
+    "render:cat-ceo": "node scripts/render.mjs render-shots --comp CatCeoShort --timeline out/cat-ceo/timeline.json --audio out/cat-ceo/mix.wav --out out/cat-ceo/cat-ceo-720p.mp4",
+    "qa:cat-ceo": "python3 scripts/short_qa.py out/cat-ceo/cat-ceo-720p.mp4 out/cat-ceo/qa out/cat-ceo/shots_qa.json"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

@@ -96,8 +96,8 @@ interface BlurStage {
   rot: number;
 }
 
-const PRE_STAGE: BlurStage = { taps: 16, spread: 0.29, nearTaps: 0, rot: 0.61 };
-const MAIN_STAGE: BlurStage = { taps: 64, spread: 0.96, nearTaps: 32, rot: 0.0 };
+const PRE_STAGE: BlurStage = { taps: 8, spread: 0.30, nearTaps: 0, rot: 0.61 };
+const MAIN_STAGE: BlurStage = { taps: 20, spread: 0.96, nearTaps: 8, rot: 0.0 };
 
 export class ThinLensBokehEffect extends Effect {
   constructor({
@@ -157,7 +157,7 @@ export const CinematicPostFX: React.FC<PostFXProps> = ({
       luminanceThreshold: bloomThreshold,
       luminanceSmoothing: 0.22,
       mipmapBlur: true,
-      levels: 6,
+      levels: 4,
       radius: bloomRadius,
     });
     const tone = new ToneMappingEffect({ mode: ToneMappingMode.ACES_FILMIC });
@@ -184,7 +184,7 @@ export const CinematicPostFX: React.FC<PostFXProps> = ({
   fx.vignette.darkness = vignetteDarkness;
 
   return (
-    <EffectComposer multisampling={4}>
+    <EffectComposer multisampling={0}>
       <primitive object={fx.pre} dispose={null} />
       <primitive object={fx.main} dispose={null} />
       <primitive object={fx.bloom} dispose={null} />

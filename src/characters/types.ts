@@ -90,7 +90,18 @@ export interface AnimalFrameState {
   /** Squash & stretch vertical scale (1.0 = normal, <1 = squash, >1 = stretch). */
   squashY?: number;
   /** Optional small held 2D prop drawn near the character's hand. */
-  heldProp?: "none" | "frying_pan" | "baguette" | "pointer" | "cash_stack" | "sunglasses_cup" | "mirror_chunk";
+  heldProp?:
+    | "none"
+    | "frying_pan"
+    | "baguette"
+    | "pointer"
+    | "cash_stack"
+    | "sunglasses_cup"
+    | "mirror_chunk"
+    | "resume"
+    | "coffee_mug"
+    | "ceo_trophy"
+    | "laser_pointer";
   /** Scene lighting tint & rim matching the 3D world. */
   light?: SceneLightInfo;
 }
