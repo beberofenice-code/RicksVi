@@ -1,0 +1,1810 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1790" width="1300" height="1790">
+  <rect width="1300" height="1790" fill="#efe9dd"/>
+  <text x="20" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Cleo · Cat</text>
+  <text x="20" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Expression sheet · 16 human reactions · 2.5D layered rig</text>
+  <g transform="translate(20,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Neutral</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-neutral-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-neutral-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-neutral-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-neutral-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-neutral-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-neutral-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-neutral-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-neutral-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-neutral-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-neutral-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-neutral-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-neutral-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-neutral-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-neutral-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-neutral-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-neutral-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-neutral-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-neutral-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-neutral-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-neutral-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-neutral-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-neutral-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-neutral-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-neutral-fur)" filter="url(#cleo-sheet-neutral-sh2)"/>
+    <g clip-path="url(#cleo-sheet-neutral-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-neutral-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-neutral-fur2)" filter="url(#cleo-sheet-neutral-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,311)"><defs><linearGradient id="cleo-sheet-neutral-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-neutral-eyeL"><path d="M183.2205,217.2441 Q170.4882,188.596425 142.90155,192.840525 Q139.718475,208.7559 145.0236,225.7323 Q162,236.34255 183.2205,217.2441Z"/></clipPath>
+      <path d="M183.2205,217.2441 Q170.4882,188.596425 142.90155,192.840525 Q139.718475,208.7559 145.0236,225.7323 Q162,236.34255 183.2205,217.2441Z" fill="#fbfaf6" filter="url(#cleo-sheet-neutral-sh3)"/>
+      <g clip-path="url(#cleo-sheet-neutral-eyeL)">
+        <circle cx="161" cy="214" r="14.00553" fill="url(#cleo-sheet-neutral-iris)"/>
+        <circle cx="161" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,217.2441 Q170.4882,188.596425 142.90155,192.840525 Q139.718475,208.7559 145.0236,225.7323 Q162,236.34255 183.2205,217.2441Z" fill="url(#cleo-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M183.2205,217.2441 Q170.4882,188.596425 142.90155,192.840525 Q139.718475,208.7559 145.0236,225.7323 Q162,236.34255 183.2205,217.2441Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,193.90155 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-neutral-eyeR"><path d="M216.7795,217.2441 Q229.5118,188.596425 257.09845,192.840525 Q260.281525,208.7559 254.9764,225.7323 Q238,236.34255 216.7795,217.2441Z"/></clipPath>
+      <path d="M216.7795,217.2441 Q229.5118,188.596425 257.09845,192.840525 Q260.281525,208.7559 254.9764,225.7323 Q238,236.34255 216.7795,217.2441Z" fill="#fbfaf6" filter="url(#cleo-sheet-neutral-sh3)"/>
+      <g clip-path="url(#cleo-sheet-neutral-eyeR)">
+        <circle cx="239" cy="214" r="14.00553" fill="url(#cleo-sheet-neutral-iris)"/>
+        <circle cx="239" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,217.2441 Q229.5118,188.596425 257.09845,192.840525 Q260.281525,208.7559 254.9764,225.7323 Q238,236.34255 216.7795,217.2441Z" fill="url(#cleo-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.7795,217.2441 Q229.5118,188.596425 257.09845,192.840525 Q260.281525,208.7559 254.9764,225.7323 Q238,236.34255 216.7795,217.2441Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,193.90155 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,0) rotate(0,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,0) rotate(0,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,293 Q200,303 218,293" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-neutral-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-neutral-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Neutral</text></g><g transform="translate(340,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Joy</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-joy-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-joy-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-joy-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-joy-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-joy-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-joy-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-joy-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-joy-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-joy-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-joy-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-joy-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-joy-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-joy-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-joy-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-joy-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-joy-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-joy-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-joy-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-joy-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-joy-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-joy-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-joy-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-joy-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-joy-fur)" filter="url(#cleo-sheet-joy-sh2)"/>
+    <g clip-path="url(#cleo-sheet-joy-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-joy-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-joy-fur2)" filter="url(#cleo-sheet-joy-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.33" filter="url(#cleo-sheet-joy-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path transform="translate(94,182) scale(1)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(312,147.6) scale(0.8)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(294,115) scale(0.6)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,311)"><defs><linearGradient id="cleo-sheet-joy-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-joy-eyeL"><path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z"/></clipPath>
+      <path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z" fill="#fbfaf6" filter="url(#cleo-sheet-joy-sh3)"/>
+      <g clip-path="url(#cleo-sheet-joy-eyeL)">
+        <circle cx="161" cy="213" r="14.00553" fill="url(#cleo-sheet-joy-iris)"/>
+        <circle cx="161" cy="213" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="213" r="7.352903250000001" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="207.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="217.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z" fill="url(#cleo-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,196.7663175 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-joy-eyeR"><path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z"/></clipPath>
+      <path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z" fill="#fbfaf6" filter="url(#cleo-sheet-joy-sh3)"/>
+      <g clip-path="url(#cleo-sheet-joy-eyeR)">
+        <circle cx="239" cy="213" r="14.00553" fill="url(#cleo-sheet-joy-iris)"/>
+        <circle cx="239" cy="213" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="213" r="7.352903250000001" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="207.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="217.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z" fill="url(#cleo-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,196.7663175 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-6) rotate(4,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-6) rotate(-4,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,289 Q200,321 230,289 Q200,307 170,289Z" fill="#7a2a30" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M176,293 Q200,307 224,293 L224,297 Q200,301 176,297Z" fill="#fff"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-joy-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-joy-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Joy</text></g><g transform="translate(660,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Laughing</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-laugh-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-laugh-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-laugh-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-laugh-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-laugh-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-laugh-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-laugh-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-laugh-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-laugh-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-laugh-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-laugh-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-laugh-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-laugh-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-laugh-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-laugh-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-laugh-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-laugh-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-laugh-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-laugh-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-8,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-laugh-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-laugh-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-laugh-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-laugh-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-8,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-laugh-fur)" filter="url(#cleo-sheet-laugh-sh2)"/>
+    <g clip-path="url(#cleo-sheet-laugh-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-laugh-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-8,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-laugh-fur2)" filter="url(#cleo-sheet-laugh-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.385" filter="url(#cleo-sheet-laugh-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path d="M137.79000000000002,219 Q139.79000000000002,241 145.79000000000002,219 Q141.79000000000002,213 137.79000000000002,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/><path d="M254.20999999999998,219 Q260.21,241 262.21,219 Q258.21,213 254.20999999999998,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-8,200,311)"><defs><linearGradient id="cleo-sheet-laugh-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><path d="M140.7795,215 Q162,197.5 183.2205,215" stroke="#3b2412" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M216.7795,215 Q238,197.5 259.2205,215" stroke="#3b2412" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M147,183 Q162,173 177,181" transform="translate(0,-8) rotate(6,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-8) rotate(-6,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M167,285 Q200,293 233,285 Q230,339 200,341 Q170,339 167,285Z" fill="#7a2a30" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M171.5,289 Q200,297 228.5,289 L227,297 Q200,305 173,297Z" fill="#fff"/>
+              <ellipse cx="200" cy="331" rx="18" ry="12" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-8,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-laugh-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-laugh-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Laughing</text></g><g transform="translate(980,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Sad</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-sad-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-sad-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-sad-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-sad-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-sad-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-sad-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-sad-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-sad-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-sad-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-sad-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-sad-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-sad-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-sad-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-sad-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-sad-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-sad-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-sad-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-sad-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-sad-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(5,200,311)"><g transform="translate(146.68,171.08) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-sad-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-sad-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-sad-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-sad-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(5,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-sad-fur)" filter="url(#cleo-sheet-sad-sh2)"/>
+    <g clip-path="url(#cleo-sheet-sad-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-sad-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(5,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-sad-fur2)" filter="url(#cleo-sheet-sad-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(5,200,311)"><defs><linearGradient id="cleo-sheet-sad-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-sad-eyeL"><path d="M183.2205,216.183075 Q170.4882,194.69731875 142.90155,197.88039375 Q139.718475,209.816925 145.0236,222.549225 Q162,230.5069125 183.2205,216.183075Z"/></clipPath>
+      <path d="M183.2205,216.183075 Q170.4882,194.69731875 142.90155,197.88039375 Q139.718475,209.816925 145.0236,222.549225 Q162,230.5069125 183.2205,216.183075Z" fill="#fbfaf6" filter="url(#cleo-sheet-sad-sh3)"/>
+      <g clip-path="url(#cleo-sheet-sad-eyeL)">
+        <circle cx="155" cy="219" r="14.00553" fill="url(#cleo-sheet-sad-iris)"/>
+        <circle cx="155" cy="219" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="155" cy="219" r="7.703041500000001" fill="#120c0a"/>
+        
+        <circle cx="150.0980645" cy="213.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="159.201659" cy="223.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,216.183075 Q170.4882,194.69731875 142.90155,197.88039375 Q139.718475,209.816925 145.0236,222.549225 Q162,230.5069125 183.2205,216.183075Z" fill="url(#cleo-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="191.084625" width="50.440999999999995" height="13.957687499999999" fill="url(#cleo-sheet-sad-fur)" />
+      </g>
+      <path d="M183.2205,216.183075 Q170.4882,194.69731875 142.90155,197.88039375 Q139.718475,209.816925 145.0236,222.549225 Q162,230.5069125 183.2205,216.183075Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,198.6761625 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-sad-eyeR"><path d="M216.7795,216.183075 Q229.5118,194.69731875 257.09845,197.88039375 Q260.281525,209.816925 254.9764,222.549225 Q238,230.5069125 216.7795,216.183075Z"/></clipPath>
+      <path d="M216.7795,216.183075 Q229.5118,194.69731875 257.09845,197.88039375 Q260.281525,209.816925 254.9764,222.549225 Q238,230.5069125 216.7795,216.183075Z" fill="#fbfaf6" filter="url(#cleo-sheet-sad-sh3)"/>
+      <g clip-path="url(#cleo-sheet-sad-eyeR)">
+        <circle cx="233" cy="219" r="14.00553" fill="url(#cleo-sheet-sad-iris)"/>
+        <circle cx="233" cy="219" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="233" cy="219" r="7.703041500000001" fill="#120c0a"/>
+        
+        <circle cx="228.0980645" cy="213.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="237.201659" cy="223.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,216.183075 Q229.5118,194.69731875 257.09845,197.88039375 Q260.281525,209.816925 254.9764,222.549225 Q238,230.5069125 216.7795,216.183075Z" fill="url(#cleo-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="191.084625" width="50.440999999999995" height="13.957687499999999" fill="url(#cleo-sheet-sad-fur)" />
+      </g>
+      <path d="M216.7795,216.183075 Q229.5118,194.69731875 257.09845,197.88039375 Q260.281525,209.816925 254.9764,222.549225 Q238,230.5069125 216.7795,216.183075Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,198.6761625 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-2) rotate(-14,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-2) rotate(14,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,303 Q200,287 221,303" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(5,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-sad-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-sad-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Sad</text></g><g transform="translate(20,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Crying</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-cry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-cry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-cry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-cry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-cry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-cry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-cry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-cry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-cry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-cry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-cry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-cry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-cry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-cry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-cry-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-cry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-cry-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-cry-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-cry-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(3,200,311)"><g transform="translate(146.68,171.08) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-cry-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-cry-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-cry-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-cry-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(3,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-cry-fur)" filter="url(#cleo-sheet-cry-sh2)"/>
+    <g clip-path="url(#cleo-sheet-cry-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-cry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(3,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-cry-fur2)" filter="url(#cleo-sheet-cry-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.22000000000000003" filter="url(#cleo-sheet-cry-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M157,233.168 Q162,277.168 167,233.168 Q162,227.168 157,233.168Z"/>
+        <path d="M147,249.168 Q150,271.168 153,249.168 Q150,243.168 147,249.168Z" opacity="0.8"/>
+        <path d="M162,265.168 q-4,26 -6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M233,233.168 Q238,277.168 243,233.168 Q238,227.168 233,233.168Z"/>
+        <path d="M247,249.168 Q250,271.168 253,249.168 Q250,243.168 247,249.168Z" opacity="0.8"/>
+        <path d="M238,265.168 q4,26 6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(3,200,311)"><defs><linearGradient id="cleo-sheet-cry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-cry-eyeL"><path d="M183.2205,215.334255 Q170.4882,199.57803375 142.90155,201.91228875 Q139.718475,210.665745 145.0236,220.002765 Q162,225.8384025 183.2205,215.334255Z"/></clipPath>
+      <path d="M183.2205,215.334255 Q170.4882,199.57803375 142.90155,201.91228875 Q139.718475,210.665745 145.0236,220.002765 Q162,225.8384025 183.2205,215.334255Z" fill="#fbfaf6" filter="url(#cleo-sheet-cry-sh3)"/>
+      <g clip-path="url(#cleo-sheet-cry-eyeL)">
+        <circle cx="161" cy="218" r="14.00553" fill="url(#cleo-sheet-cry-iris)"/>
+        <circle cx="161" cy="218" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="218" r="8.403318" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="212.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="222.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,215.334255 Q170.4882,199.57803375 142.90155,201.91228875 Q139.718475,210.665745 145.0236,220.002765 Q162,225.8384025 183.2205,215.334255Z" fill="url(#cleo-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="195.328725" width="50.440999999999995" height="8.334255" fill="url(#cleo-sheet-cry-fur)" />
+      </g>
+      <path d="M183.2205,215.334255 Q170.4882,199.57803375 142.90155,201.91228875 Q139.718475,210.665745 145.0236,220.002765 Q162,225.8384025 183.2205,215.334255Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,202.4958525 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-cry-eyeR"><path d="M216.7795,215.334255 Q229.5118,199.57803375 257.09845,201.91228875 Q260.281525,210.665745 254.9764,220.002765 Q238,225.8384025 216.7795,215.334255Z"/></clipPath>
+      <path d="M216.7795,215.334255 Q229.5118,199.57803375 257.09845,201.91228875 Q260.281525,210.665745 254.9764,220.002765 Q238,225.8384025 216.7795,215.334255Z" fill="#fbfaf6" filter="url(#cleo-sheet-cry-sh3)"/>
+      <g clip-path="url(#cleo-sheet-cry-eyeR)">
+        <circle cx="239" cy="218" r="14.00553" fill="url(#cleo-sheet-cry-iris)"/>
+        <circle cx="239" cy="218" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="218" r="8.403318" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="212.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="222.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,215.334255 Q229.5118,199.57803375 257.09845,201.91228875 Q260.281525,210.665745 254.9764,220.002765 Q238,225.8384025 216.7795,215.334255Z" fill="url(#cleo-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="195.328725" width="50.440999999999995" height="8.334255" fill="url(#cleo-sheet-cry-fur)" />
+      </g>
+      <path d="M216.7795,215.334255 Q229.5118,199.57803375 257.09845,201.91228875 Q260.281525,210.665745 254.9764,220.002765 Q238,225.8384025 216.7795,215.334255Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,202.4958525 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-18,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(18,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M176,301 q8.100000000000001,-12 15.9,0 q8.100000000000001,12 15.9,0 q8.100000000000001,-12 15.9,0" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M182,303 Q200,319 218,303" fill="#7a2a30" opacity="0.8"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(3,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-cry-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-cry-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Crying</text></g><g transform="translate(340,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Angry</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-angry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-angry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-angry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-angry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-angry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-angry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-angry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-angry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-angry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-angry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-angry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-angry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-angry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-angry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-angry-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-angry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-angry-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-angry-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-angry-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-angry-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-angry-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-angry-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-angry-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-angry-fur)" filter="url(#cleo-sheet-angry-sh2)"/>
+    <g clip-path="url(#cleo-sheet-angry-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-angry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-angry-fur2)" filter="url(#cleo-sheet-angry-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,311)"><defs><linearGradient id="cleo-sheet-angry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-angry-eyeL"><path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z"/></clipPath>
+      <path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z" fill="#fbfaf6" filter="url(#cleo-sheet-angry-sh3)"/>
+      <g clip-path="url(#cleo-sheet-angry-eyeL)">
+        <circle cx="161" cy="214" r="14.00553" fill="url(#cleo-sheet-angry-iris)"/>
+        <circle cx="161" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="5.95235025" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z" fill="url(#cleo-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="192.14565" width="50.440999999999995" height="14.912609999999997" fill="url(#cleo-sheet-angry-fur)" />
+      </g>
+      <path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,199.631085 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-angry-eyeR"><path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z"/></clipPath>
+      <path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z" fill="#fbfaf6" filter="url(#cleo-sheet-angry-sh3)"/>
+      <g clip-path="url(#cleo-sheet-angry-eyeR)">
+        <circle cx="239" cy="214" r="14.00553" fill="url(#cleo-sheet-angry-iris)"/>
+        <circle cx="239" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="5.95235025" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z" fill="url(#cleo-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="192.14565" width="50.440999999999995" height="14.912609999999997" fill="url(#cleo-sheet-angry-fur)" />
+      </g>
+      <path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,199.631085 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,10) rotate(16,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,10) rotate(-16,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,293 Q200,285 230,293 Q200,307 170,293Z" fill="#fff" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M185,289 v12 M200,288 v14 M215,289 v12 M170,293 Q200,296 230,293" stroke="#3b2412" stroke-width="1.6" fill="none" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-angry-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-angry-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Angry</text></g><g transform="translate(660,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Furious</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-rage-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-rage-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-rage-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-rage-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-rage-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-rage-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-rage-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-rage-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-rage-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-rage-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-rage-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-rage-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-rage-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-rage-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-rage-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-rage-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-rage-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-rage-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-rage-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-2,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-rage-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-rage-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-rage-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-rage-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-2,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-rage-fur)" filter="url(#cleo-sheet-rage-sh2)"/>
+    <g clip-path="url(#cleo-sheet-rage-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-rage-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-2,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-rage-fur2)" filter="url(#cleo-sheet-rage-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.5" filter="url(#cleo-sheet-rage-soft)"><ellipse cx="200" cy="225" rx="77.4" ry="51.6" fill="#e23b3b"/></g><g stroke="#b3202a" stroke-width="4" stroke-linecap="round" fill="none"><path d="M145,175.12 h24 M157,163.12 v24 M171,185.12 h16 M179,177.12 v16"/></g><g fill="#fff" opacity="0.8" filter="url(#cleo-sheet-rage-soft2)"><circle cx="104" cy="199.2" r="12"/><circle cx="90" cy="185.2" r="9"/><circle cx="80" cy="169.2" r="6"/></g><g fill="#fff" opacity="0.8" filter="url(#cleo-sheet-rage-soft2)"><circle cx="296" cy="199.2" r="12"/><circle cx="310" cy="185.2" r="9"/><circle cx="320" cy="169.2" r="6"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-2,200,311)"><defs><linearGradient id="cleo-sheet-rage-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-rage-eyeL"><path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z"/></clipPath>
+      <path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z" fill="#fbfaf6" filter="url(#cleo-sheet-rage-sh3)"/>
+      <g clip-path="url(#cleo-sheet-rage-eyeL)">
+        <circle cx="161" cy="214" r="14.00553" fill="url(#cleo-sheet-rage-iris)"/>
+        <circle cx="161" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="4.201659" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z" fill="url(#cleo-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="187.90155000000001" width="50.440999999999995" height="11.729534999999998" fill="url(#cleo-sheet-rage-fur)" />
+      </g>
+      <path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,195.811395 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-rage-eyeR"><path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z"/></clipPath>
+      <path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z" fill="#fbfaf6" filter="url(#cleo-sheet-rage-sh3)"/>
+      <g clip-path="url(#cleo-sheet-rage-eyeR)">
+        <circle cx="239" cy="214" r="14.00553" fill="url(#cleo-sheet-rage-iris)"/>
+        <circle cx="239" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="4.201659" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z" fill="url(#cleo-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="187.90155000000001" width="50.440999999999995" height="11.729534999999998" fill="url(#cleo-sheet-rage-fur)" />
+      </g>
+      <path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,195.811395 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,14) rotate(24,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,14) rotate(-24,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M168.5,281 Q200,271 231.5,281 Q227,345 200,349 Q173,345 168.5,281Z" fill="#7a2a30" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M173,285 Q200,277 227,285 L221,293 L213.5,301 L206,293 L197,301 L188,293 L179,299Z" fill="#fff"/>
+              <path d="M185,335 Q200,319 215,335 Q200,345 185,335Z" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-2,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-rage-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-rage-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(84,265) rotate(-14)" filter="url(#cleo-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#cleo-sheet-rage-fur)"/>
+    <g stroke="#9a5210" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g><g transform="translate(316,265) rotate(14)" filter="url(#cleo-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#cleo-sheet-rage-fur)"/>
+    <g stroke="#9a5210" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Furious</text></g><g transform="translate(980,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Afraid</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-fear-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-fear-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-fear-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-fear-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-fear-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-fear-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-fear-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-fear-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-fear-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-fear-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-fear-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-fear-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-fear-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-fear-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-fear-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-fear-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-fear-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-fear-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-fear-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,311)"><g transform="translate(146.68,171.08) rotate(-8)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-fear-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-fear-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(8)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-fear-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-fear-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-fear-fur)" filter="url(#cleo-sheet-fear-sh2)"/>
+    <g clip-path="url(#cleo-sheet-fear-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-fear-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-fear-fur2)" filter="url(#cleo-sheet-fear-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.3" filter="url(#cleo-sheet-fear-soft)"><ellipse cx="200" cy="195" rx="68.8" ry="43" fill="#8fa7e8"/></g>
+    <g stroke="#3d4f8a" stroke-width="2.5" opacity="0.5" stroke-linecap="round"><path d="M160,149 v32"/><path d="M176,149 v28"/><path d="M192,149 v24"/><path d="M208,149 v24"/><path d="M224,149 v28"/><path d="M240,149 v32"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M254.92000000000002,171.36 Q261.92,143.36 268.92,171.36 Q261.92,183.36 254.92000000000002,171.36Z"/><path d="M277.92,185.36 Q281.92,167.36 285.92,185.36 Q281.92,193.36 277.92,185.36Z" opacity="0.8"/></g>
+      <ellipse cx="259.92" cy="165.36" rx="2" ry="4" fill="#fff" opacity="0.7"/><g stroke="#3b2412" stroke-width="2.5" stroke-linecap="round" opacity="0.45"><path d="M84,225 q-6,10 0,20 M74,205 q-6,10 0,20 M316,225 q6,10 0,20 M326,205 q6,10 0,20"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,311)"><defs><linearGradient id="cleo-sheet-fear-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-fear-eyeL"><path d="M183.2205,218.305125 Q170.4882,182.49553125 142.90155,187.80065625 Q139.718475,207.694875 145.0236,228.91537499999998 Q162,242.1781875 183.2205,218.305125Z"/></clipPath>
+      <path d="M183.2205,218.305125 Q170.4882,182.49553125 142.90155,187.80065625 Q139.718475,207.694875 145.0236,228.91537499999998 Q162,242.1781875 183.2205,218.305125Z" fill="#eef2ff" filter="url(#cleo-sheet-fear-sh3)"/>
+      <g clip-path="url(#cleo-sheet-fear-eyeL)">
+        <circle cx="161" cy="214" r="14.00553" fill="url(#cleo-sheet-fear-iris)"/>
+        <circle cx="161" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="3.8515207500000006" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,218.305125 Q170.4882,182.49553125 142.90155,187.80065625 Q139.718475,207.694875 145.0236,228.91537499999998 Q162,242.1781875 183.2205,218.305125Z" fill="url(#cleo-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M183.2205,218.305125 Q170.4882,182.49553125 142.90155,187.80065625 Q139.718475,207.694875 145.0236,228.91537499999998 Q162,242.1781875 183.2205,218.305125Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,189.1269375 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-fear-eyeR"><path d="M216.7795,218.305125 Q229.5118,182.49553125 257.09845,187.80065625 Q260.281525,207.694875 254.9764,228.91537499999998 Q238,242.1781875 216.7795,218.305125Z"/></clipPath>
+      <path d="M216.7795,218.305125 Q229.5118,182.49553125 257.09845,187.80065625 Q260.281525,207.694875 254.9764,228.91537499999998 Q238,242.1781875 216.7795,218.305125Z" fill="#eef2ff" filter="url(#cleo-sheet-fear-sh3)"/>
+      <g clip-path="url(#cleo-sheet-fear-eyeR)">
+        <circle cx="239" cy="214" r="14.00553" fill="url(#cleo-sheet-fear-iris)"/>
+        <circle cx="239" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="3.8515207500000006" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,218.305125 Q229.5118,182.49553125 257.09845,187.80065625 Q260.281525,207.694875 254.9764,228.91537499999998 Q238,242.1781875 216.7795,218.305125Z" fill="url(#cleo-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.7795,218.305125 Q229.5118,182.49553125 257.09845,187.80065625 Q260.281525,207.694875 254.9764,228.91537499999998 Q238,242.1781875 216.7795,218.305125Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,189.1269375 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-10) rotate(-10,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-10) rotate(10,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,291 Q200,281 221,291 Q224,323 200,329 Q176,323 179,291Z" fill="#7a2a30" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M182,294 Q200,286 218,294 L216.5,300 Q200,296 183.5,300Z" fill="#fff"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-fear-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-fear-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(90,255) rotate(-20) scale(1)" filter="url(#cleo-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-fear-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(310,255) rotate(20) scale(1)" filter="url(#cleo-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-fear-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Afraid</text></g><g transform="translate(20,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Surprised</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-surprise-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-surprise-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-surprise-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-surprise-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-surprise-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-surprise-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-surprise-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-surprise-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-surprise-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-surprise-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-surprise-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-surprise-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-surprise-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-surprise-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-surprise-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-surprise-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-surprise-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-surprise-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-surprise-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,311)"><g transform="translate(146.68,171.08) rotate(-8)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-surprise-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-surprise-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(8)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-surprise-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-surprise-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-surprise-fur)" filter="url(#cleo-sheet-surprise-sh2)"/>
+    <g clip-path="url(#cleo-sheet-surprise-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-surprise-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-surprise-fur2)" filter="url(#cleo-sheet-surprise-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><text x="302" y="173.4" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="72" fill="#f5c542" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(-8,302,173.4)">!</text>
+      <g stroke="#3b2412" stroke-width="3" stroke-linecap="round" opacity="0.6"><path d="M106.46925639128062,149 l-12.124355652982143,-6.999999999999999"/><path d="M146.00000000000003,108.00515477614286 l-6.9999999999999964,-12.124355652982143"/><path d="M200,93 l8.572527594031472e-16,-14"/><path d="M254,108.00515477614287 l7.000000000000002,-12.12435565298214"/><path d="M293.5307436087194,149 l12.124355652982143,-6.999999999999999"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,311)"><defs><linearGradient id="cleo-sheet-surprise-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-surprise-eyeL"><path d="M183.2205,218.51733 Q170.4882,181.2753525 142.90155,186.7926825 Q139.718475,207.48267 145.0236,229.55199 Q162,243.345315 183.2205,218.51733Z"/></clipPath>
+      <path d="M183.2205,218.51733 Q170.4882,181.2753525 142.90155,186.7926825 Q139.718475,207.48267 145.0236,229.55199 Q162,243.345315 183.2205,218.51733Z" fill="#fbfaf6" filter="url(#cleo-sheet-surprise-sh3)"/>
+      <g clip-path="url(#cleo-sheet-surprise-eyeL)">
+        <circle cx="161" cy="214" r="14.00553" fill="url(#cleo-sheet-surprise-iris)"/>
+        <circle cx="161" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="5.25207375" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,218.51733 Q170.4882,181.2753525 142.90155,186.7926825 Q139.718475,207.48267 145.0236,229.55199 Q162,243.345315 183.2205,218.51733Z" fill="url(#cleo-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M183.2205,218.51733 Q170.4882,181.2753525 142.90155,186.7926825 Q139.718475,207.48267 145.0236,229.55199 Q162,243.345315 183.2205,218.51733Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,188.172015 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-surprise-eyeR"><path d="M216.7795,218.51733 Q229.5118,181.2753525 257.09845,186.7926825 Q260.281525,207.48267 254.9764,229.55199 Q238,243.345315 216.7795,218.51733Z"/></clipPath>
+      <path d="M216.7795,218.51733 Q229.5118,181.2753525 257.09845,186.7926825 Q260.281525,207.48267 254.9764,229.55199 Q238,243.345315 216.7795,218.51733Z" fill="#fbfaf6" filter="url(#cleo-sheet-surprise-sh3)"/>
+      <g clip-path="url(#cleo-sheet-surprise-eyeR)">
+        <circle cx="239" cy="214" r="14.00553" fill="url(#cleo-sheet-surprise-iris)"/>
+        <circle cx="239" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="5.25207375" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,218.51733 Q229.5118,181.2753525 257.09845,186.7926825 Q260.281525,207.48267 254.9764,229.55199 Q238,243.345315 216.7795,218.51733Z" fill="url(#cleo-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.7795,218.51733 Q229.5118,181.2753525 257.09845,186.7926825 Q260.281525,207.48267 254.9764,229.55199 Q238,243.345315 216.7795,218.51733Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,188.172015 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-16) rotate(0,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-16) rotate(0,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><ellipse cx="200" cy="303" rx="13.5" ry="16.5" fill="#7a2a30" stroke="#3b2412" stroke-width="3"/>
+              <ellipse cx="200" cy="313" rx="9" ry="6" fill="#e2797f" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-surprise-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-surprise-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Surprised</text></g><g transform="translate(340,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Disgusted</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-disgust-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-disgust-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-disgust-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-disgust-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-disgust-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-disgust-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-disgust-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-disgust-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-disgust-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-disgust-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-disgust-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-disgust-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-disgust-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-disgust-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-disgust-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-disgust-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-disgust-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-disgust-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-disgust-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-disgust-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-disgust-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-disgust-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-disgust-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-disgust-fur)" filter="url(#cleo-sheet-disgust-sh2)"/>
+    <g clip-path="url(#cleo-sheet-disgust-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-disgust-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-disgust-fur2)" filter="url(#cleo-sheet-disgust-sh3)"/><g stroke="#813900" stroke-width="2.5" fill="none" opacity="0.6" stroke-linecap="round"><path d="M186,237 q6,6 0,12"/><path d="M214,237 q-6,6 0,12"/><path d="M200,233 q-2,6 0,10"/></g><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.35" filter="url(#cleo-sheet-disgust-soft)"><ellipse cx="200" cy="215" rx="60.199999999999996" ry="43" fill="#6fcf7a"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,311)"><defs><linearGradient id="cleo-sheet-disgust-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-disgust-eyeL"><path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z"/></clipPath>
+      <path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z" fill="#fbfaf6" filter="url(#cleo-sheet-disgust-sh3)"/>
+      <g clip-path="url(#cleo-sheet-disgust-eyeL)">
+        <circle cx="165" cy="212" r="14.00553" fill="url(#cleo-sheet-disgust-iris)"/>
+        <circle cx="165" cy="212" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="165" cy="212" r="6.3024885" fill="#120c0a"/>
+        
+        <circle cx="160.0980645" cy="206.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="169.201659" cy="216.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z" fill="url(#cleo-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="194.2677" width="50.440999999999995" height="14.912609999999999" fill="url(#cleo-sheet-disgust-fur)" />
+      </g>
+      <path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,201.54093 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-disgust-eyeR"><path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z"/></clipPath>
+      <path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z" fill="#fbfaf6" filter="url(#cleo-sheet-disgust-sh3)"/>
+      <g clip-path="url(#cleo-sheet-disgust-eyeR)">
+        <circle cx="243" cy="212" r="14.00553" fill="url(#cleo-sheet-disgust-iris)"/>
+        <circle cx="243" cy="212" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="243" cy="212" r="6.3024885" fill="#120c0a"/>
+        
+        <circle cx="238.0980645" cy="206.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="247.201659" cy="216.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z" fill="url(#cleo-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="194.2677" width="50.440999999999995" height="14.912609999999999" fill="url(#cleo-sheet-disgust-fur)" />
+      </g>
+      <path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,201.54093 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,4) rotate(8,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-6) rotate(-2,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,293 q9,10 18,0 q9,-10 18,0 q9,10 18,0" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M188,297 Q184,325 200,329 Q216,325 212,297Z" fill="#e2797f" stroke="#3b2412" stroke-width="2.5"/>
+              <path d="M200,303 v18" stroke="#a63d43" stroke-width="2" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-disgust-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-disgust-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Disgusted</text></g><g transform="translate(660,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: In love</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-love-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-love-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-love-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-love-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-love-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-love-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-love-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-love-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-love-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-love-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-love-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-love-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-love-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-love-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-love-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-love-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-love-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-love-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-love-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-5,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-love-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-love-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-love-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-love-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-5,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-love-fur)" filter="url(#cleo-sheet-love-sh2)"/>
+    <g clip-path="url(#cleo-sheet-love-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-love-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-5,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-love-fur2)" filter="url(#cleo-sheet-love-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.49500000000000005" filter="url(#cleo-sheet-love-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M142,245 l6,10 M152,243 l6,10 M162,245 l6,10 M258,245 l-6,10 M248,243 l-6,10 M238,245 l-6,10"/></g><path transform="translate(296,173.4) scale(1.6)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.95" filter="url(#cleo-sheet-love-sh3)"/><path transform="translate(330,143.3) scale(1)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.8" filter="url(#cleo-sheet-love-sh3)"/><path transform="translate(96,156.2) scale(1.2)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.85" filter="url(#cleo-sheet-love-sh3)"/><path transform="translate(276,119) scale(0.8)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.7" filter="url(#cleo-sheet-love-sh3)"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-5,200,311)"><defs><linearGradient id="cleo-sheet-love-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-love-eyeL"><path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z"/></clipPath>
+      <path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z" fill="#fbfaf6" filter="url(#cleo-sheet-love-sh3)"/>
+      <g clip-path="url(#cleo-sheet-love-eyeL)">
+        <circle cx="161" cy="212" r="14.00553" fill="url(#cleo-sheet-love-iris)"/>
+        <circle cx="161" cy="212" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="212" r="9.1035945" fill="#120c0a"/>
+        <path d="M161,220.19323505 C146.4342488,206.5378433 157.3585622,195.6135299 161,207.44820275 C164.6414378,195.6135299 175.5657512,206.5378433 161,220.19323505Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="156.0980645" cy="206.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="216.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z" fill="url(#cleo-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="192.14565" width="50.440999999999995" height="14.912609999999997" fill="url(#cleo-sheet-love-fur)" />
+      </g>
+      <path d="M183.2205,215.97087 Q170.4882,195.9174975 142.90155,198.88836750000002 Q139.718475,210.02913 145.0236,221.91261 Q162,229.339785 183.2205,215.97087Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,199.631085 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-love-eyeR"><path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z"/></clipPath>
+      <path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z" fill="#fbfaf6" filter="url(#cleo-sheet-love-sh3)"/>
+      <g clip-path="url(#cleo-sheet-love-eyeR)">
+        <circle cx="239" cy="212" r="14.00553" fill="url(#cleo-sheet-love-iris)"/>
+        <circle cx="239" cy="212" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="212" r="9.1035945" fill="#120c0a"/>
+        <path d="M239,220.19323505 C224.4342488,206.5378433 235.3585622,195.6135299 239,207.44820275 C242.6414378,195.6135299 253.5657512,206.5378433 239,220.19323505Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="234.0980645" cy="206.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="216.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z" fill="url(#cleo-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="192.14565" width="50.440999999999995" height="14.912609999999997" fill="url(#cleo-sheet-love-fur)" />
+      </g>
+      <path d="M216.7795,215.97087 Q229.5118,195.9174975 257.09845,198.88836750000002 Q260.281525,210.02913 254.9764,221.91261 Q238,229.339785 216.7795,215.97087Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,199.631085 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-6,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(6,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,293 Q200,311 221,293" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-5,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-love-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-love-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(182,359) rotate(12) scale(0.9)" filter="url(#cleo-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-love-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(218,359) rotate(-12) scale(0.9)" filter="url(#cleo-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-love-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">In love</text></g><g transform="translate(980,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Embarrassed</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-embarrassed-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-embarrassed-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-embarrassed-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-embarrassed-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-embarrassed-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-embarrassed-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-embarrassed-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-embarrassed-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-embarrassed-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-embarrassed-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-embarrassed-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-embarrassed-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-embarrassed-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-embarrassed-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-embarrassed-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-embarrassed-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-embarrassed-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-embarrassed-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-embarrassed-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-embarrassed-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-embarrassed-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-embarrassed-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-embarrassed-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-embarrassed-fur)" filter="url(#cleo-sheet-embarrassed-sh2)"/>
+    <g clip-path="url(#cleo-sheet-embarrassed-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-embarrassed-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-embarrassed-fur2)" filter="url(#cleo-sheet-embarrassed-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><g opacity="0.55" filter="url(#cleo-sheet-embarrassed-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M142,245 l6,10 M152,243 l6,10 M162,245 l6,10 M258,245 l-6,10 M248,243 l-6,10 M238,245 l-6,10"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M254.92000000000002,171.36 Q261.92,143.36 268.92,171.36 Q261.92,183.36 254.92000000000002,171.36Z"/><path d="M277.92,185.36 Q281.92,167.36 285.92,185.36 Q281.92,193.36 277.92,185.36Z" opacity="0.8"/></g>
+      <ellipse cx="259.92" cy="165.36" rx="2" ry="4" fill="#fff" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,311)"><defs><linearGradient id="cleo-sheet-embarrassed-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-embarrassed-eyeL"><path d="M183.2205,216.39528 Q170.4882,193.47714 142.90155,196.87242 Q139.718475,209.60472 145.0236,223.18584 Q162,231.67404 183.2205,216.39528Z"/></clipPath>
+      <path d="M183.2205,216.39528 Q170.4882,193.47714 142.90155,196.87242 Q139.718475,209.60472 145.0236,223.18584 Q162,231.67404 183.2205,216.39528Z" fill="#fbfaf6" filter="url(#cleo-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#cleo-sheet-embarrassed-eyeL)">
+        <circle cx="169" cy="216" r="14.00553" fill="url(#cleo-sheet-embarrassed-iris)"/>
+        <circle cx="169" cy="216" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="169" cy="216" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="164.0980645" cy="210.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="173.201659" cy="220.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,216.39528 Q170.4882,193.47714 142.90155,196.87242 Q139.718475,209.60472 145.0236,223.18584 Q162,231.67404 183.2205,216.39528Z" fill="url(#cleo-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="190.0236" width="50.440999999999995" height="9.39528" fill="url(#cleo-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M183.2205,216.39528 Q170.4882,193.47714 142.90155,196.87242 Q139.718475,209.60472 145.0236,223.18584 Q162,231.67404 183.2205,216.39528Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,197.72124 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-embarrassed-eyeR"><path d="M216.7795,216.39528 Q229.5118,193.47714 257.09845,196.87242 Q260.281525,209.60472 254.9764,223.18584 Q238,231.67404 216.7795,216.39528Z"/></clipPath>
+      <path d="M216.7795,216.39528 Q229.5118,193.47714 257.09845,196.87242 Q260.281525,209.60472 254.9764,223.18584 Q238,231.67404 216.7795,216.39528Z" fill="#fbfaf6" filter="url(#cleo-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#cleo-sheet-embarrassed-eyeR)">
+        <circle cx="247" cy="216" r="14.00553" fill="url(#cleo-sheet-embarrassed-iris)"/>
+        <circle cx="247" cy="216" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="247" cy="216" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="242.0980645" cy="210.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="251.201659" cy="220.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,216.39528 Q229.5118,193.47714 257.09845,196.87242 Q260.281525,209.60472 254.9764,223.18584 Q238,231.67404 216.7795,216.39528Z" fill="url(#cleo-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="190.0236" width="50.440999999999995" height="9.39528" fill="url(#cleo-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M216.7795,216.39528 Q229.5118,193.47714 257.09845,196.87242 Q260.281525,209.60472 254.9764,223.18584 Q238,231.67404 216.7795,216.39528Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,197.72124 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-10,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(10,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M189.5,299 Q200,293 210.5,299" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <ellipse cx="200" cy="304" rx="9" ry="4" fill="#3b2412" opacity="0.5"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-embarrassed-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-embarrassed-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(132.92000000000002,265) rotate(14) scale(0.95)" filter="url(#cleo-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-embarrassed-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(267.08,265) rotate(-14) scale(0.95)" filter="url(#cleo-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-embarrassed-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Embarrassed</text></g><g transform="translate(20,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Confused</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-confused-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-confused-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-confused-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-confused-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-confused-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-confused-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-confused-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-confused-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-confused-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-confused-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-confused-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-confused-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-confused-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-confused-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-confused-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-confused-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-confused-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-confused-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-confused-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(7,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-confused-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-confused-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-confused-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-confused-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(7,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-confused-fur)" filter="url(#cleo-sheet-confused-sh2)"/>
+    <g clip-path="url(#cleo-sheet-confused-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-confused-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(7,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-confused-fur2)" filter="url(#cleo-sheet-confused-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><text x="308" y="164.8" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="64" fill="#3b2d6b" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(12,308,164.8)">?</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(7,200,311)"><defs><linearGradient id="cleo-sheet-confused-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-confused-eyeL"><path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z"/></clipPath>
+      <path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z" fill="#fbfaf6" filter="url(#cleo-sheet-confused-sh3)"/>
+      <g clip-path="url(#cleo-sheet-confused-eyeL)">
+        <circle cx="156" cy="210" r="14.00553" fill="url(#cleo-sheet-confused-iris)"/>
+        <circle cx="156" cy="210" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="156" cy="210" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="151.0980645" cy="204.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="160.201659" cy="214.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z" fill="url(#cleo-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M183.2205,216.81969 Q170.4882,191.03678250000002 142.90155,194.8564725 Q139.718475,209.18031 145.0236,224.45907 Q162,234.008295 183.2205,216.81969Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,195.811395 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-confused-eyeR"><path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z"/></clipPath>
+      <path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z" fill="#fbfaf6" filter="url(#cleo-sheet-confused-sh3)"/>
+      <g clip-path="url(#cleo-sheet-confused-eyeR)">
+        <circle cx="234" cy="210" r="14.00553" fill="url(#cleo-sheet-confused-iris)"/>
+        <circle cx="234" cy="210" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="234" cy="210" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="229.0980645" cy="204.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="238.201659" cy="214.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z" fill="url(#cleo-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.7795,216.81969 Q229.5118,191.03678250000002 257.09845,194.8564725 Q260.281525,209.18031 254.9764,224.45907 Q238,234.008295 216.7795,216.81969Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,195.811395 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-12) rotate(6,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,4) rotate(-4,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,301 Q197,293 218,299" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(7,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-confused-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-confused-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(236,313) rotate(-30) scale(1)" filter="url(#cleo-sheet-confused-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#cleo-sheet-confused-fur)"/>
+    <g fill="#dd9553"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#bb7331" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Confused</text></g><g transform="translate(340,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Smug</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-smug-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-smug-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-smug-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-smug-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-smug-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-smug-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-smug-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-smug-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-smug-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-smug-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-smug-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-smug-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-smug-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-smug-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-smug-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-smug-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-smug-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-smug-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-smug-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-4,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-smug-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-smug-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-smug-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-smug-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-4,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-smug-fur)" filter="url(#cleo-sheet-smug-sh2)"/>
+    <g clip-path="url(#cleo-sheet-smug-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-smug-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-4,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-smug-fur2)" filter="url(#cleo-sheet-smug-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-4,200,311)"><defs><linearGradient id="cleo-sheet-smug-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-smug-eyeL"><path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z"/></clipPath>
+      <path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z" fill="#fbfaf6" filter="url(#cleo-sheet-smug-sh3)"/>
+      <g clip-path="url(#cleo-sheet-smug-eyeL)">
+        <circle cx="164" cy="215" r="14.00553" fill="url(#cleo-sheet-smug-iris)"/>
+        <circle cx="164" cy="215" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="164" cy="215" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="159.0980645" cy="209.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="168.201659" cy="219.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z" fill="url(#cleo-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="194.2677" width="50.440999999999995" height="17.459069999999997" fill="url(#cleo-sheet-smug-fur)" />
+      </g>
+      <path d="M183.2205,215.54646 Q170.4882,198.357855 142.90155,200.904315 Q139.718475,210.45354 145.0236,220.63938 Q162,227.00553 183.2205,215.54646Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,201.54093 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-smug-eyeR"><path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z"/></clipPath>
+      <path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z" fill="#fbfaf6" filter="url(#cleo-sheet-smug-sh3)"/>
+      <g clip-path="url(#cleo-sheet-smug-eyeR)">
+        <circle cx="242" cy="215" r="14.00553" fill="url(#cleo-sheet-smug-iris)"/>
+        <circle cx="242" cy="215" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="242" cy="215" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="237.0980645" cy="209.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="246.201659" cy="219.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z" fill="url(#cleo-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="194.2677" width="50.440999999999995" height="17.459069999999997" fill="url(#cleo-sheet-smug-fur)" />
+      </g>
+      <path d="M216.7795,215.54646 Q229.5118,198.357855 257.09845,200.904315 Q260.281525,210.45354 254.9764,220.63938 Q238,227.00553 216.7795,215.54646Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,201.54093 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-8) rotate(10,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(0,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,299 Q206,305 224,285" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M215,293 Q224,289 228.5,281" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-4,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-smug-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-smug-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Smug</text></g><g transform="translate(660,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Bored</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-bored-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-bored-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-bored-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-bored-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-bored-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-bored-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-bored-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-bored-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-bored-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-bored-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-bored-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-bored-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-bored-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-bored-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-bored-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-bored-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-bored-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-bored-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-bored-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,311)"><g transform="translate(146.68,171.08) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-bored-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-bored-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-bored-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-bored-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-bored-fur)" filter="url(#cleo-sheet-bored-sh2)"/>
+    <g clip-path="url(#cleo-sheet-bored-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-bored-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-bored-fur2)" filter="url(#cleo-sheet-bored-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><text x="296" y="182" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#3b2d6b" opacity="0.7">z</text><text x="316" y="156.2" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#3b2d6b" opacity="0.6">z</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,311)"><defs><linearGradient id="cleo-sheet-bored-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-bored-eyeL"><path d="M183.2205,215.12205 Q170.4882,200.7982125 142.90155,202.9202625 Q139.718475,210.87795 145.0236,219.36615 Q162,224.671275 183.2205,215.12205Z"/></clipPath>
+      <path d="M183.2205,215.12205 Q170.4882,200.7982125 142.90155,202.9202625 Q139.718475,210.87795 145.0236,219.36615 Q162,224.671275 183.2205,215.12205Z" fill="#fbfaf6" filter="url(#cleo-sheet-bored-sh3)"/>
+      <g clip-path="url(#cleo-sheet-bored-eyeL)">
+        <circle cx="167" cy="214" r="14.00553" fill="url(#cleo-sheet-bored-iris)"/>
+        <circle cx="167" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="167" cy="214" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="162.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="171.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,215.12205 Q170.4882,200.7982125 142.90155,202.9202625 Q139.718475,210.87795 145.0236,219.36615 Q162,224.671275 183.2205,215.12205Z" fill="url(#cleo-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="196.38975" width="50.440999999999995" height="16.61025" fill="url(#cleo-sheet-bored-fur)" />
+      </g>
+      <path d="M183.2205,215.12205 Q170.4882,200.7982125 142.90155,202.9202625 Q139.718475,210.87795 145.0236,219.36615 Q162,224.671275 183.2205,215.12205Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,203.450775 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-bored-eyeR"><path d="M216.7795,215.12205 Q229.5118,200.7982125 257.09845,202.9202625 Q260.281525,210.87795 254.9764,219.36615 Q238,224.671275 216.7795,215.12205Z"/></clipPath>
+      <path d="M216.7795,215.12205 Q229.5118,200.7982125 257.09845,202.9202625 Q260.281525,210.87795 254.9764,219.36615 Q238,224.671275 216.7795,215.12205Z" fill="#fbfaf6" filter="url(#cleo-sheet-bored-sh3)"/>
+      <g clip-path="url(#cleo-sheet-bored-eyeR)">
+        <circle cx="245" cy="214" r="14.00553" fill="url(#cleo-sheet-bored-iris)"/>
+        <circle cx="245" cy="214" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="245" cy="214" r="7.002765" fill="#120c0a"/>
+        
+        <circle cx="240.0980645" cy="208.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="249.201659" cy="218.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,215.12205 Q229.5118,200.7982125 257.09845,202.9202625 Q260.281525,210.87795 254.9764,219.36615 Q238,224.671275 216.7795,215.12205Z" fill="url(#cleo-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="196.38975" width="50.440999999999995" height="16.61025" fill="url(#cleo-sheet-bored-fur)" />
+      </g>
+      <path d="M216.7795,215.12205 Q229.5118,200.7982125 257.09845,202.9202625 Q260.281525,210.87795 254.9764,219.36615 Q238,224.671275 216.7795,215.12205Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,203.450775 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,2) rotate(-2,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(2,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,297 L218,297" stroke="#3b2412" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-bored-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-bored-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Bored</text></g><g transform="translate(980,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Cleo the Cat: Determined</title>
+  
+  <defs>
+    <radialGradient id="cleo-sheet-determined-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e39b59"/><stop offset="0.65" stop-color="#c77f3d"/><stop offset="1" stop-color="#a15917"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-determined-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fff2e0"/><stop offset="1" stop-color="#d8cab8"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-determined-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9914f"/><stop offset="1" stop-color="#a9611f"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-determined-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="cleo-sheet-determined-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b3d7b"/><stop offset="1" stop-color="#271c4a"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-determined-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#87efcb"/><stop offset="0.7" stop-color="#4bb38f"/><stop offset="1" stop-color="#056d49"/>
+    </radialGradient>
+    <radialGradient id="cleo-sheet-determined-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#816a58"/><stop offset="1" stop-color="#3b2412"/>
+    </radialGradient>
+    <linearGradient id="cleo-sheet-determined-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cleo-sheet-determined-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c4c0d3"/><stop offset="1" stop-color="#80779f"/>
+    </radialGradient>
+    <filter id="cleo-sheet-determined-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b2412" flood-opacity="0.28"/></filter>
+    <filter id="cleo-sheet-determined-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-determined-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b2412" flood-opacity="0.35"/></filter>
+    <filter id="cleo-sheet-determined-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="cleo-sheet-determined-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="cleo-sheet-determined-clipHead"><ellipse cx="200" cy="225" rx="86" ry="86"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#cleo-sheet-determined-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a7a1bc" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="#53467d" filter="url(#cleo-sheet-determined-sh2)"/>
+    <path d="M68,500 C68,327 130,285 200,285 C270,285 332,327 332,500Z" fill="url(#cleo-sheet-determined-rim)" opacity="0.5"/>
+    <path d="M154,281 Q200,341 246,281" fill="url(#cleo-sheet-determined-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,311)"><g transform="translate(146.68,171.08) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-determined-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-determined-earIn)" opacity="0.9"/>
+        </g><g transform="translate(253.32,171.08) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#cleo-sheet-determined-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#cleo-sheet-determined-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,311)">
+    <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-determined-fur)" filter="url(#cleo-sheet-determined-sh2)"/>
+    <g clip-path="url(#cleo-sheet-determined-clipHead)"><g fill="#954d0b" opacity="0.75">
+          <path d="M200,143 q-8,26 0,44 q8,-18 0,-44Z"/>
+          <path d="M174,149 q-10,22 -4,40 q10,-16 4,-40Z"/>
+          <path d="M226,149 q10,22 4,40 q-10,-16 -4,-40Z"/>
+          <path d="M116,235 q22,4 30,16 q-20,0 -30,-16Z"/>
+          <path d="M284,235 q-22,4 -30,16 q20,0 30,-16Z"/>
+          <path d="M120,261 q20,2 26,14 q-18,0 -26,-14Z"/>
+          <path d="M280,261 q-20,2 -26,14 q18,0 26,-14Z"/>
+        </g>
+      <path d="M286,225L285.3,236.2L283.1,247.3L282.6,259.2L274.5,268L271,279.4L260.8,285.8L254.4,296L243,299.5L232.9,304.5L222.3,308.1L211.2,310.3L200,311L188.8,310.3L177.7,308.1L167.1,304.5L155.3,302.5L147.6,293.2L136.8,288.2L131.8,277.4L122.5,269.7L120.5,257.9L116.9,247.3L114.7,236.2L114,225L114.7,213.8L116.9,202.7L120.5,192.1L125.5,182L131.8,172.6L139.2,164.2L147.6,156.8L157,150.5L167.1,145.5L177.7,141.9L188.8,139.7L200,139L211.2,139.7L222.3,141.9L232.9,145.5L243,150.5L252.4,156.8L260.8,164.2L268.2,172.6L274.5,182L279.5,192.1L283.1,202.7L285.3,213.8Z" fill="url(#cleo-sheet-determined-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,311)"><ellipse cx="200" cy="279" rx="40" ry="30" fill="url(#cleo-sheet-determined-fur2)" filter="url(#cleo-sheet-determined-sh3)"/><path d="M190,255 Q200,249 210,255 L200,264Z" fill="#d97d7d"/>
+            <path d="M200,264 v8 M200,272 q-9,8 -16,3 M200,272 q9,8 16,3" stroke="#3b2412" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/><path transform="translate(248,195)" d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z" fill="#fff" opacity="0.95"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,311)"><defs><linearGradient id="cleo-sheet-determined-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2412" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3b2412" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="cleo-sheet-determined-eyeL"><path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z"/></clipPath>
+      <path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z" fill="#fbfaf6" filter="url(#cleo-sheet-determined-sh3)"/>
+      <g clip-path="url(#cleo-sheet-determined-eyeL)">
+        <circle cx="161" cy="212" r="14.00553" fill="url(#cleo-sheet-determined-iris)"/>
+        <circle cx="161" cy="212" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="212" r="6.65262675" fill="#120c0a"/>
+        
+        <circle cx="156.0980645" cy="206.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="165.201659" cy="216.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z" fill="url(#cleo-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.7795" y="188.96257500000002" width="50.440999999999995" height="11.411227499999999" fill="url(#cleo-sheet-determined-fur)" />
+      </g>
+      <path d="M183.2205,216.607485 Q170.4882,192.25696125000002 142.90155,195.86444625000001 Q139.718475,209.392515 145.0236,223.822455 Q162,232.84116749999998 183.2205,216.607485Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.90155,196.7663175 q-10,-4 -14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="cleo-sheet-determined-eyeR"><path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z"/></clipPath>
+      <path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z" fill="#fbfaf6" filter="url(#cleo-sheet-determined-sh3)"/>
+      <g clip-path="url(#cleo-sheet-determined-eyeR)">
+        <circle cx="239" cy="212" r="14.00553" fill="url(#cleo-sheet-determined-iris)"/>
+        <circle cx="239" cy="212" r="14.00553" fill="none" stroke="#00633f" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="212" r="6.65262675" fill="#120c0a"/>
+        
+        <circle cx="234.0980645" cy="206.397788" r="3.9215484000000003" fill="#fff" opacity="0.9"/>
+        <circle cx="243.201659" cy="216.9019355" r="1.6806636" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z" fill="url(#cleo-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.7795" y="188.96257500000002" width="50.440999999999995" height="11.411227499999999" fill="url(#cleo-sheet-determined-fur)" />
+      </g>
+      <path d="M216.7795,216.607485 Q229.5118,192.25696125000002 257.09845,195.86444625000001 Q260.281525,209.392515 254.9764,223.822455 Q238,232.84116749999998 216.7795,216.607485Z" fill="none" stroke="#3b2412" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.09845,196.7663175 q10,-4 14,-1" stroke="#3b2412" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,6) rotate(10,162,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,6) rotate(-10,238,179)" stroke="#3b2412" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,293 Q200,313 227,287 Q200,301 173,293Z" fill="#fff" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M188,297 v6 M200,298 v7 M212,296 v6" stroke="#3b2412" stroke-width="1.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,311)"><g transform="rotate(-8,200,139)" filter="url(#cleo-sheet-determined-sh1)">
+        <path d="M118.3,169 Q105.39999999999999,103 210,97 Q294.6,109 277.4,165 Q200,143 118.3,169Z" fill="url(#cleo-sheet-determined-outfit)"/>
+        <path d="M118.3,169 Q200,143 277.4,165 Q200,153 118.3,169Z" fill="#130543"/>
+        <circle cx="214" cy="99" r="5" fill="#1d0f4d"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(316,245) rotate(12)" filter="url(#cleo-sheet-determined-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#cleo-sheet-determined-fur)"/>
+    <g stroke="#9a5210" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Determined</text></g></svg>

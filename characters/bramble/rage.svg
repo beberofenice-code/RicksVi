@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Bramble the Bear, furious">
+  <title>Bramble the Bear: Furious</title>
+  
+  <defs>
+    <radialGradient id="bramble-rage-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#966646"/><stop offset="0.65" stop-color="#7a4a2a"/><stop offset="1" stop-color="#542404"/>
+    </radialGradient>
+    <radialGradient id="bramble-rage-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3a174"/><stop offset="1" stop-color="#ab794c"/>
+    </radialGradient>
+    <linearGradient id="bramble-rage-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8c5c3c"/><stop offset="1" stop-color="#5c2c0c"/>
+    </linearGradient>
+    <linearGradient id="bramble-rage-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="bramble-rage-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9e8c4"/><stop offset="1" stop-color="#b8a07a"/>
+    </linearGradient>
+    <radialGradient id="bramble-rage-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#866e5c"/><stop offset="0.7" stop-color="#4a3220"/><stop offset="1" stop-color="#040000"/>
+    </radialGradient>
+    <radialGradient id="bramble-rage-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#716056"/><stop offset="1" stop-color="#2b1a10"/>
+    </radialGradient>
+    <linearGradient id="bramble-rage-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="bramble-rage-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f8f3e9"/><stop offset="1" stop-color="#f1e6ce"/>
+    </radialGradient>
+    <filter id="bramble-rage-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#2b1a10" flood-opacity="0.28"/></filter>
+    <filter id="bramble-rage-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#2b1a10" flood-opacity="0.35"/></filter>
+    <filter id="bramble-rage-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#2b1a10" flood-opacity="0.35"/></filter>
+    <filter id="bramble-rage-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="bramble-rage-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="bramble-rage-clipHead"><ellipse cx="200" cy="225" rx="104" ry="100"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#bramble-rage-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#f5eddd" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,341 130,299 200,299 C270,299 332,341 332,500Z" fill="#f3ecdf" filter="url(#bramble-rage-sh2)"/>
+    <path d="M68,500 C68,341 130,299 200,299 C270,299 332,341 332,500Z" fill="url(#bramble-rage-rim)" opacity="0.5"/>
+    <path d="M154,295 Q200,355 246,295" fill="url(#bramble-rage-fur)"/>
+  </g><g>
+        <path d="M130,385 L140,305 L260,305 L270,385Z" fill="url(#bramble-rage-outfit)" filter="url(#bramble-rage-sh1)"/>
+        <path d="M140,305 L100,365 M260,305 L300,365" stroke="#cbba96" stroke-width="10" fill="none"/>
+        <g fill="#ad9c78" opacity="0.5"><circle cx="170" cy="345" r="2"/><circle cx="210" cy="361" r="2.5"/><circle cx="240" cy="337" r="1.8"/></g>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-2,200,325)"><g transform="translate(129.51999999999998,167)">
+          <circle r="34" fill="url(#bramble-rage-ear)"/>
+          <circle r="20" cy="4" fill="url(#bramble-rage-earIn)" opacity="0.9"/>
+        </g><g transform="translate(270.48,167)">
+          <circle r="34" fill="url(#bramble-rage-ear)"/>
+          <circle r="20" cy="4" fill="url(#bramble-rage-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-2,200,325)">
+    <path d="M304,225L303.1,238.1L300.5,250.9L299.9,264.8L290.1,275L285.8,288.3L273.5,295.7L265.8,307.5L252,311.6L239.8,317.4L226.9,321.6L213.6,324.1L200,325L186.4,324.1L173.1,321.6L160.2,317.4L145.9,315.1L136.7,304.3L123.5,298.5L117.5,285.9L106.3,277L103.9,263.3L99.5,250.9L96.9,238.1L96,225L96.9,211.9L99.5,199.1L103.9,186.7L109.9,175L117.5,164.1L126.5,154.3L136.7,145.7L148,138.4L160.2,132.6L173.1,128.4L186.4,125.9L200,125L213.6,125.9L226.9,128.4L239.8,132.6L252,138.4L263.3,145.7L273.5,154.3L282.5,164.1L290.1,175L296.1,186.7L300.5,199.1L303.1,211.9Z" fill="url(#bramble-rage-fur)" filter="url(#bramble-rage-sh2)"/>
+    <g clip-path="url(#bramble-rage-clipHead)">
+      <path d="M304,225L303.1,238.1L300.5,250.9L299.9,264.8L290.1,275L285.8,288.3L273.5,295.7L265.8,307.5L252,311.6L239.8,317.4L226.9,321.6L213.6,324.1L200,325L186.4,324.1L173.1,321.6L160.2,317.4L145.9,315.1L136.7,304.3L123.5,298.5L117.5,285.9L106.3,277L103.9,263.3L99.5,250.9L96.9,238.1L96,225L96.9,211.9L99.5,199.1L103.9,186.7L109.9,175L117.5,164.1L126.5,154.3L136.7,145.7L148,138.4L160.2,132.6L173.1,128.4L186.4,125.9L200,125L213.6,125.9L226.9,128.4L239.8,132.6L252,138.4L263.3,145.7L273.5,154.3L282.5,164.1L290.1,175L296.1,186.7L300.5,199.1L303.1,211.9Z" fill="url(#bramble-rage-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-2,200,325)"><ellipse cx="200" cy="275" rx="58" ry="42" fill="url(#bramble-rage-fur2)" filter="url(#bramble-rage-sh3)"/><path d="M176,249 Q200,237 224,249 Q218,273 200,279 Q182,273 176,249Z" fill="url(#bramble-rage-nose)" filter="url(#bramble-rage-sh3)"/>
+            <ellipse cx="191" cy="251" rx="6" ry="3.5" fill="#fff" opacity="0.45"/>
+            <path d="M200,277 v14" stroke="#2b1a10" stroke-width="2.5" opacity="0.6"/><g opacity="0.5" filter="url(#bramble-rage-soft)"><ellipse cx="200" cy="225" rx="93.60000000000001" ry="60" fill="#e23b3b"/></g><g stroke="#b3202a" stroke-width="4" stroke-linecap="round" fill="none"><path d="M136,167 h24 M148,155 v24 M162,177 h16 M170,169 v16"/></g><g fill="#fff" opacity="0.8" filter="url(#bramble-rage-soft2)"><circle cx="86" cy="195" r="12"/><circle cx="72" cy="181" r="9"/><circle cx="62" cy="165" r="6"/></g><g fill="#fff" opacity="0.8" filter="url(#bramble-rage-soft2)"><circle cx="314" cy="195" r="12"/><circle cx="328" cy="181" r="9"/><circle cx="338" cy="165" r="6"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-2,200,325)"><defs><linearGradient id="bramble-rage-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1a10" stop-opacity="0.6"/><stop offset="0.35" stop-color="#2b1a10" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="bramble-rage-eyeL"><path d="M137.56,213 A24.439999999999998,23.0958 0 1 1 186.44,213 A24.439999999999998,23.0958 0 1 1 137.56,213Z"/></clipPath>
+      <path d="M137.56,213 A24.439999999999998,23.0958 0 1 1 186.44,213 A24.439999999999998,23.0958 0 1 1 137.56,213Z" fill="#fbfaf6" filter="url(#bramble-rage-sh3)"/>
+      <g clip-path="url(#bramble-rage-eyeL)">
+        <circle cx="161" cy="214" r="13.710839999999997" fill="url(#bramble-rage-iris)"/>
+        <circle cx="161" cy="214" r="13.710839999999997" fill="none" stroke="#000000" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="4.113251999999999" fill="#120c0a"/>
+        
+        <circle cx="156.201206" cy="208.51566400000002" r="3.8390351999999996" fill="#fff" opacity="0.9"/>
+        <circle cx="165.113252" cy="218.798794" r="1.6453007999999996" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M137.56,213 A24.439999999999998,23.0958 0 1 1 186.44,213 A24.439999999999998,23.0958 0 1 1 137.56,213Z" fill="url(#bramble-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="133.56" y="183.9042" width="56.879999999999995" height="12.928740000000001" fill="url(#bramble-rage-fur)" />
+      </g>
+      <path d="M137.56,213 A24.439999999999998,23.0958 0 1 1 186.44,213 A24.439999999999998,23.0958 0 1 1 137.56,213Z" fill="none" stroke="#2b1a10" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="bramble-rage-eyeR"><path d="M213.56,213 A24.439999999999998,23.0958 0 1 1 262.44,213 A24.439999999999998,23.0958 0 1 1 213.56,213Z"/></clipPath>
+      <path d="M213.56,213 A24.439999999999998,23.0958 0 1 1 262.44,213 A24.439999999999998,23.0958 0 1 1 213.56,213Z" fill="#fbfaf6" filter="url(#bramble-rage-sh3)"/>
+      <g clip-path="url(#bramble-rage-eyeR)">
+        <circle cx="239" cy="214" r="13.710839999999997" fill="url(#bramble-rage-iris)"/>
+        <circle cx="239" cy="214" r="13.710839999999997" fill="none" stroke="#000000" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="4.113251999999999" fill="#120c0a"/>
+        
+        <circle cx="234.201206" cy="208.51566400000002" r="3.8390351999999996" fill="#fff" opacity="0.9"/>
+        <circle cx="243.113252" cy="218.798794" r="1.6453007999999996" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M213.56,213 A24.439999999999998,23.0958 0 1 1 262.44,213 A24.439999999999998,23.0958 0 1 1 213.56,213Z" fill="url(#bramble-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="209.56" y="183.9042" width="56.879999999999995" height="12.928740000000001" fill="url(#bramble-rage-fur)" />
+      </g>
+      <path d="M213.56,213 A24.439999999999998,23.0958 0 1 1 262.44,213 A24.439999999999998,23.0958 0 1 1 213.56,213Z" fill="none" stroke="#2b1a10" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,14) rotate(24,162,179)" stroke="#2b1a10" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,14) rotate(-24,238,179)" stroke="#2b1a10" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M162.2,289 Q200,279 237.8,289 Q232.4,353 200,357 Q167.6,353 162.2,289Z" fill="#7a2a30" stroke="#2b1a10" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M167.6,293 Q200,285 232.4,293 L225.2,301 L216.2,309 L207.2,301 L196.4,309 L185.6,301 L174.8,307Z" fill="#fff"/>
+              <path d="M182,343 Q200,327 218,343 Q200,353 182,343Z" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-2,200,325)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(66,265) rotate(-14)" filter="url(#bramble-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#bramble-rage-fur)"/>
+    <g stroke="#4d1d00" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g><g transform="translate(334,265) rotate(14)" filter="url(#bramble-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#bramble-rage-fur)"/>
+    <g stroke="#4d1d00" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>

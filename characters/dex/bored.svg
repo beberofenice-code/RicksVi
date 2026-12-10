@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Dex the Raccoon, bored">
+  <title>Dex the Raccoon: Bored</title>
+  
+  <defs>
+    <radialGradient id="dex-bored-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="dex-bored-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="dex-bored-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="dex-bored-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="dex-bored-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="dex-bored-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="dex-bored-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="dex-bored-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dex-bored-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="dex-bored-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="dex-bored-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="dex-bored-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="dex-bored-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="dex-bored-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="dex-bored-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#dex-bored-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#dex-bored-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#dex-bored-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#dex-bored-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,313)"><g transform="translate(144.2,169.64) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#dex-bored-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#dex-bored-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#dex-bored-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#dex-bored-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#dex-bored-fur)" filter="url(#dex-bored-sh2)"/>
+    <g clip-path="url(#dex-bored-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#dex-bored-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#dex-bored-fur2)" filter="url(#dex-bored-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#dex-bored-nose)" filter="url(#dex-bored-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><text x="300" y="181" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#d94b5a" opacity="0.7">z</text><text x="320" y="154.6" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#d94b5a" opacity="0.6">z</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,313)"><defs><linearGradient id="dex-bored-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="dex-bored-eyeL"><path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z"/></clipPath>
+      <path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z" fill="#fbfaf6" filter="url(#dex-bored-sh3)"/>
+      <g clip-path="url(#dex-bored-eyeL)">
+        <circle cx="167" cy="214" r="13.959" fill="url(#dex-bored-iris)"/>
+        <circle cx="167" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="167" cy="214" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="162.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="171.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z" fill="url(#dex-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="197.4825" width="50.3" height="15.5175" fill="url(#dex-bored-fur)" />
+      </g>
+      <path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,204.43425 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="dex-bored-eyeR"><path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z"/></clipPath>
+      <path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z" fill="#fbfaf6" filter="url(#dex-bored-sh3)"/>
+      <g clip-path="url(#dex-bored-eyeR)">
+        <circle cx="245" cy="214" r="13.959" fill="url(#dex-bored-iris)"/>
+        <circle cx="245" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="245" cy="214" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="240.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="249.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z" fill="url(#dex-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="197.4825" width="50.3" height="15.5175" fill="url(#dex-bored-fur)" />
+      </g>
+      <path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,204.43425 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,2) rotate(-2,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(2,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,305 L218,305" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,313)"><g filter="url(#dex-bored-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#dex-bored-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>

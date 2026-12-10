@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Sable the Deer, bored">
+  <title>Sable the Deer: Bored</title>
+  
+  <defs>
+    <radialGradient id="sable-bored-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e0a874"/><stop offset="0.65" stop-color="#c48c58"/><stop offset="1" stop-color="#9e6632"/>
+    </radialGradient>
+    <radialGradient id="sable-bored-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fdedd6"/><stop offset="1" stop-color="#d5c5ae"/>
+    </radialGradient>
+    <linearGradient id="sable-bored-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d69e6a"/><stop offset="1" stop-color="#a66e3a"/>
+    </linearGradient>
+    <linearGradient id="sable-bored-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="sable-bored-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e97b9a"/><stop offset="1" stop-color="#a94a67"/>
+    </linearGradient>
+    <radialGradient id="sable-bored-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#977660"/><stop offset="0.7" stop-color="#5b3a24"/><stop offset="1" stop-color="#150000"/>
+    </radialGradient>
+    <radialGradient id="sable-bored-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#85705e"/><stop offset="1" stop-color="#3f2a18"/>
+    </radialGradient>
+    <linearGradient id="sable-bored-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sable-bored-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4d3dc"/><stop offset="1" stop-color="#e69fb3"/>
+    </radialGradient>
+    <filter id="sable-bored-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3f2a18" flood-opacity="0.28"/></filter>
+    <filter id="sable-bored-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3f2a18" flood-opacity="0.35"/></filter>
+    <filter id="sable-bored-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3f2a18" flood-opacity="0.35"/></filter>
+    <filter id="sable-bored-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="sable-bored-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="sable-bored-clipHead"><ellipse cx="200" cy="225" rx="82" ry="96"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#sable-bored-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eebcca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,337 130,295 200,295 C270,295 332,337 332,500Z" fill="#de7d98" filter="url(#sable-bored-sh2)"/>
+    <path d="M68,500 C68,337 130,295 200,295 C270,295 332,337 332,500Z" fill="url(#sable-bored-rim)" opacity="0.5"/>
+    <path d="M154,291 Q200,351 246,291" fill="url(#sable-bored-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,321)"><g filter="url(#sable-bored-sh1)"><g transform="translate(156,135) scale(-1,1)">
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#b7a790" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#dfcfb8" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6" transform="translate(-2,-2)"/>
+  </g><g transform="translate(244,135) scale(1,1)">
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#b7a790" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#dfcfb8" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6" transform="translate(-2,-2)"/>
+  </g></g><g transform="translate(139.16,181.88) rotate(-60)">
+          <path d="M-22,30 C-32,-10 -18,-60 0,-70 C18,-60 32,-10 22,30 Z" fill="url(#sable-bored-ear)"/>
+          <path d="M-12,24 C-18,-6 -10,-44 0,-52 C10,-44 18,-6 12,24 Z" fill="url(#sable-bored-earIn)" opacity="0.9"/>
+        </g><g transform="translate(260.84000000000003,181.88) rotate(60)">
+          <path d="M-22,30 C-32,-10 -18,-60 0,-70 C18,-60 32,-10 22,30 Z" fill="url(#sable-bored-ear)"/>
+          <path d="M-12,24 C-18,-6 -10,-44 0,-52 C10,-44 18,-6 12,24 Z" fill="url(#sable-bored-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,321)">
+    <path d="M282,225L281.3,237.5L279.2,249.8L278.8,263.2L271,273L267.7,285.8L258,292.9L251.9,304.2L241,308.1L231.4,313.7L221.2,317.7L210.7,320.2L200,321L189.3,320.2L178.8,317.7L168.6,313.7L157.4,311.5L150.1,301.2L139.7,295.6L134.9,283.4L126.1,274.9L124.2,261.7L120.8,249.8L118.7,237.5L118,225L118.7,212.5L120.8,200.2L124.2,188.3L129,177L134.9,166.6L142,157.1L150.1,148.8L159,141.9L168.6,136.3L178.8,132.3L189.3,129.8L200,129L210.7,129.8L221.2,132.3L231.4,136.3L241,141.9L249.9,148.8L258,157.1L265.1,166.6L271,177L275.8,188.3L279.2,200.2L281.3,212.5Z" fill="url(#sable-bored-fur)" filter="url(#sable-bored-sh2)"/>
+    <g clip-path="url(#sable-bored-clipHead)"><g fill="#f3e3cc" opacity="0.8"><circle cx="146" cy="185" r="5"/><circle cx="134" cy="211" r="5"/><circle cx="258" cy="189" r="5"/><circle cx="268" cy="215" r="5"/><circle cx="156" cy="159" r="5"/><circle cx="248" cy="161" r="5"/></g>
+      <path d="M282,225L281.3,237.5L279.2,249.8L278.8,263.2L271,273L267.7,285.8L258,292.9L251.9,304.2L241,308.1L231.4,313.7L221.2,317.7L210.7,320.2L200,321L189.3,320.2L178.8,317.7L168.6,313.7L157.4,311.5L150.1,301.2L139.7,295.6L134.9,283.4L126.1,274.9L124.2,261.7L120.8,249.8L118.7,237.5L118,225L118.7,212.5L120.8,200.2L124.2,188.3L129,177L134.9,166.6L142,157.1L150.1,148.8L159,141.9L168.6,136.3L178.8,132.3L189.3,129.8L200,129L210.7,129.8L221.2,132.3L231.4,136.3L241,141.9L249.9,148.8L258,157.1L265.1,166.6L271,177L275.8,188.3L279.2,200.2L281.3,212.5Z" fill="url(#sable-bored-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,321)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#sable-bored-fur2)" filter="url(#sable-bored-sh3)"/><path d="M182,251 Q200,241 218,251 Q214,269 200,273 Q186,269 182,251Z" fill="url(#sable-bored-nose)" filter="url(#sable-bored-sh3)"/>
+            <ellipse cx="193" cy="252" rx="5" ry="2.5" fill="#fff" opacity="0.5"/><text x="292" y="177" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#d96b8a" opacity="0.7">z</text><text x="312" y="148.2" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#d96b8a" opacity="0.6">z</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,321)"><defs><linearGradient id="sable-bored-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3f2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="sable-bored-eyeL"><path d="M142.73,213.86715 Q152.365,202.5942 160.073,203.894925 Q175.489,205.19565 181.27,213.433575 Q171.635,222.53865 162,222.105075 Q152.365,222.53865 142.73,213.86715Z"/></clipPath>
+      <path d="M142.73,213.86715 Q152.365,202.5942 160.073,203.894925 Q175.489,205.19565 181.27,213.433575 Q171.635,222.53865 162,222.105075 Q152.365,222.53865 142.73,213.86715Z" fill="#fbfaf6" filter="url(#sable-bored-sh3)"/>
+      <g clip-path="url(#sable-bored-eyeL)">
+        <circle cx="167" cy="214" r="14.625929999999999" fill="url(#sable-bored-iris)"/>
+        <circle cx="167" cy="214" r="14.625929999999999" fill="none" stroke="#0b0000" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="167" cy="214" r="7.312964999999999" fill="#120c0a"/>
+        
+        <circle cx="161.8809245" cy="208.149628" r="4.0952604" fill="#fff" opacity="0.9"/>
+        <circle cx="171.387779" cy="219.1190755" r="1.7551115999999998" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M142.73,213.86715 Q152.365,202.5942 160.073,203.894925 Q175.489,205.19565 181.27,213.433575 Q171.635,222.53865 162,222.105075 Q152.365,222.53865 142.73,213.86715Z" fill="url(#sable-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="138.73" y="198.3285" width="46.54" height="14.6715" fill="url(#sable-bored-fur)" />
+      </g>
+      <path d="M142.73,213.86715 Q152.365,202.5942 160.073,203.894925 Q175.489,205.19565 181.27,213.433575 Q171.635,222.53865 162,222.105075 Q152.365,222.53865 142.73,213.86715Z" fill="none" stroke="#3f2a18" stroke-width="2.4" opacity="0.85"/>
+      <path d="M144.657,205.19565 q-10,-4 -14,-1" stroke="#3f2a18" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="sable-bored-eyeR"><path d="M218.73,213.86715 Q228.365,202.5942 239.927,203.894925 Q251.489,205.19565 257.27,213.433575 Q247.635,222.53865 238,222.105075 Q228.365,222.53865 218.73,213.86715Z"/></clipPath>
+      <path d="M218.73,213.86715 Q228.365,202.5942 239.927,203.894925 Q251.489,205.19565 257.27,213.433575 Q247.635,222.53865 238,222.105075 Q228.365,222.53865 218.73,213.86715Z" fill="#fbfaf6" filter="url(#sable-bored-sh3)"/>
+      <g clip-path="url(#sable-bored-eyeR)">
+        <circle cx="245" cy="214" r="14.625929999999999" fill="url(#sable-bored-iris)"/>
+        <circle cx="245" cy="214" r="14.625929999999999" fill="none" stroke="#0b0000" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="245" cy="214" r="7.312964999999999" fill="#120c0a"/>
+        
+        <circle cx="239.8809245" cy="208.149628" r="4.0952604" fill="#fff" opacity="0.9"/>
+        <circle cx="249.387779" cy="219.1190755" r="1.7551115999999998" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M218.73,213.86715 Q228.365,202.5942 239.927,203.894925 Q251.489,205.19565 257.27,213.433575 Q247.635,222.53865 238,222.105075 Q228.365,222.53865 218.73,213.86715Z" fill="url(#sable-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="214.73" y="198.3285" width="46.54" height="14.6715" fill="url(#sable-bored-fur)" />
+      </g>
+      <path d="M218.73,213.86715 Q228.365,202.5942 239.927,203.894925 Q251.489,205.19565 257.27,213.433575 Q247.635,222.53865 238,222.105075 Q228.365,222.53865 218.73,213.86715Z" fill="none" stroke="#3f2a18" stroke-width="2.4" opacity="0.85"/>
+      <path d="M255.343,205.19565 q10,-4 14,-1" stroke="#3f2a18" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,2) rotate(-2,162,179)" stroke="#3f2a18" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(2,238,179)" stroke="#3f2a18" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,305 L218,305" stroke="#3f2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,321)"><g transform="translate(259.04,167.4)" filter="url(#sable-bored-sh1)"><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(0)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(72)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(144)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(216)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(288)"/><circle r="7" fill="#f6d35b"/></g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
