@@ -51,3 +51,7 @@ node tools/animate/build.mjs ep03-poppy --preview   # one frame per scene, no vi
 ```
 
 Narration needs the ElevenLabs API reachable (this environment injects the key through its proxy). Change the narrator by setting `narratorVoice` in `episodes.mjs`.
+
+## Comedy shorts (Rick's Clips style)
+
+This is a pipeline for true-story comedy shorts in the Rick's Clips style, using this cast on realistic photo backgrounds, with no Blender. See [`shorts/README.md`](shorts/README.md) for how to run it and [`shorts/PROMPT.md`](shorts/PROMPT.md) for the full brief for a coding agent.
