@@ -6,3 +6,12 @@ shorts/rig/
 shorts/episodes/*/out/
 shorts/episodes/*/stills/
 __pycache__/
+
+# Three.js + Remotion 2D-in-3D pipeline build & render outputs
+node_modules/
+.remotion-bundle/
+public/cast/
+out/
+voice/
+*.tmp.mp4
+.DS_Store

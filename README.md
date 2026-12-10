@@ -1,57 +1,57 @@
-# RicksVi: the animal cast
+# RicksVi — Unique Animal Cast in 3D Rick's Clips-Style Comedy Shorts
 
-Ten animal characters who are the people of the animation, built in one shared 2.5D cartoon-realistic style, each with sixteen human reactions.
+Ten original animal characters (`characters/`) brought to life inside **detailed, realistically lit Three.js PBR 3D worlds** rendered with **Remotion** (`720×1280`, `30 fps` CFR, Thin-Lens Bokeh Depth of Field, Selective HDR Bloom, ACES Filmic tone mapping, real 3D cast shadows, `-14.0 LUFS` audio, and Rick's Clips word-highlighted captions & comic stamps).
 
-- `index.html`: interactive gallery. Pick a character, pick a reaction, move the pointer over the portrait to see the layer depth.
-- `characters/CHARACTER_BIBLE.md`: who everyone is (role, personality, human habits, flaw, want, need, voice, palette) and how they relate.
-- `characters/<id>/<reaction>.svg`: one layered portrait per character per reaction (160 files).
-- `characters/<id>/sheet.svg`: the sixteen-reaction expression sheet for that character.
-- `characters/<id>/turnaround.svg`: full-body turnaround (front, three-quarter, side, back), plus `body-<view>.svg` for each single view.
-- `characters/lineup.svg`: all ten front views to scale, for height comparison.
-- `characters/cast.json`: every rig parameter and emotion parameter, for tooling.
-- `tools/build-characters.mjs`: the portrait generator. Edit a character or an emotion there and run `node tools/build-characters.mjs` to rebuild portraits, sheets, the bible and the gallery.
-- `tools/build-turnarounds.mjs`: the full-body generator. Builds, outfits, tails and feet live here. Run it first, then the portrait generator, so the gallery picks up the new bodies:
+## Verification Stills (720×1280, Three.js + Remotion)
 
+| London Eastcheap Street (Alfie & Digby) | Science Optics Stage (Juniper & Poppy) | Vegas Vdara Pool (Otis & Barnaby) |
+| :---: | :---: | :---: |
+| ![London Street](test_renders/01_london_street.jpg) | ![Science Stage](test_renders/02_science_stage.jpg) | ![Vegas Pool](test_renders/03_vegas_pool.jpg) |
+
+## Quick Start (Three.js + Remotion 2D-in-3D Pipeline)
+
+```bash
+# 1. Install dependencies, cut all 10 animal SVG rigs into public/cast/, and typecheck
+bash env-setup.sh
+
+# 2. Render the 3 canonical 720x1280 3D verification stills into test_renders/
+npm run stills:verify
+
+# 3. Export Episode 1 ("The Fryscraper") timeline & master -14.0 LUFS stereo audio mix
+npm run timeline:fryscraper
+npm run audio:fryscraper
+
+# (Optional) Generate ElevenLabs eleven_v4 voiceover + word timings:
+# python3 scripts/gen_voice_v4.py --text shorts/episodes/fryscraper/SCRIPT.md --out-dir voice/fryscraper
+# python3 audio/mix.py --timeline out/fryscraper/timeline.json --voice voice/fryscraper/voice.wav --out out/fryscraper/mix.wav
+
+# 4. Render per-shot chunks, stitch 720x1280 30fps CFR MP4, and run automated QA gate
+npm run render:fryscraper
+npm run qa:fryscraper
 ```
-node tools/build-turnarounds.mjs && node tools/build-characters.mjs
-```
 
-## The rig
+## Architecture Overview
 
-Every portrait is eight stacked groups, each tagged `data-depth` from 0 (background) to 7 (hands):
-
-| Depth | Layer |
+| Path | Description |
 |---|---|
-| 0 | Background |
-| 1 | Body, collar, outfit |
-| 2 | Ears and antlers |
-| 3 | Head, fur markings, rim light |
-| 4 | Muzzle, nose, blush, tears, sweat, effects |
-| 5 | Eyes, brows, mouth, glasses |
-| 6 | Headwear |
-| 7 | Hands |
+| `characters/` | The unique 10-character animal cast (`alfie`, `digby`, `poppy`, `juniper`, `otis`, `saffron`, `ambrose`, `barnaby`, `marlowe`, `oswin`), 16 SVG reactions each, full-body turnarounds, `cast.json`, and `CHARACTER_BIBLE.md` |
+| `scripts/build_cast_rigs.py` | Zero-dependency Python XML builder that cuts all 10 SVG characters into articulated parts (body, arms with shoulder pivots, legs with hip pivots, 16 expression heads with neck pivots) under `public/cast/` |
+| `src/characters/` | `AnimalRig2D.ts` (high-DPI `900×1350` 2D canvas billboard in 3D space with real 3D cast shadows & Bokeh depth), `castLoader.ts` (deterministic `delayRender` SVG loader), `poseSolver.ts` (walk cycles, micro-anim, beat reactions) |
+| `src/scenes/` | Procedural PBR textures & PMREM (`pbrTextures.ts`), two-pass Thin-Lens Bokeh DOF + Selective HDR Bloom + ACES (`postfx.tsx`), fast-paced Camera Director (`cameraDirector.ts`), 3D PBR worlds (`LondonStreetEnv.ts`, `ScienceStageEnv.ts`, `VegasPoolEnv.ts`), Episode 1 (`FryscraperShort.tsx`, `fryscraperStory.ts`), and `CastShowcase.tsx` |
+| `src/overlays/OverlayLayer.tsx` | Rick's Clips bold uppercase `1–3` word `PopCaptions` (yellow `#FFD23F` active word), `StampOverlay`, `FlashOverlay`, and `CameraHUD` |
+| `audio/mix.py` | BS.1770-4 (`-14.0 LUFS` / `-1.2 dBTP`) 48 kHz stereo mixer with original 104-BPM plucked score, voice ducking, and frame-synced SFX |
+| `scripts/` | `render.mjs`, `export_timeline.mjs`, `gen_voice_v4.py`, `make_review_grid.py`, `short_qa.py` |
+| `index.html` & `tools/` | Interactive 2.5D character gallery, portrait/turnaround generators, and legacy Nowhere Tales / Python prototype (`shorts/`) |
 
-Keeping the same order for every character means rigs cut together and the same animation setup works on all of them.
+## The Cast (`characters/CHARACTER_BIBLE.md`)
 
-## Nowhere Tales: the narrated shorts
-
-Vertical (1080x1920, 30 fps) animated shorts in the spirit of Courage the Cowardly Dog: a quiet town at the end of the road, one character per episode, something strange at the door, and a dry narrator telling the whole thing. Ten episodes, one per character.
-
-- `episodes/ep01-alfie.mp4` and so on: the finished videos.
-- `tools/animate/episodes.mjs`: the scripts. Each scene names a background, the character and their reaction, a prop or monster, a camera move, an effect, and the narration line.
-- `tools/animate/scenery.mjs`: backgrounds and props (SVG, layered for parallax).
-- `tools/animate/stage.mjs`: the deterministic player. The page draws any moment of the episode on demand, with camera, idle motion, blinks, shake and punch reactions, and word-by-word captions.
-- `tools/animate/audio.mjs`: the synthesised music bed, wind and stingers.
-- `tools/animate/build.mjs`: the pipeline. It narrates each scene with ElevenLabs (with word timestamps, cached under `build/`), builds the timeline from the real audio lengths, renders frames with headless Chromium, mixes the sound and encodes the MP4.
-
-```
-node tools/animate/build.mjs                 # every episode
-node tools/animate/build.mjs ep03-poppy      # one episode
-node tools/animate/build.mjs ep03-poppy --preview   # one frame per scene, no video
-```
-
-Narration needs the ElevenLabs API reachable (this environment injects the key through its proxy). Change the narrator by setting `narratorVoice` in `episodes.mjs`.
-
-## Comedy shorts (Rick's Clips style)
-
-This is a pipeline for true-story comedy shorts in the Rick's Clips style, using this cast on realistic photo backgrounds, with no Blender. See [`shorts/README.md`](shorts/README.md) for how to run it and [`shorts/PROMPT.md`](shorts/PROMPT.md) for the full brief for a coding agent.
+- **Alfie** (Fox, 1.63m) — Bicycle courier & fixer
+- **Digby** (Bear, 1.90m) — Corner baker
+- **Poppy** (Rabbit, 1.44m) — Self-taught inventor
+- **Professor Juniper** (Owl, 1.37m) — Retired professor & librarian
+- **Otis** (Raccoon, 1.56m) — Street musician & locksmith
+- **Saffron** (Deer, 1.79m) — Florist
+- **Ambrose** (Wolf, 1.84m) — Night-shift security
+- **Barnaby** (Frog, 1.29m) — Theatrical food critic
+- **Marlowe** (Cat, 1.56m) — Fashion designer & shopkeeper
+- **Oswin** (Pig, 1.71m) — Farmer & accidental mayor
