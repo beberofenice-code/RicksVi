@@ -30,9 +30,9 @@ Ten animal characters who are the people of this animation. Each is built on the
 | Bored | Lids at half mast, flat mouth, slumped. |
 | Determined | Brows set, fist up, chin forward. |
 
-## Rook the Fox
+## Alfie the Fox
 
-![Rook neutral](./rook/neutral.svg)
+![Alfie neutral](./alfie/neutral.svg)
 
 - **Age / pronouns:** 27, he/him
 - **Role:** Bicycle courier and fixer. The one everybody calls when a plan goes sideways.
@@ -43,13 +43,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To let someone rely on him back.
 - **Voice:** Light tenor, fast, clipped consonants, laughs mid-sentence.
 - **Palette:** fur #d9682a, light fur #f6e6cf, dark #3a2418, accent #2f8a6d
-- **Files:** [expression sheet](./rook/sheet.svg), [full-body turnaround](./rook/turnaround.svg), one SVG per reaction and per body view in `characters/rook/`
+- **Files:** [expression sheet](./alfie/sheet.svg), [full-body turnaround](./alfie/turnaround.svg), one SVG per reaction and per body view in `characters/alfie/`
 
-![Rook turnaround](./rook/turnaround.svg)
+![Alfie turnaround](./alfie/turnaround.svg)
 
-## Bramble the Bear
+## Digby the Bear
 
-![Bramble neutral](./bramble/neutral.svg)
+![Digby neutral](./digby/neutral.svg)
 
 - **Age / pronouns:** 46, he/him
 - **Role:** Runs the corner bakery. Opens at five, hums while kneading, remembers every regular's order.
@@ -60,13 +60,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To say what he feels before it is too late.
 - **Voice:** Deep, warm, unhurried. Long pauses that mean he is thinking, not finished.
 - **Palette:** fur #7a4a2a, light fur #c9976a, dark #2b1a10, accent #e9d8b4
-- **Files:** [expression sheet](./bramble/sheet.svg), [full-body turnaround](./bramble/turnaround.svg), one SVG per reaction and per body view in `characters/bramble/`
+- **Files:** [expression sheet](./digby/sheet.svg), [full-body turnaround](./digby/turnaround.svg), one SVG per reaction and per body view in `characters/digby/`
 
-![Bramble turnaround](./bramble/turnaround.svg)
+![Digby turnaround](./digby/turnaround.svg)
 
-## Pip the Rabbit
+## Poppy the Rabbit
 
-![Pip neutral](./pip/neutral.svg)
+![Poppy neutral](./poppy/neutral.svg)
 
 - **Age / pronouns:** 19, she/her
 - **Role:** Self-taught inventor. Her workshop is a garage that smells of solder and carrot cake.
@@ -77,13 +77,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To believe she belongs in the room.
 - **Voice:** Bright, breathy, speeds up when nervous, cracks on high notes.
 - **Palette:** fur #b9aecb, light fur #f1ecf5, dark #3b3146, accent #f0a73b
-- **Files:** [expression sheet](./pip/sheet.svg), [full-body turnaround](./pip/turnaround.svg), one SVG per reaction and per body view in `characters/pip/`
+- **Files:** [expression sheet](./poppy/sheet.svg), [full-body turnaround](./poppy/turnaround.svg), one SVG per reaction and per body view in `characters/poppy/`
 
-![Pip turnaround](./pip/turnaround.svg)
+![Poppy turnaround](./poppy/turnaround.svg)
 
-## Professor Ottoline the Owl
+## Professor Juniper the Owl
 
-![Professor Ottoline neutral](./ottoline/neutral.svg)
+![Professor Juniper neutral](./juniper/neutral.svg)
 
 - **Age / pronouns:** 68, she/her
 - **Role:** Retired professor, now town librarian. Knows where every book and every secret is shelved.
@@ -94,13 +94,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To let the young ones make their own mistakes.
 - **Voice:** Low alto, measured, every consonant placed. Devastating one-liners delivered flat.
 - **Palette:** fur #9a6a3c, light fur #ead9b8, dark #3a2a18, accent #5a3e8a
-- **Files:** [expression sheet](./ottoline/sheet.svg), [full-body turnaround](./ottoline/turnaround.svg), one SVG per reaction and per body view in `characters/ottoline/`
+- **Files:** [expression sheet](./juniper/sheet.svg), [full-body turnaround](./juniper/turnaround.svg), one SVG per reaction and per body view in `characters/juniper/`
 
-![Professor Ottoline turnaround](./ottoline/turnaround.svg)
+![Professor Juniper turnaround](./juniper/turnaround.svg)
 
-## Dex the Raccoon
+## Otis the Raccoon
 
-![Dex neutral](./dex/neutral.svg)
+![Otis neutral](./otis/neutral.svg)
 
 - **Age / pronouns:** 24, he/him
 - **Role:** Street musician and part-time locksmith. Nobody is sure which pays the rent.
@@ -111,13 +111,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** A place he is not afraid of being thrown out of.
 - **Voice:** Raspy baritone, lazy drawl, sudden bursts of speed when excited.
 - **Palette:** fur #8c8d93, light fur #dfe0e4, dark #26262c, accent #d94b5a
-- **Files:** [expression sheet](./dex/sheet.svg), [full-body turnaround](./dex/turnaround.svg), one SVG per reaction and per body view in `characters/dex/`
+- **Files:** [expression sheet](./otis/sheet.svg), [full-body turnaround](./otis/turnaround.svg), one SVG per reaction and per body view in `characters/otis/`
 
-![Dex turnaround](./dex/turnaround.svg)
+![Otis turnaround](./otis/turnaround.svg)
 
-## Sable the Deer
+## Saffron the Deer
 
-![Sable neutral](./sable/neutral.svg)
+![Saffron neutral](./saffron/neutral.svg)
 
 - **Age / pronouns:** 31, she/her
 - **Role:** Florist. Arranges bouquets that say what people are too shy to.
@@ -128,30 +128,30 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To love the ordinary days too.
 - **Voice:** Soft mezzo, musical, trailing sentences that end in questions.
 - **Palette:** fur #c48c58, light fur #f3e3cc, dark #3f2a18, accent #d96b8a
-- **Files:** [expression sheet](./sable/sheet.svg), [full-body turnaround](./sable/turnaround.svg), one SVG per reaction and per body view in `characters/sable/`
+- **Files:** [expression sheet](./saffron/sheet.svg), [full-body turnaround](./saffron/turnaround.svg), one SVG per reaction and per body view in `characters/saffron/`
 
-![Sable turnaround](./sable/turnaround.svg)
+![Saffron turnaround](./saffron/turnaround.svg)
 
-## Lorne the Wolf
+## Ambrose the Wolf
 
-![Lorne neutral](./lorne/neutral.svg)
+![Ambrose neutral](./ambrose/neutral.svg)
 
 - **Age / pronouns:** 35, he/him
 - **Role:** Night-shift security at the old mill. Reads poetry on the job and would deny it under oath.
-- **Personality:** Brooding, principled, fiercely private. Rook's rival and, eventually, his closest friend.
+- **Personality:** Brooding, principled, fiercely private. Alfie's rival and, eventually, his closest friend.
 - **Human habits:** Folds his arms, stares a beat too long, rubs the back of his neck when embarrassed, speaks only after everyone else has.
 - **Flaw:** Mistakes solitude for strength.
 - **Wants:** To be left alone.
 - **Needs:** To be known.
 - **Voice:** Gravel bass, quiet, every word costs him something.
 - **Palette:** fur #5a5f6b, light fur #c9ccd4, dark #1e2026, accent #2e4a7a
-- **Files:** [expression sheet](./lorne/sheet.svg), [full-body turnaround](./lorne/turnaround.svg), one SVG per reaction and per body view in `characters/lorne/`
+- **Files:** [expression sheet](./ambrose/sheet.svg), [full-body turnaround](./ambrose/turnaround.svg), one SVG per reaction and per body view in `characters/ambrose/`
 
-![Lorne turnaround](./lorne/turnaround.svg)
+![Ambrose turnaround](./ambrose/turnaround.svg)
 
-## Tad the Frog
+## Barnaby the Frog
 
-![Tad neutral](./tad/neutral.svg)
+![Barnaby neutral](./barnaby/neutral.svg)
 
 - **Age / pronouns:** 29, he/him
 - **Role:** Food critic with a ferocious appetite and a three-star palate. Comic relief who is never only comic.
@@ -162,13 +162,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To be liked when he is quiet.
 - **Voice:** Nasal, elastic, swoops from whisper to bellow in one word.
 - **Palette:** fur #5faa4a, light fur #d9ec9a, dark #1f3a1a, accent #f0c23b
-- **Files:** [expression sheet](./tad/sheet.svg), [full-body turnaround](./tad/turnaround.svg), one SVG per reaction and per body view in `characters/tad/`
+- **Files:** [expression sheet](./barnaby/sheet.svg), [full-body turnaround](./barnaby/turnaround.svg), one SVG per reaction and per body view in `characters/barnaby/`
 
-![Tad turnaround](./tad/turnaround.svg)
+![Barnaby turnaround](./barnaby/turnaround.svg)
 
-## Cleo the Cat
+## Marlowe the Cat
 
-![Cleo neutral](./cleo/neutral.svg)
+![Marlowe neutral](./marlowe/neutral.svg)
 
 - **Age / pronouns:** 33, she/her
 - **Role:** Fashion designer with a tiny shop and enormous opinions.
@@ -179,13 +179,13 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To be soft in public.
 - **Voice:** Smoky, slow, purrs on vowels, bites off the ends of words she disapproves of.
 - **Palette:** fur #c77f3d, light fur #f6e8d6, dark #3b2412, accent #3b2d6b
-- **Files:** [expression sheet](./cleo/sheet.svg), [full-body turnaround](./cleo/turnaround.svg), one SVG per reaction and per body view in `characters/cleo/`
+- **Files:** [expression sheet](./marlowe/sheet.svg), [full-body turnaround](./marlowe/turnaround.svg), one SVG per reaction and per body view in `characters/marlowe/`
 
-![Cleo turnaround](./cleo/turnaround.svg)
+![Marlowe turnaround](./marlowe/turnaround.svg)
 
-## Hamish the Pig
+## Oswin the Pig
 
-![Hamish neutral](./hamish/neutral.svg)
+![Oswin neutral](./oswin/neutral.svg)
 
 - **Age / pronouns:** 52, he/him
 - **Role:** Farmer and, by accident, mayor. Nobody else wanted the job and everybody trusts him with it.
@@ -196,22 +196,22 @@ Ten animal characters who are the people of this animation. Each is built on the
 - **Needs:** To let the town carry him once in a while.
 - **Voice:** Booming, breathy, rolls his vowels, every sentence sounds like a toast.
 - **Palette:** fur #e8a090, light fur #f8d7cc, dark #5a2d28, accent #3f6b3a
-- **Files:** [expression sheet](./hamish/sheet.svg), [full-body turnaround](./hamish/turnaround.svg), one SVG per reaction and per body view in `characters/hamish/`
+- **Files:** [expression sheet](./oswin/sheet.svg), [full-body turnaround](./oswin/turnaround.svg), one SVG per reaction and per body view in `characters/oswin/`
 
-![Hamish turnaround](./hamish/turnaround.svg)
+![Oswin turnaround](./oswin/turnaround.svg)
 
 ## Full bodies
 
-Every character also has a four-view turnaround (front, three-quarter, side, back) in a neutral standing pose, drawn with the same head rig scaled onto a chibi body of roughly three heads. Heights are relative to Bramble, the tallest: see [lineup.svg](./lineup.svg). Body builds, outfits, tails and feet are set per character in `tools/build-turnarounds.mjs`.
+Every character also has a four-view turnaround (front, three-quarter, side, back) in a neutral standing pose, drawn with the same head rig scaled onto a chibi body of roughly three heads. Heights are relative to Digby, the tallest: see [lineup.svg](./lineup.svg). Body builds, outfits, tails and feet are set per character in `tools/build-turnarounds.mjs`.
 
 ![Cast lineup](./lineup.svg)
 
 ## Relationships
 
-- **Rook and Lorne** start as rivals (courier vs. the guard who keeps catching him cutting through the mill yard) and become the closest friendship in the show.
-- **Bramble** is the town's quiet father figure. Pip rents his garage; he pretends not to notice when she blows the fuses.
-- **Ottoline** taught half the cast at school and still grades their decisions.
-- **Dex and Cleo** bicker like siblings. Cleo made his beanie. He will never admit it.
-- **Sable** is in love with the idea of Lorne. Lorne has not noticed. Everyone else has.
-- **Tad** reviews Bramble's bakery every single week and has never given it fewer than three stars.
-- **Hamish** runs the town meetings nobody attends and the harvest festival everybody does.
+- **Alfie and Ambrose** start as rivals (courier vs. the guard who keeps catching him cutting through the mill yard) and become the closest friendship in the show.
+- **Digby** is the town's quiet father figure. Poppy rents his garage; he pretends not to notice when she blows the fuses.
+- **Juniper** taught half the cast at school and still grades their decisions.
+- **Otis and Marlowe** bicker like siblings. Marlowe made his beanie. He will never admit it.
+- **Saffron** is in love with the idea of Ambrose. Ambrose has not noticed. Everyone else has.
+- **Barnaby** reviews Digby's bakery every single week and has never given it fewer than three stars.
+- **Oswin** runs the town meetings nobody attends and the harvest festival everybody does.

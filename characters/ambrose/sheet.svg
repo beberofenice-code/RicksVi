@@ -1,0 +1,1730 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1790" width="1300" height="1790">
+  <rect width="1300" height="1790" fill="#efe9dd"/>
+  <text x="20" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Ambrose · Wolf</text>
+  <text x="20" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Expression sheet · 16 human reactions · 2.5D layered rig</text>
+  <g transform="translate(20,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Neutral</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-neutral-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-neutral-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-neutral-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-neutral-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-neutral-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-neutral-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-neutral-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-neutral-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-neutral-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-neutral-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-neutral-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-neutral-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-neutral-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-neutral-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-neutral-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-neutral-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-neutral-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-neutral-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-neutral-fur)"/>
+  </g><g filter="url(#ambrose-sheet-neutral-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-neutral-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-neutral-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-neutral-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-neutral-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-neutral-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-neutral-fur)" filter="url(#ambrose-sheet-neutral-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-neutral-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-neutral-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-neutral-fur2)" filter="url(#ambrose-sheet-neutral-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-neutral-nose)" filter="url(#ambrose-sheet-neutral-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,319)"><defs><linearGradient id="ambrose-sheet-neutral-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-neutral-eyeL"><path d="M185.1945,217.6389 Q171.2778,186.326325 141.12495,190.965225 Q137.645775,208.3611 143.4444,226.9167 Q162,238.51395 185.1945,217.6389Z"/></clipPath>
+      <path d="M185.1945,217.6389 Q171.2778,186.326325 141.12495,190.965225 Q137.645775,208.3611 143.4444,226.9167 Q162,238.51395 185.1945,217.6389Z" fill="#fbfaf6" filter="url(#ambrose-sheet-neutral-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-neutral-eyeL)">
+        <circle cx="161" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-neutral-iris)"/>
+        <circle cx="161" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,217.6389 Q171.2778,186.326325 141.12495,190.965225 Q137.645775,208.3611 143.4444,226.9167 Q162,238.51395 185.1945,217.6389Z" fill="url(#ambrose-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M185.1945,217.6389 Q171.2778,186.326325 141.12495,190.965225 Q137.645775,208.3611 143.4444,226.9167 Q162,238.51395 185.1945,217.6389Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,192.12495 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-neutral-eyeR"><path d="M214.8055,217.6389 Q228.7222,186.326325 258.87505,190.965225 Q262.354225,208.3611 256.5556,226.9167 Q238,238.51395 214.8055,217.6389Z"/></clipPath>
+      <path d="M214.8055,217.6389 Q228.7222,186.326325 258.87505,190.965225 Q262.354225,208.3611 256.5556,226.9167 Q238,238.51395 214.8055,217.6389Z" fill="#fbfaf6" filter="url(#ambrose-sheet-neutral-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-neutral-eyeR)">
+        <circle cx="239" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-neutral-iris)"/>
+        <circle cx="239" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,217.6389 Q228.7222,186.326325 258.87505,190.965225 Q262.354225,208.3611 256.5556,226.9167 Q238,238.51395 214.8055,217.6389Z" fill="url(#ambrose-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M214.8055,217.6389 Q228.7222,186.326325 258.87505,190.965225 Q262.354225,208.3611 256.5556,226.9167 Q238,238.51395 214.8055,217.6389Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,192.12495 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,0) rotate(0,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,0) rotate(0,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,301 Q200,311 218,301" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Neutral</text></g><g transform="translate(340,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Joy</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-joy-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-joy-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-joy-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-joy-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-joy-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-joy-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-joy-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-joy-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-joy-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-joy-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-joy-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-joy-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-joy-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-joy-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-joy-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-joy-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-joy-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-joy-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-joy-fur)"/>
+  </g><g filter="url(#ambrose-sheet-joy-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-joy-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-joy-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-joy-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-joy-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-joy-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-joy-fur)" filter="url(#ambrose-sheet-joy-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-joy-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-joy-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-joy-fur2)" filter="url(#ambrose-sheet-joy-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-joy-nose)" filter="url(#ambrose-sheet-joy-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.33" filter="url(#ambrose-sheet-joy-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path transform="translate(86,178) scale(1)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(320,140.39999999999998) scale(0.8)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(302,107) scale(0.6)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,319)"><defs><linearGradient id="ambrose-sheet-joy-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-joy-eyeL"><path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z"/></clipPath>
+      <path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z" fill="#fbfaf6" filter="url(#ambrose-sheet-joy-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-joy-eyeL)">
+        <circle cx="161" cy="213" r="13.850430000000001" fill="url(#ambrose-sheet-joy-iris)"/>
+        <circle cx="161" cy="213" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="213" r="7.2714757500000005" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="207.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="217.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z" fill="url(#ambrose-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,195.2562075 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-joy-eyeR"><path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z"/></clipPath>
+      <path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z" fill="#fbfaf6" filter="url(#ambrose-sheet-joy-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-joy-eyeR)">
+        <circle cx="239" cy="213" r="13.850430000000001" fill="url(#ambrose-sheet-joy-iris)"/>
+        <circle cx="239" cy="213" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="213" r="7.2714757500000005" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="207.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="217.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z" fill="url(#ambrose-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,195.2562075 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-6) rotate(4,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-6) rotate(-4,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,297 Q200,329 230,297 Q200,315 170,297Z" fill="#7a2a30" stroke="#1e2026" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M176,301 Q200,315 224,301 L224,305 Q200,309 176,305Z" fill="#fff"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Joy</text></g><g transform="translate(660,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Laughing</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-laugh-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-laugh-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-laugh-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-laugh-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-laugh-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-laugh-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-laugh-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-laugh-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-laugh-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-laugh-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-laugh-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-laugh-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-laugh-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-laugh-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-laugh-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-laugh-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-laugh-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-laugh-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-laugh-fur)"/>
+  </g><g filter="url(#ambrose-sheet-laugh-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-laugh-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-8,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-laugh-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-laugh-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-laugh-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-laugh-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-8,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-laugh-fur)" filter="url(#ambrose-sheet-laugh-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-laugh-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-laugh-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-8,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-laugh-fur2)" filter="url(#ambrose-sheet-laugh-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-laugh-nose)" filter="url(#ambrose-sheet-laugh-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.385" filter="url(#ambrose-sheet-laugh-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path d="M135.91,219 Q137.91,241 143.91,219 Q139.91,213 135.91,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/><path d="M256.09000000000003,219 Q262.09000000000003,241 264.09000000000003,219 Q260.09000000000003,213 256.09000000000003,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-8,200,319)"><defs><linearGradient id="ambrose-sheet-laugh-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><path d="M138.8055,215 Q162,197.5 185.1945,215" stroke="#1e2026" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M214.8055,215 Q238,197.5 261.1945,215" stroke="#1e2026" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M147,183 Q162,173 177,181" transform="translate(0,-8) rotate(6,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-8) rotate(-6,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M167,293 Q200,301 233,293 Q230,347 200,349 Q170,347 167,293Z" fill="#7a2a30" stroke="#1e2026" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M171.5,297 Q200,305 228.5,297 L227,305 Q200,313 173,305Z" fill="#fff"/>
+              <ellipse cx="200" cy="339" rx="18" ry="12" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-8,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Laughing</text></g><g transform="translate(980,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Sad</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-sad-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-sad-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-sad-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-sad-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-sad-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-sad-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-sad-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-sad-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-sad-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-sad-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-sad-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-sad-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-sad-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-sad-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-sad-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-sad-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-sad-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-sad-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-sad-fur)"/>
+  </g><g filter="url(#ambrose-sheet-sad-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-sad-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(5,200,319)"><g transform="translate(141.72,157.32) rotate(-22)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-sad-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-sad-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(22)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-sad-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-sad-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(5,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-sad-fur)" filter="url(#ambrose-sheet-sad-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-sad-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-sad-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(5,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-sad-fur2)" filter="url(#ambrose-sheet-sad-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-sad-nose)" filter="url(#ambrose-sheet-sad-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(5,200,319)"><defs><linearGradient id="ambrose-sheet-sad-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-sad-eyeL"><path d="M185.1945,216.479175 Q171.2778,192.99474375 141.12495,196.47391875 Q137.645775,209.520825 143.4444,223.437525 Q162,232.13546250000002 185.1945,216.479175Z"/></clipPath>
+      <path d="M185.1945,216.479175 Q171.2778,192.99474375 141.12495,196.47391875 Q137.645775,209.520825 143.4444,223.437525 Q162,232.13546250000002 185.1945,216.479175Z" fill="#fbfaf6" filter="url(#ambrose-sheet-sad-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-sad-eyeL)">
+        <circle cx="155" cy="219" r="13.850430000000001" fill="url(#ambrose-sheet-sad-iris)"/>
+        <circle cx="155" cy="219" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="155" cy="219" r="7.617736500000001" fill="#120c0a"/>
+        
+        <circle cx="150.1523495" cy="213.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="159.155129" cy="223.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,216.479175 Q171.2778,192.99474375 141.12495,196.47391875 Q137.645775,209.520825 143.4444,223.437525 Q162,232.13546250000002 185.1945,216.479175Z" fill="url(#ambrose-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="189.604125" width="54.389" height="14.6979375" fill="url(#ambrose-sheet-sad-fur)" />
+      </g>
+      <path d="M185.1945,216.479175 Q171.2778,192.99474375 141.12495,196.47391875 Q137.645775,209.520825 143.4444,223.437525 Q162,232.13546250000002 185.1945,216.479175Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,197.3437125 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-sad-eyeR"><path d="M214.8055,216.479175 Q228.7222,192.99474375 258.87505,196.47391875 Q262.354225,209.520825 256.5556,223.437525 Q238,232.13546250000002 214.8055,216.479175Z"/></clipPath>
+      <path d="M214.8055,216.479175 Q228.7222,192.99474375 258.87505,196.47391875 Q262.354225,209.520825 256.5556,223.437525 Q238,232.13546250000002 214.8055,216.479175Z" fill="#fbfaf6" filter="url(#ambrose-sheet-sad-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-sad-eyeR)">
+        <circle cx="233" cy="219" r="13.850430000000001" fill="url(#ambrose-sheet-sad-iris)"/>
+        <circle cx="233" cy="219" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="233" cy="219" r="7.617736500000001" fill="#120c0a"/>
+        
+        <circle cx="228.1523495" cy="213.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="237.155129" cy="223.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,216.479175 Q228.7222,192.99474375 258.87505,196.47391875 Q262.354225,209.520825 256.5556,223.437525 Q238,232.13546250000002 214.8055,216.479175Z" fill="url(#ambrose-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="189.604125" width="54.389" height="14.6979375" fill="url(#ambrose-sheet-sad-fur)" />
+      </g>
+      <path d="M214.8055,216.479175 Q228.7222,192.99474375 258.87505,196.47391875 Q262.354225,209.520825 256.5556,223.437525 Q238,232.13546250000002 214.8055,216.479175Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,197.3437125 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-2) rotate(-14,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-2) rotate(14,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,311 Q200,295 221,311" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(5,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Sad</text></g><g transform="translate(20,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Crying</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-cry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-cry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-cry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-cry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-cry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-cry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-cry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-cry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-cry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-cry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-cry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-cry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-cry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-cry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-cry-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-cry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-cry-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-cry-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-cry-fur)"/>
+  </g><g filter="url(#ambrose-sheet-cry-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-cry-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(3,200,319)"><g transform="translate(141.72,157.32) rotate(-22)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-cry-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-cry-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(22)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-cry-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-cry-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(3,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-cry-fur)" filter="url(#ambrose-sheet-cry-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-cry-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-cry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(3,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-cry-fur2)" filter="url(#ambrose-sheet-cry-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-cry-nose)" filter="url(#ambrose-sheet-cry-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.22000000000000003" filter="url(#ambrose-sheet-cry-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M157,234.672 Q162,278.672 167,234.672 Q162,228.672 157,234.672Z"/>
+        <path d="M147,250.672 Q150,272.672 153,250.672 Q150,244.672 147,250.672Z" opacity="0.8"/>
+        <path d="M162,266.672 q-4,26 -6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M233,234.672 Q238,278.672 243,234.672 Q238,228.672 233,234.672Z"/>
+        <path d="M247,250.672 Q250,272.672 253,250.672 Q250,244.672 247,250.672Z" opacity="0.8"/>
+        <path d="M238,266.672 q4,26 6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(3,200,319)"><defs><linearGradient id="ambrose-sheet-cry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-cry-eyeL"><path d="M185.1945,215.551395 Q171.2778,198.32947875 141.12495,200.88087375 Q137.645775,210.448605 143.4444,220.654185 Q162,227.0326725 185.1945,215.551395Z"/></clipPath>
+      <path d="M185.1945,215.551395 Q171.2778,198.32947875 141.12495,200.88087375 Q137.645775,210.448605 143.4444,220.654185 Q162,227.0326725 185.1945,215.551395Z" fill="#fbfaf6" filter="url(#ambrose-sheet-cry-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-cry-eyeL)">
+        <circle cx="161" cy="218" r="13.850430000000001" fill="url(#ambrose-sheet-cry-iris)"/>
+        <circle cx="161" cy="218" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="218" r="8.310258000000001" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="212.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="222.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,215.551395 Q171.2778,198.32947875 141.12495,200.88087375 Q137.645775,210.448605 143.4444,220.654185 Q162,227.0326725 185.1945,215.551395Z" fill="url(#ambrose-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="194.243025" width="54.389" height="8.551395000000001" fill="url(#ambrose-sheet-cry-fur)" />
+      </g>
+      <path d="M185.1945,215.551395 Q171.2778,198.32947875 141.12495,200.88087375 Q137.645775,210.448605 143.4444,220.654185 Q162,227.0326725 185.1945,215.551395Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,201.5187225 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-cry-eyeR"><path d="M214.8055,215.551395 Q228.7222,198.32947875 258.87505,200.88087375 Q262.354225,210.448605 256.5556,220.654185 Q238,227.0326725 214.8055,215.551395Z"/></clipPath>
+      <path d="M214.8055,215.551395 Q228.7222,198.32947875 258.87505,200.88087375 Q262.354225,210.448605 256.5556,220.654185 Q238,227.0326725 214.8055,215.551395Z" fill="#fbfaf6" filter="url(#ambrose-sheet-cry-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-cry-eyeR)">
+        <circle cx="239" cy="218" r="13.850430000000001" fill="url(#ambrose-sheet-cry-iris)"/>
+        <circle cx="239" cy="218" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="218" r="8.310258000000001" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="212.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="222.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,215.551395 Q228.7222,198.32947875 258.87505,200.88087375 Q262.354225,210.448605 256.5556,220.654185 Q238,227.0326725 214.8055,215.551395Z" fill="url(#ambrose-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="194.243025" width="54.389" height="8.551395000000001" fill="url(#ambrose-sheet-cry-fur)" />
+      </g>
+      <path d="M214.8055,215.551395 Q228.7222,198.32947875 258.87505,200.88087375 Q262.354225,210.448605 256.5556,220.654185 Q238,227.0326725 214.8055,215.551395Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,201.5187225 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-18,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(18,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M176,309 q8.100000000000001,-12 15.9,0 q8.100000000000001,12 15.9,0 q8.100000000000001,-12 15.9,0" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M182,311 Q200,327 218,311" fill="#7a2a30" opacity="0.8"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(3,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Crying</text></g><g transform="translate(340,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Angry</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-angry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-angry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-angry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-angry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-angry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-angry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-angry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-angry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-angry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-angry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-angry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-angry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-angry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-angry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-angry-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-angry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-angry-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-angry-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-angry-fur)"/>
+  </g><g filter="url(#ambrose-sheet-angry-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-angry-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-angry-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-angry-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-angry-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-angry-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-angry-fur)" filter="url(#ambrose-sheet-angry-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-angry-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-angry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-angry-fur2)" filter="url(#ambrose-sheet-angry-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-angry-nose)" filter="url(#ambrose-sheet-angry-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,319)"><defs><linearGradient id="ambrose-sheet-angry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-angry-eyeL"><path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z"/></clipPath>
+      <path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z" fill="#fbfaf6" filter="url(#ambrose-sheet-angry-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-angry-eyeL)">
+        <circle cx="161" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-angry-iris)"/>
+        <circle cx="161" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="5.88643275" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z" fill="url(#ambrose-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="190.76385" width="54.389" height="15.741689999999998" fill="url(#ambrose-sheet-angry-fur)" />
+      </g>
+      <path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,198.387465 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-angry-eyeR"><path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z"/></clipPath>
+      <path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z" fill="#fbfaf6" filter="url(#ambrose-sheet-angry-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-angry-eyeR)">
+        <circle cx="239" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-angry-iris)"/>
+        <circle cx="239" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="5.88643275" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z" fill="url(#ambrose-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="190.76385" width="54.389" height="15.741689999999998" fill="url(#ambrose-sheet-angry-fur)" />
+      </g>
+      <path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,198.387465 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,10) rotate(16,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,10) rotate(-16,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,301 Q200,293 230,301 Q200,315 170,301Z" fill="#fff" stroke="#1e2026" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M185,297 v12 M200,296 v14 M215,297 v12 M170,301 Q200,304 230,301" stroke="#1e2026" stroke-width="1.6" fill="none" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Angry</text></g><g transform="translate(660,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Furious</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-rage-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-rage-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-rage-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-rage-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-rage-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-rage-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-rage-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-rage-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-rage-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-rage-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-rage-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-rage-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-rage-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-rage-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-rage-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-rage-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-rage-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-rage-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-rage-fur)"/>
+  </g><g filter="url(#ambrose-sheet-rage-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-rage-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-2,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-rage-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-rage-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-rage-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-rage-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-2,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-rage-fur)" filter="url(#ambrose-sheet-rage-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-rage-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-rage-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-2,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-rage-fur2)" filter="url(#ambrose-sheet-rage-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-rage-nose)" filter="url(#ambrose-sheet-rage-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.5" filter="url(#ambrose-sheet-rage-soft)"><ellipse cx="200" cy="225" rx="84.60000000000001" ry="56.4" fill="#e23b3b"/></g><g stroke="#b3202a" stroke-width="4" stroke-linecap="round" fill="none"><path d="M141,170.48000000000002 h24 M153,158.48000000000002 v24 M167,180.48000000000002 h16 M175,172.48000000000002 v16"/></g><g fill="#fff" opacity="0.8" filter="url(#ambrose-sheet-rage-soft2)"><circle cx="96" cy="196.8" r="12"/><circle cx="82" cy="182.8" r="9"/><circle cx="72" cy="166.8" r="6"/></g><g fill="#fff" opacity="0.8" filter="url(#ambrose-sheet-rage-soft2)"><circle cx="304" cy="196.8" r="12"/><circle cx="318" cy="182.8" r="9"/><circle cx="328" cy="166.8" r="6"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-2,200,319)"><defs><linearGradient id="ambrose-sheet-rage-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-rage-eyeL"><path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z"/></clipPath>
+      <path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z" fill="#fbfaf6" filter="url(#ambrose-sheet-rage-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-rage-eyeL)">
+        <circle cx="161" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-rage-iris)"/>
+        <circle cx="161" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="4.1551290000000005" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z" fill="url(#ambrose-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="186.12495" width="54.389" height="12.262515" fill="url(#ambrose-sheet-rage-fur)" />
+      </g>
+      <path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,194.212455 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-rage-eyeR"><path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z"/></clipPath>
+      <path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z" fill="#fbfaf6" filter="url(#ambrose-sheet-rage-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-rage-eyeR)">
+        <circle cx="239" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-rage-iris)"/>
+        <circle cx="239" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="4.1551290000000005" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z" fill="url(#ambrose-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="186.12495" width="54.389" height="12.262515" fill="url(#ambrose-sheet-rage-fur)" />
+      </g>
+      <path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,194.212455 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,14) rotate(24,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,14) rotate(-24,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M168.5,289 Q200,279 231.5,289 Q227,353 200,357 Q173,353 168.5,289Z" fill="#7a2a30" stroke="#1e2026" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M173,293 Q200,285 227,293 L221,301 L213.5,309 L206,301 L197,309 L188,301 L179,307Z" fill="#fff"/>
+              <path d="M185,343 Q200,327 215,343 Q200,353 185,343Z" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-2,200,319)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(76,265) rotate(-14)" filter="url(#ambrose-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#ambrose-sheet-rage-fur)"/>
+    <g stroke="#2d323e" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g><g transform="translate(324,265) rotate(14)" filter="url(#ambrose-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#ambrose-sheet-rage-fur)"/>
+    <g stroke="#2d323e" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Furious</text></g><g transform="translate(980,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Afraid</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-fear-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-fear-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-fear-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-fear-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-fear-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-fear-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-fear-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-fear-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-fear-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-fear-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-fear-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-fear-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-fear-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-fear-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-fear-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-fear-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-fear-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-fear-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-fear-fur)"/>
+  </g><g filter="url(#ambrose-sheet-fear-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-fear-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,319)"><g transform="translate(141.72,157.32) rotate(-4)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-fear-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-fear-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(4)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-fear-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-fear-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-fear-fur)" filter="url(#ambrose-sheet-fear-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-fear-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-fear-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-fear-fur2)" filter="url(#ambrose-sheet-fear-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-fear-nose)" filter="url(#ambrose-sheet-fear-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.3" filter="url(#ambrose-sheet-fear-soft)"><ellipse cx="200" cy="195" rx="75.2" ry="47" fill="#8fa7e8"/></g>
+    <g stroke="#3d4f8a" stroke-width="2.5" opacity="0.5" stroke-linecap="round"><path d="M160,141 v32"/><path d="M176,141 v28"/><path d="M192,141 v24"/><path d="M208,141 v24"/><path d="M224,141 v28"/><path d="M240,141 v32"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M260.68,165.44 Q267.68,137.44 274.68,165.44 Q267.68,177.44 260.68,165.44Z"/><path d="M283.68,179.44 Q287.68,161.44 291.68,179.44 Q287.68,187.44 283.68,179.44Z" opacity="0.8"/></g>
+      <ellipse cx="265.68" cy="159.44" rx="2" ry="4" fill="#fff" opacity="0.7"/><g stroke="#1e2026" stroke-width="2.5" stroke-linecap="round" opacity="0.45"><path d="M76,225 q-6,10 0,20 M66,205 q-6,10 0,20 M324,225 q6,10 0,20 M334,205 q6,10 0,20"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,319)"><defs><linearGradient id="ambrose-sheet-fear-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-fear-eyeL"><path d="M185.1945,218.79862500000002 Q171.2778,179.65790625 141.12495,185.45653125 Q137.645775,207.20137499999998 143.4444,230.395875 Q162,244.8924375 185.1945,218.79862500000002Z"/></clipPath>
+      <path d="M185.1945,218.79862500000002 Q171.2778,179.65790625 141.12495,185.45653125 Q137.645775,207.20137499999998 143.4444,230.395875 Q162,244.8924375 185.1945,218.79862500000002Z" fill="#eef2ff" filter="url(#ambrose-sheet-fear-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-fear-eyeL)">
+        <circle cx="161" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-fear-iris)"/>
+        <circle cx="161" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="3.8088682500000006" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,218.79862500000002 Q171.2778,179.65790625 141.12495,185.45653125 Q137.645775,207.20137499999998 143.4444,230.395875 Q162,244.8924375 185.1945,218.79862500000002Z" fill="url(#ambrose-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M185.1945,218.79862500000002 Q171.2778,179.65790625 141.12495,185.45653125 Q137.645775,207.20137499999998 143.4444,230.395875 Q162,244.8924375 185.1945,218.79862500000002Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,186.9061875 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-fear-eyeR"><path d="M214.8055,218.79862500000002 Q228.7222,179.65790625 258.87505,185.45653125 Q262.354225,207.20137499999998 256.5556,230.395875 Q238,244.8924375 214.8055,218.79862500000002Z"/></clipPath>
+      <path d="M214.8055,218.79862500000002 Q228.7222,179.65790625 258.87505,185.45653125 Q262.354225,207.20137499999998 256.5556,230.395875 Q238,244.8924375 214.8055,218.79862500000002Z" fill="#eef2ff" filter="url(#ambrose-sheet-fear-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-fear-eyeR)">
+        <circle cx="239" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-fear-iris)"/>
+        <circle cx="239" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="3.8088682500000006" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,218.79862500000002 Q228.7222,179.65790625 258.87505,185.45653125 Q262.354225,207.20137499999998 256.5556,230.395875 Q238,244.8924375 214.8055,218.79862500000002Z" fill="url(#ambrose-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M214.8055,218.79862500000002 Q228.7222,179.65790625 258.87505,185.45653125 Q262.354225,207.20137499999998 256.5556,230.395875 Q238,244.8924375 214.8055,218.79862500000002Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,186.9061875 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-10) rotate(-10,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-10) rotate(10,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,299 Q200,289 221,299 Q224,331 200,337 Q176,331 179,299Z" fill="#7a2a30" stroke="#1e2026" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M182,302 Q200,294 218,302 L216.5,308 Q200,304 183.5,308Z" fill="#fff"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,319)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(82,255) rotate(-20) scale(1)" filter="url(#ambrose-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-fear-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(318,255) rotate(20) scale(1)" filter="url(#ambrose-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-fear-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Afraid</text></g><g transform="translate(20,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Surprised</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-surprise-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-surprise-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-surprise-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-surprise-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-surprise-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-surprise-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-surprise-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-surprise-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-surprise-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-surprise-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-surprise-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-surprise-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-surprise-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-surprise-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-surprise-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-surprise-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-surprise-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-surprise-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-surprise-fur)"/>
+  </g><g filter="url(#ambrose-sheet-surprise-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-surprise-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,319)"><g transform="translate(141.72,157.32) rotate(-4)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-surprise-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-surprise-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(4)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-surprise-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-surprise-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-surprise-fur)" filter="url(#ambrose-sheet-surprise-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-surprise-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-surprise-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-surprise-fur2)" filter="url(#ambrose-sheet-surprise-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-surprise-nose)" filter="url(#ambrose-sheet-surprise-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><text x="310" y="168.6" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="72" fill="#f5c542" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(-8,310,168.6)">!</text>
+      <g stroke="#1e2026" stroke-width="3" stroke-linecap="round" opacity="0.6"><path d="M99.54105316100511,145 l-12.124355652982143,-6.999999999999999"/><path d="M142.00000000000003,101.07695154586736 l-6.9999999999999964,-12.124355652982143"/><path d="M200,85 l8.572527594031472e-16,-14"/><path d="M258,101.07695154586737 l7.000000000000002,-12.12435565298214"/><path d="M300.4589468389949,145 l12.124355652982143,-6.999999999999999"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,319)"><defs><linearGradient id="ambrose-sheet-surprise-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-surprise-eyeL"><path d="M185.1945,219.03057 Q171.2778,178.3242225 141.12495,184.3547925 Q137.645775,206.96943 143.4444,231.09171 Q162,246.168135 185.1945,219.03057Z"/></clipPath>
+      <path d="M185.1945,219.03057 Q171.2778,178.3242225 141.12495,184.3547925 Q137.645775,206.96943 143.4444,231.09171 Q162,246.168135 185.1945,219.03057Z" fill="#fbfaf6" filter="url(#ambrose-sheet-surprise-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-surprise-eyeL)">
+        <circle cx="161" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-surprise-iris)"/>
+        <circle cx="161" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="5.19391125" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,219.03057 Q171.2778,178.3242225 141.12495,184.3547925 Q137.645775,206.96943 143.4444,231.09171 Q162,246.168135 185.1945,219.03057Z" fill="url(#ambrose-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M185.1945,219.03057 Q171.2778,178.3242225 141.12495,184.3547925 Q137.645775,206.96943 143.4444,231.09171 Q162,246.168135 185.1945,219.03057Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,185.862435 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-surprise-eyeR"><path d="M214.8055,219.03057 Q228.7222,178.3242225 258.87505,184.3547925 Q262.354225,206.96943 256.5556,231.09171 Q238,246.168135 214.8055,219.03057Z"/></clipPath>
+      <path d="M214.8055,219.03057 Q228.7222,178.3242225 258.87505,184.3547925 Q262.354225,206.96943 256.5556,231.09171 Q238,246.168135 214.8055,219.03057Z" fill="#fbfaf6" filter="url(#ambrose-sheet-surprise-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-surprise-eyeR)">
+        <circle cx="239" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-surprise-iris)"/>
+        <circle cx="239" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="5.19391125" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,219.03057 Q228.7222,178.3242225 258.87505,184.3547925 Q262.354225,206.96943 256.5556,231.09171 Q238,246.168135 214.8055,219.03057Z" fill="url(#ambrose-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M214.8055,219.03057 Q228.7222,178.3242225 258.87505,184.3547925 Q262.354225,206.96943 256.5556,231.09171 Q238,246.168135 214.8055,219.03057Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,185.862435 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-16) rotate(0,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-16) rotate(0,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><ellipse cx="200" cy="311" rx="13.5" ry="16.5" fill="#7a2a30" stroke="#1e2026" stroke-width="3"/>
+              <ellipse cx="200" cy="321" rx="9" ry="6" fill="#e2797f" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Surprised</text></g><g transform="translate(340,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Disgusted</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-disgust-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-disgust-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-disgust-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-disgust-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-disgust-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-disgust-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-disgust-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-disgust-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-disgust-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-disgust-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-disgust-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-disgust-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-disgust-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-disgust-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-disgust-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-disgust-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-disgust-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-disgust-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-disgust-fur)"/>
+  </g><g filter="url(#ambrose-sheet-disgust-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-disgust-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-disgust-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-disgust-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-disgust-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-disgust-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-disgust-fur)" filter="url(#ambrose-sheet-disgust-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-disgust-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-disgust-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-disgust-fur2)" filter="url(#ambrose-sheet-disgust-sh3)"/><g stroke="#141925" stroke-width="2.5" fill="none" opacity="0.6" stroke-linecap="round"><path d="M186,237 q6,6 0,12"/><path d="M214,237 q-6,6 0,12"/><path d="M200,233 q-2,6 0,10"/></g><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-disgust-nose)" filter="url(#ambrose-sheet-disgust-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.35" filter="url(#ambrose-sheet-disgust-soft)"><ellipse cx="200" cy="215" rx="65.8" ry="47" fill="#6fcf7a"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,319)"><defs><linearGradient id="ambrose-sheet-disgust-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-disgust-eyeL"><path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z"/></clipPath>
+      <path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z" fill="#fbfaf6" filter="url(#ambrose-sheet-disgust-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-disgust-eyeL)">
+        <circle cx="165" cy="212" r="13.850430000000001" fill="url(#ambrose-sheet-disgust-iris)"/>
+        <circle cx="165" cy="212" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="165" cy="212" r="6.232693500000001" fill="#120c0a"/>
+        
+        <circle cx="160.1523495" cy="206.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="169.155129" cy="216.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z" fill="url(#ambrose-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="193.0833" width="54.389" height="15.74169" fill="url(#ambrose-sheet-disgust-fur)" />
+      </g>
+      <path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,200.47496999999998 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-disgust-eyeR"><path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z"/></clipPath>
+      <path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z" fill="#fbfaf6" filter="url(#ambrose-sheet-disgust-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-disgust-eyeR)">
+        <circle cx="243" cy="212" r="13.850430000000001" fill="url(#ambrose-sheet-disgust-iris)"/>
+        <circle cx="243" cy="212" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="243" cy="212" r="6.232693500000001" fill="#120c0a"/>
+        
+        <circle cx="238.1523495" cy="206.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="247.155129" cy="216.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z" fill="url(#ambrose-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="193.0833" width="54.389" height="15.74169" fill="url(#ambrose-sheet-disgust-fur)" />
+      </g>
+      <path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,200.47496999999998 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,4) rotate(8,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-6) rotate(-2,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,301 q9,10 18,0 q9,-10 18,0 q9,10 18,0" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M188,305 Q184,333 200,337 Q216,333 212,305Z" fill="#e2797f" stroke="#1e2026" stroke-width="2.5"/>
+              <path d="M200,311 v18" stroke="#a63d43" stroke-width="2" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Disgusted</text></g><g transform="translate(660,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: In love</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-love-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-love-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-love-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-love-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-love-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-love-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-love-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-love-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-love-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-love-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-love-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-love-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-love-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-love-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-love-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-love-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-love-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-love-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-love-fur)"/>
+  </g><g filter="url(#ambrose-sheet-love-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-love-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-5,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-love-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-love-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-love-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-love-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-5,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-love-fur)" filter="url(#ambrose-sheet-love-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-love-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-love-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-5,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-love-fur2)" filter="url(#ambrose-sheet-love-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-love-nose)" filter="url(#ambrose-sheet-love-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.49500000000000005" filter="url(#ambrose-sheet-love-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M142,245 l6,10 M152,243 l6,10 M162,245 l6,10 M258,245 l-6,10 M248,243 l-6,10 M238,245 l-6,10"/></g><path transform="translate(304,168.6) scale(1.6)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.95" filter="url(#ambrose-sheet-love-sh3)"/><path transform="translate(338,135.7) scale(1)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.8" filter="url(#ambrose-sheet-love-sh3)"/><path transform="translate(88,149.8) scale(1.2)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.85" filter="url(#ambrose-sheet-love-sh3)"/><path transform="translate(284,111) scale(0.8)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.7" filter="url(#ambrose-sheet-love-sh3)"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-5,200,319)"><defs><linearGradient id="ambrose-sheet-love-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-love-eyeL"><path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z"/></clipPath>
+      <path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z" fill="#fbfaf6" filter="url(#ambrose-sheet-love-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-love-eyeL)">
+        <circle cx="161" cy="212" r="13.850430000000001" fill="url(#ambrose-sheet-love-iris)"/>
+        <circle cx="161" cy="212" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="212" r="9.0027795" fill="#120c0a"/>
+        <path d="M161,220.10250155 C146.5955528,206.5983323 157.3988882,195.7949969 161,207.49861025 C164.6011118,195.7949969 175.4044472,206.5983323 161,220.10250155Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="156.1523495" cy="206.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="216.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z" fill="url(#ambrose-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="190.76385" width="54.389" height="15.741689999999998" fill="url(#ambrose-sheet-love-fur)" />
+      </g>
+      <path d="M185.1945,216.24723 Q171.2778,194.3284275 141.12495,197.5756575 Q137.645775,209.75277 143.4444,222.74169 Q162,230.859765 185.1945,216.24723Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,198.387465 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-love-eyeR"><path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z"/></clipPath>
+      <path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z" fill="#fbfaf6" filter="url(#ambrose-sheet-love-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-love-eyeR)">
+        <circle cx="239" cy="212" r="13.850430000000001" fill="url(#ambrose-sheet-love-iris)"/>
+        <circle cx="239" cy="212" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="212" r="9.0027795" fill="#120c0a"/>
+        <path d="M239,220.10250155 C224.5955528,206.5983323 235.3988882,195.7949969 239,207.49861025 C242.6011118,195.7949969 253.4044472,206.5983323 239,220.10250155Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="234.1523495" cy="206.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="216.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z" fill="url(#ambrose-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="190.76385" width="54.389" height="15.741689999999998" fill="url(#ambrose-sheet-love-fur)" />
+      </g>
+      <path d="M214.8055,216.24723 Q228.7222,194.3284275 258.87505,197.5756575 Q262.354225,209.75277 256.5556,222.74169 Q238,230.859765 214.8055,216.24723Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,198.387465 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-6,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(6,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,301 Q200,319 221,301" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-5,200,319)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(182,367) rotate(12) scale(0.9)" filter="url(#ambrose-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-love-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(218,367) rotate(-12) scale(0.9)" filter="url(#ambrose-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-love-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">In love</text></g><g transform="translate(980,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Embarrassed</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-embarrassed-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-embarrassed-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-embarrassed-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-embarrassed-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-embarrassed-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-embarrassed-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-embarrassed-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-embarrassed-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-embarrassed-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-embarrassed-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-embarrassed-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-embarrassed-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-embarrassed-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-embarrassed-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-embarrassed-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-embarrassed-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-embarrassed-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-embarrassed-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-embarrassed-fur)"/>
+  </g><g filter="url(#ambrose-sheet-embarrassed-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-embarrassed-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-embarrassed-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-embarrassed-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-embarrassed-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-embarrassed-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-embarrassed-fur)" filter="url(#ambrose-sheet-embarrassed-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-embarrassed-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-embarrassed-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-embarrassed-fur2)" filter="url(#ambrose-sheet-embarrassed-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-embarrassed-nose)" filter="url(#ambrose-sheet-embarrassed-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><g opacity="0.55" filter="url(#ambrose-sheet-embarrassed-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M142,245 l6,10 M152,243 l6,10 M162,245 l6,10 M258,245 l-6,10 M248,243 l-6,10 M238,245 l-6,10"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M260.68,165.44 Q267.68,137.44 274.68,165.44 Q267.68,177.44 260.68,165.44Z"/><path d="M283.68,179.44 Q287.68,161.44 291.68,179.44 Q287.68,187.44 283.68,179.44Z" opacity="0.8"/></g>
+      <ellipse cx="265.68" cy="159.44" rx="2" ry="4" fill="#fff" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,319)"><defs><linearGradient id="ambrose-sheet-embarrassed-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-embarrassed-eyeL"><path d="M185.1945,216.71112 Q171.2778,191.66106 141.12495,195.37218000000001 Q137.645775,209.28888 143.4444,224.13336 Q162,233.41116 185.1945,216.71112Z"/></clipPath>
+      <path d="M185.1945,216.71112 Q171.2778,191.66106 141.12495,195.37218000000001 Q137.645775,209.28888 143.4444,224.13336 Q162,233.41116 185.1945,216.71112Z" fill="#fbfaf6" filter="url(#ambrose-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-embarrassed-eyeL)">
+        <circle cx="169" cy="216" r="13.850430000000001" fill="url(#ambrose-sheet-embarrassed-iris)"/>
+        <circle cx="169" cy="216" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="169" cy="216" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="164.1523495" cy="210.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="173.155129" cy="220.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,216.71112 Q171.2778,191.66106 141.12495,195.37218000000001 Q137.645775,209.28888 143.4444,224.13336 Q162,233.41116 185.1945,216.71112Z" fill="url(#ambrose-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="188.4444" width="54.389" height="9.711120000000001" fill="url(#ambrose-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M185.1945,216.71112 Q171.2778,191.66106 141.12495,195.37218000000001 Q137.645775,209.28888 143.4444,224.13336 Q162,233.41116 185.1945,216.71112Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,196.29996 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-embarrassed-eyeR"><path d="M214.8055,216.71112 Q228.7222,191.66106 258.87505,195.37218000000001 Q262.354225,209.28888 256.5556,224.13336 Q238,233.41116 214.8055,216.71112Z"/></clipPath>
+      <path d="M214.8055,216.71112 Q228.7222,191.66106 258.87505,195.37218000000001 Q262.354225,209.28888 256.5556,224.13336 Q238,233.41116 214.8055,216.71112Z" fill="#fbfaf6" filter="url(#ambrose-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-embarrassed-eyeR)">
+        <circle cx="247" cy="216" r="13.850430000000001" fill="url(#ambrose-sheet-embarrassed-iris)"/>
+        <circle cx="247" cy="216" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="247" cy="216" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="242.1523495" cy="210.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="251.155129" cy="220.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,216.71112 Q228.7222,191.66106 258.87505,195.37218000000001 Q262.354225,209.28888 256.5556,224.13336 Q238,233.41116 214.8055,216.71112Z" fill="url(#ambrose-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="188.4444" width="54.389" height="9.711120000000001" fill="url(#ambrose-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M214.8055,216.71112 Q228.7222,191.66106 258.87505,195.37218000000001 Q262.354225,209.28888 256.5556,224.13336 Q238,233.41116 214.8055,216.71112Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,196.29996 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-10,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(10,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M189.5,307 Q200,301 210.5,307" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <ellipse cx="200" cy="312" rx="9" ry="4" fill="#1e2026" opacity="0.5"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,319)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(126.67999999999999,265) rotate(14) scale(0.95)" filter="url(#ambrose-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-embarrassed-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(273.32,265) rotate(-14) scale(0.95)" filter="url(#ambrose-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-embarrassed-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Embarrassed</text></g><g transform="translate(20,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Confused</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-confused-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-confused-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-confused-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-confused-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-confused-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-confused-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-confused-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-confused-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-confused-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-confused-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-confused-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-confused-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-confused-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-confused-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-confused-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-confused-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-confused-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-confused-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-confused-fur)"/>
+  </g><g filter="url(#ambrose-sheet-confused-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-confused-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(7,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-confused-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-confused-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-confused-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-confused-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(7,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-confused-fur)" filter="url(#ambrose-sheet-confused-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-confused-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-confused-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(7,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-confused-fur2)" filter="url(#ambrose-sheet-confused-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-confused-nose)" filter="url(#ambrose-sheet-confused-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><text x="316" y="159.2" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="64" fill="#2e4a7a" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(12,316,159.2)">?</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(7,200,319)"><defs><linearGradient id="ambrose-sheet-confused-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-confused-eyeL"><path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z"/></clipPath>
+      <path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z" fill="#fbfaf6" filter="url(#ambrose-sheet-confused-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-confused-eyeL)">
+        <circle cx="156" cy="210" r="13.850430000000001" fill="url(#ambrose-sheet-confused-iris)"/>
+        <circle cx="156" cy="210" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="156" cy="210" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="151.1523495" cy="204.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="160.155129" cy="214.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z" fill="url(#ambrose-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M185.1945,217.17501 Q171.2778,188.9936925 141.12495,193.1687025 Q137.645775,208.82499 143.4444,225.52503000000002 Q162,235.962555 185.1945,217.17501Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,194.212455 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-confused-eyeR"><path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z"/></clipPath>
+      <path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z" fill="#fbfaf6" filter="url(#ambrose-sheet-confused-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-confused-eyeR)">
+        <circle cx="234" cy="210" r="13.850430000000001" fill="url(#ambrose-sheet-confused-iris)"/>
+        <circle cx="234" cy="210" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="234" cy="210" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="229.1523495" cy="204.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="238.155129" cy="214.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z" fill="url(#ambrose-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M214.8055,217.17501 Q228.7222,188.9936925 258.87505,193.1687025 Q262.354225,208.82499 256.5556,225.52503000000002 Q238,235.962555 214.8055,217.17501Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,194.212455 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-12) rotate(6,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,4) rotate(-4,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,309 Q197,301 218,307" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(7,200,319)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(236,321) rotate(-30) scale(1)" filter="url(#ambrose-sheet-confused-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#ambrose-sheet-confused-fur)"/>
+    <g fill="#707581"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#4e535f" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Confused</text></g><g transform="translate(340,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Smug</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-smug-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-smug-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-smug-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-smug-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-smug-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-smug-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-smug-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-smug-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-smug-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-smug-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-smug-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-smug-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-smug-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-smug-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-smug-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-smug-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-smug-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-smug-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-smug-fur)"/>
+  </g><g filter="url(#ambrose-sheet-smug-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-smug-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-4,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-smug-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-smug-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-smug-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-smug-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-4,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-smug-fur)" filter="url(#ambrose-sheet-smug-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-smug-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-smug-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-4,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-smug-fur2)" filter="url(#ambrose-sheet-smug-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-smug-nose)" filter="url(#ambrose-sheet-smug-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-4,200,319)"><defs><linearGradient id="ambrose-sheet-smug-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-smug-eyeL"><path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z"/></clipPath>
+      <path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z" fill="#fbfaf6" filter="url(#ambrose-sheet-smug-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-smug-eyeL)">
+        <circle cx="164" cy="215" r="13.850430000000001" fill="url(#ambrose-sheet-smug-iris)"/>
+        <circle cx="164" cy="215" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="164" cy="215" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="159.1523495" cy="209.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="168.155129" cy="219.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z" fill="url(#ambrose-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="193.0833" width="54.389" height="18.52503" fill="url(#ambrose-sheet-smug-fur)" />
+      </g>
+      <path d="M185.1945,215.78334 Q171.2778,196.995795 141.12495,199.779135 Q137.645775,210.21666 143.4444,221.35002 Q162,228.30837 185.1945,215.78334Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,200.47496999999998 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-smug-eyeR"><path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z"/></clipPath>
+      <path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z" fill="#fbfaf6" filter="url(#ambrose-sheet-smug-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-smug-eyeR)">
+        <circle cx="242" cy="215" r="13.850430000000001" fill="url(#ambrose-sheet-smug-iris)"/>
+        <circle cx="242" cy="215" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="242" cy="215" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="237.1523495" cy="209.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="246.155129" cy="219.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z" fill="url(#ambrose-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="193.0833" width="54.389" height="18.52503" fill="url(#ambrose-sheet-smug-fur)" />
+      </g>
+      <path d="M214.8055,215.78334 Q228.7222,196.995795 258.87505,199.779135 Q262.354225,210.21666 256.5556,221.35002 Q238,228.30837 214.8055,215.78334Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,200.47496999999998 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-8) rotate(10,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(0,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,307 Q206,313 224,293" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M215,301 Q224,297 228.5,289" stroke="#1e2026" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-4,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Smug</text></g><g transform="translate(660,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Bored</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-bored-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-bored-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-bored-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-bored-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-bored-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-bored-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-bored-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-bored-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-bored-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-bored-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-bored-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-bored-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-bored-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-bored-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-bored-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-bored-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-bored-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-bored-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-bored-fur)"/>
+  </g><g filter="url(#ambrose-sheet-bored-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-bored-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,319)"><g transform="translate(141.72,157.32) rotate(-22)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-bored-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-bored-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(22)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-bored-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-bored-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-bored-fur)" filter="url(#ambrose-sheet-bored-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-bored-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-bored-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-bored-fur2)" filter="url(#ambrose-sheet-bored-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-bored-nose)" filter="url(#ambrose-sheet-bored-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><text x="304" y="178" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#2e4a7a" opacity="0.7">z</text><text x="324" y="149.8" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2e4a7a" opacity="0.6">z</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,319)"><defs><linearGradient id="ambrose-sheet-bored-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-bored-eyeL"><path d="M185.1945,215.31945 Q171.2778,199.6631625 141.12495,201.9826125 Q137.645775,210.68055 143.4444,219.95835 Q162,225.756975 185.1945,215.31945Z"/></clipPath>
+      <path d="M185.1945,215.31945 Q171.2778,199.6631625 141.12495,201.9826125 Q137.645775,210.68055 143.4444,219.95835 Q162,225.756975 185.1945,215.31945Z" fill="#fbfaf6" filter="url(#ambrose-sheet-bored-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-bored-eyeL)">
+        <circle cx="167" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-bored-iris)"/>
+        <circle cx="167" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="167" cy="214" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="162.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="171.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,215.31945 Q171.2778,199.6631625 141.12495,201.9826125 Q137.645775,210.68055 143.4444,219.95835 Q162,225.756975 185.1945,215.31945Z" fill="url(#ambrose-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="195.40275" width="54.389" height="17.597250000000003" fill="url(#ambrose-sheet-bored-fur)" />
+      </g>
+      <path d="M185.1945,215.31945 Q171.2778,199.6631625 141.12495,201.9826125 Q137.645775,210.68055 143.4444,219.95835 Q162,225.756975 185.1945,215.31945Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,202.562475 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-bored-eyeR"><path d="M214.8055,215.31945 Q228.7222,199.6631625 258.87505,201.9826125 Q262.354225,210.68055 256.5556,219.95835 Q238,225.756975 214.8055,215.31945Z"/></clipPath>
+      <path d="M214.8055,215.31945 Q228.7222,199.6631625 258.87505,201.9826125 Q262.354225,210.68055 256.5556,219.95835 Q238,225.756975 214.8055,215.31945Z" fill="#fbfaf6" filter="url(#ambrose-sheet-bored-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-bored-eyeR)">
+        <circle cx="245" cy="214" r="13.850430000000001" fill="url(#ambrose-sheet-bored-iris)"/>
+        <circle cx="245" cy="214" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="245" cy="214" r="6.925215000000001" fill="#120c0a"/>
+        
+        <circle cx="240.1523495" cy="208.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="249.155129" cy="218.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,215.31945 Q228.7222,199.6631625 258.87505,201.9826125 Q262.354225,210.68055 256.5556,219.95835 Q238,225.756975 214.8055,215.31945Z" fill="url(#ambrose-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="195.40275" width="54.389" height="17.597250000000003" fill="url(#ambrose-sheet-bored-fur)" />
+      </g>
+      <path d="M214.8055,215.31945 Q228.7222,199.6631625 258.87505,201.9826125 Q262.354225,210.68055 256.5556,219.95835 Q238,225.756975 214.8055,215.31945Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,202.562475 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,2) rotate(-2,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(2,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,305 L218,305" stroke="#1e2026" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,319)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Bored</text></g><g transform="translate(980,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Ambrose the Wolf: Determined</title>
+  
+  <defs>
+    <radialGradient id="ambrose-sheet-determined-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#767b87"/><stop offset="0.65" stop-color="#5a5f6b"/><stop offset="1" stop-color="#343945"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-determined-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d3d6de"/><stop offset="1" stop-color="#abaeb6"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-determined-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c717d"/><stop offset="1" stop-color="#3c414d"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-determined-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="ambrose-sheet-determined-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e5a8a"/><stop offset="1" stop-color="#1c2f52"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-determined-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff181"/><stop offset="0.7" stop-color="#d9b545"/><stop offset="1" stop-color="#936f00"/>
+    </radialGradient>
+    <radialGradient id="ambrose-sheet-determined-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#64666c"/><stop offset="1" stop-color="#1e2026"/>
+    </radialGradient>
+    <linearGradient id="ambrose-sheet-determined-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambrose-sheet-determined-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#c0c9d7"/><stop offset="1" stop-color="#7789a9"/>
+    </radialGradient>
+    <filter id="ambrose-sheet-determined-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e2026" flood-opacity="0.28"/></filter>
+    <filter id="ambrose-sheet-determined-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-determined-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1e2026" flood-opacity="0.35"/></filter>
+    <filter id="ambrose-sheet-determined-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="ambrose-sheet-determined-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="ambrose-sheet-determined-clipHead"><ellipse cx="200" cy="225" rx="94" ry="94"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#ambrose-sheet-determined-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#a1aec3" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="#244070" filter="url(#ambrose-sheet-determined-sh2)"/>
+    <path d="M68,500 C68,335 130,293 200,293 C270,293 332,335 332,500Z" fill="url(#ambrose-sheet-determined-rim)" opacity="0.5"/>
+    <path d="M154,289 Q200,349 246,289" fill="url(#ambrose-sheet-determined-fur)"/>
+  </g><g filter="url(#ambrose-sheet-determined-sh1)">
+        <path d="M80,333 L140,273 L190,339 L200,409 L210,339 L260,273 L320,333 Z" fill="url(#ambrose-sheet-determined-outfit)"/>
+        <path d="M140,273 L190,339 L170,379 L110,329Z M260,273 L210,339 L230,379 L290,329Z" fill="#0a2656"/>
+        <circle cx="164" cy="389" r="4" fill="#6a86b6"/><circle cx="236" cy="389" r="4" fill="#6a86b6"/>
+      </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,319)"><g transform="translate(141.72,157.32) rotate(-12)">
+          <path d="M-40,30 Q-24,-50.4 -6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-determined-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 -4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-determined-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q6,-18 -2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g><g transform="translate(258.28,157.32) rotate(12)">
+          <path d="M-40,30 Q-24,-50.4 6,-84 Q28,-42 40,34 Z" fill="url(#ambrose-sheet-determined-ear)"/>
+          <path d="M-22,26 Q-12,-37.800000000000004 4,-60.48 Q18,-33.6 22,28 Z" fill="url(#ambrose-sheet-determined-earIn)" opacity="0.9"/>
+          <path d="M-8,20 q-6,-18 2,-30" stroke="#2d323e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,319)">
+    <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-determined-fur)" filter="url(#ambrose-sheet-determined-sh2)"/>
+    <g clip-path="url(#ambrose-sheet-determined-clipHead)"><path d="M246,163 l10,34 M244,175 l14,-4 M250,189 l12,-4" stroke="#bfc2ca" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8"/>
+      <path d="M294,225L293.2,237.3L290.8,249.3L290.3,262.4L281.4,272L277.6,284.5L266.5,291.5L259.5,302.6L247,306.4L236,311.8L224.3,315.8L212.3,318.2L200,319L187.7,318.2L175.7,315.8L164,311.8L151.1,309.7L142.8,299.6L130.9,294.1L125.4,282.2L115.3,273.9L113.2,261L109.2,249.3L106.8,237.3L106,225L106.8,212.7L109.2,200.7L113.2,189L118.6,178L125.4,167.8L133.5,158.5L142.8,150.4L153,143.6L164,138.2L175.7,134.2L187.7,131.8L200,131L212.3,131.8L224.3,134.2L236,138.2L247,143.6L257.2,150.4L266.5,158.5L274.6,167.8L281.4,178L286.8,189L290.8,200.7L293.2,212.7Z" fill="url(#ambrose-sheet-determined-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,319)"><path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#ambrose-sheet-determined-fur2)" filter="url(#ambrose-sheet-determined-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#ambrose-sheet-determined-nose)" filter="url(#ambrose-sheet-determined-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#1e2026" stroke-width="2.5" opacity="0.6"/><path transform="translate(248,195)" d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z" fill="#fff" opacity="0.95"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,319)"><defs><linearGradient id="ambrose-sheet-determined-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2026" stop-opacity="0.6"/><stop offset="0.35" stop-color="#1e2026" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="ambrose-sheet-determined-eyeL"><path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z"/></clipPath>
+      <path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z" fill="#fbfaf6" filter="url(#ambrose-sheet-determined-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-determined-eyeL)">
+        <circle cx="161" cy="212" r="13.850430000000001" fill="url(#ambrose-sheet-determined-iris)"/>
+        <circle cx="161" cy="212" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="212" r="6.578954250000001" fill="#120c0a"/>
+        
+        <circle cx="156.1523495" cy="206.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="165.155129" cy="216.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z" fill="url(#ambrose-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="134.8055" y="187.284675" width="54.389" height="11.9145975" fill="url(#ambrose-sheet-determined-fur)" />
+      </g>
+      <path d="M185.1945,216.943065 Q171.2778,190.32737625 141.12495,194.27044125 Q137.645775,209.056935 143.4444,224.829195 Q162,234.6868575 185.1945,216.943065Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M141.12495,195.2562075 q-10,-4 -14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="ambrose-sheet-determined-eyeR"><path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z"/></clipPath>
+      <path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z" fill="#fbfaf6" filter="url(#ambrose-sheet-determined-sh3)"/>
+      <g clip-path="url(#ambrose-sheet-determined-eyeR)">
+        <circle cx="239" cy="212" r="13.850430000000001" fill="url(#ambrose-sheet-determined-iris)"/>
+        <circle cx="239" cy="212" r="13.850430000000001" fill="none" stroke="#896500" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="212" r="6.578954250000001" fill="#120c0a"/>
+        
+        <circle cx="234.1523495" cy="206.459828" r="3.8781204000000007" fill="#fff" opacity="0.9"/>
+        <circle cx="243.155129" cy="216.8476505" r="1.6620516" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z" fill="url(#ambrose-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="210.8055" y="187.284675" width="54.389" height="11.9145975" fill="url(#ambrose-sheet-determined-fur)" />
+      </g>
+      <path d="M214.8055,216.943065 Q228.7222,190.32737625 258.87505,194.27044125 Q262.354225,209.056935 256.5556,224.829195 Q238,234.6868575 214.8055,216.943065Z" fill="none" stroke="#1e2026" stroke-width="2.4" opacity="0.85"/>
+      <path d="M258.87505,195.2562075 q10,-4 14,-1" stroke="#1e2026" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,6) rotate(10,162,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,6) rotate(-10,238,179)" stroke="#1e2026" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,301 Q200,321 227,295 Q200,309 173,301Z" fill="#fff" stroke="#1e2026" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M188,305 v6 M200,306 v7 M212,304 v6" stroke="#1e2026" stroke-width="1.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,319)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(324,245) rotate(12)" filter="url(#ambrose-sheet-determined-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#ambrose-sheet-determined-fur)"/>
+    <g stroke="#2d323e" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Determined</text></g></svg>

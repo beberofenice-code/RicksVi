@@ -1,0 +1,1714 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1790" width="1300" height="1790">
+  <rect width="1300" height="1790" fill="#efe9dd"/>
+  <text x="20" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Professor Juniper · Owl</text>
+  <text x="20" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Expression sheet · 16 human reactions · 2.5D layered rig</text>
+  <g transform="translate(20,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Neutral</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-neutral-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-neutral-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-neutral-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-neutral-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-neutral-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-neutral-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-neutral-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-neutral-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-neutral-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-neutral-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-neutral-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-neutral-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-neutral-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-neutral-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-neutral-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-neutral-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-neutral-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-neutral-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-neutral-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-neutral-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-neutral-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-neutral-fur)" filter="url(#juniper-sheet-neutral-sh2)"/>
+    <g clip-path="url(#juniper-sheet-neutral-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-neutral-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-neutral-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-neutral-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,317)"><defs><linearGradient id="juniper-sheet-neutral-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-neutral-eyeL"><path d="M135.04,213 A24.96,26.208000000000002 0 1 1 184.96,213 A24.96,26.208000000000002 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,26.208000000000002 0 1 1 184.96,213 A24.96,26.208000000000002 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-neutral-sh3)"/>
+      <g clip-path="url(#juniper-sheet-neutral-eyeL)">
+        <circle cx="159" cy="214" r="22.23936" fill="url(#juniper-sheet-neutral-iris)"/>
+        <circle cx="159" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="214" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,26.208000000000002 0 1 1 184.96,213 A24.96,26.208000000000002 0 1 1 135.04,213Z" fill="url(#juniper-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M135.04,213 A24.96,26.208000000000002 0 1 1 184.96,213 A24.96,26.208000000000002 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-neutral-eyeR"><path d="M215.04,213 A24.96,26.208000000000002 0 1 1 264.96,213 A24.96,26.208000000000002 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,26.208000000000002 0 1 1 264.96,213 A24.96,26.208000000000002 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-neutral-sh3)"/>
+      <g clip-path="url(#juniper-sheet-neutral-eyeR)">
+        <circle cx="241" cy="214" r="22.23936" fill="url(#juniper-sheet-neutral-iris)"/>
+        <circle cx="241" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="214" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,26.208000000000002 0 1 1 264.96,213 A24.96,26.208000000000002 0 1 1 215.04,213Z" fill="url(#juniper-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M215.04,213 A24.96,26.208000000000002 0 1 1 264.96,213 A24.96,26.208000000000002 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,0) rotate(0,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,0) rotate(0,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,291 Q200,301 218,291" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-neutral-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Neutral</text></g><g transform="translate(340,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Joy</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-joy-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-joy-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-joy-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-joy-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-joy-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-joy-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-joy-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-joy-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-joy-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-joy-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-joy-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-joy-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-joy-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-joy-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-joy-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-joy-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-joy-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-joy-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-joy-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-joy-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-joy-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-joy-fur)" filter="url(#juniper-sheet-joy-sh2)"/>
+    <g clip-path="url(#juniper-sheet-joy-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-joy-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-joy-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-joy-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.33" filter="url(#juniper-sheet-joy-soft)"><ellipse cx="152" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="248" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path transform="translate(84,179) scale(1)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(322,142.2) scale(0.8)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(304,109) scale(0.6)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,317)"><defs><linearGradient id="juniper-sheet-joy-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-joy-eyeL"><path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-joy-sh3)"/>
+      <g clip-path="url(#juniper-sheet-joy-eyeL)">
+        <circle cx="159" cy="213" r="22.23936" fill="url(#juniper-sheet-joy-iris)"/>
+        <circle cx="159" cy="213" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="213" r="11.675664000000001" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="204.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="220.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z" fill="url(#juniper-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-joy-eyeR"><path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-joy-sh3)"/>
+      <g clip-path="url(#juniper-sheet-joy-eyeR)">
+        <circle cx="241" cy="213" r="22.23936" fill="url(#juniper-sheet-joy-iris)"/>
+        <circle cx="241" cy="213" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="213" r="11.675664000000001" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="204.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="220.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z" fill="url(#juniper-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-6) rotate(4,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-6) rotate(-4,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,287 Q200,319 230,287 Q200,305 170,287Z" fill="#7a2a30" stroke="#3a2a18" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M176,291 Q200,305 224,291 L224,295 Q200,299 176,295Z" fill="#fff"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-joy-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Joy</text></g><g transform="translate(660,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Laughing</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-laugh-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-laugh-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-laugh-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-laugh-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-laugh-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-laugh-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-laugh-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-laugh-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-laugh-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-laugh-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-laugh-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-laugh-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-laugh-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-laugh-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-laugh-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-laugh-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-laugh-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-laugh-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-laugh-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-8,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-laugh-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-laugh-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-8,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-laugh-fur)" filter="url(#juniper-sheet-laugh-sh2)"/>
+    <g clip-path="url(#juniper-sheet-laugh-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-laugh-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-laugh-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-8,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-laugh-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.385" filter="url(#juniper-sheet-laugh-soft)"><ellipse cx="152" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="248" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path d="M131.04,219 Q133.04,241 139.04,219 Q135.04,213 131.04,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/><path d="M260.96000000000004,219 Q266.96000000000004,241 268.96000000000004,219 Q264.96000000000004,213 260.96000000000004,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-8,200,317)"><defs><linearGradient id="juniper-sheet-laugh-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><path d="M135.04,215 Q160,197.5 184.96,215" stroke="#3a2a18" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M215.04,215 Q240,197.5 264.96,215" stroke="#3a2a18" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M143,183 Q160,173 177,181" transform="translate(0,-8) rotate(6,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-8) rotate(-6,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M167,283 Q200,291 233,283 Q230,337 200,339 Q170,337 167,283Z" fill="#7a2a30" stroke="#3a2a18" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M171.5,287 Q200,295 228.5,287 L227,295 Q200,303 173,295Z" fill="#fff"/>
+              <ellipse cx="200" cy="329" rx="18" ry="12" fill="#e2797f"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-laugh-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-8,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Laughing</text></g><g transform="translate(980,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Sad</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-sad-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-sad-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-sad-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-sad-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-sad-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-sad-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-sad-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-sad-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-sad-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-sad-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-sad-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-sad-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-sad-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-sad-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-sad-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-sad-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-sad-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-sad-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-sad-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(5,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-sad-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-sad-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(5,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-sad-fur)" filter="url(#juniper-sheet-sad-sh2)"/>
+    <g clip-path="url(#juniper-sheet-sad-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-sad-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-sad-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(5,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-sad-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(5,200,317)"><defs><linearGradient id="juniper-sheet-sad-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-sad-eyeL"><path d="M135.04,213 A24.96,19.656 0 1 1 184.96,213 A24.96,19.656 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,19.656 0 1 1 184.96,213 A24.96,19.656 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-sad-sh3)"/>
+      <g clip-path="url(#juniper-sheet-sad-eyeL)">
+        <circle cx="153" cy="219" r="22.23936" fill="url(#juniper-sheet-sad-iris)"/>
+        <circle cx="153" cy="219" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="153" cy="219" r="12.231648000000002" fill="#120c0a"/>
+        
+        <circle cx="145.216224" cy="210.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="159.671808" cy="226.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,19.656 0 1 1 184.96,213 A24.96,19.656 0 1 1 135.04,213Z" fill="url(#juniper-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="187.344" width="57.92" height="15.828" fill="url(#juniper-sheet-sad-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,19.656 0 1 1 184.96,213 A24.96,19.656 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-sad-eyeR"><path d="M215.04,213 A24.96,19.656 0 1 1 264.96,213 A24.96,19.656 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,19.656 0 1 1 264.96,213 A24.96,19.656 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-sad-sh3)"/>
+      <g clip-path="url(#juniper-sheet-sad-eyeR)">
+        <circle cx="235" cy="219" r="22.23936" fill="url(#juniper-sheet-sad-iris)"/>
+        <circle cx="235" cy="219" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="235" cy="219" r="12.231648000000002" fill="#120c0a"/>
+        
+        <circle cx="227.216224" cy="210.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="241.671808" cy="226.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,19.656 0 1 1 264.96,213 A24.96,19.656 0 1 1 215.04,213Z" fill="url(#juniper-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="187.344" width="57.92" height="15.828" fill="url(#juniper-sheet-sad-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,19.656 0 1 1 264.96,213 A24.96,19.656 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-2) rotate(-14,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-2) rotate(14,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,301 Q200,285 221,301" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-sad-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(5,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Sad</text></g><g transform="translate(20,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Crying</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-cry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-cry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-cry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-cry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-cry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-cry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-cry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-cry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-cry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-cry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-cry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-cry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-cry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-cry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-cry-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-cry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-cry-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-cry-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-cry-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(3,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-cry-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-cry-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(3,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-cry-fur)" filter="url(#juniper-sheet-cry-sh2)"/>
+    <g clip-path="url(#juniper-sheet-cry-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-cry-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-cry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(3,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-cry-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.22000000000000003" filter="url(#juniper-sheet-cry-soft)"><ellipse cx="152" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="248" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M155,236.96800000000002 Q160,280.968 165,236.96800000000002 Q160,230.96800000000002 155,236.96800000000002Z"/>
+        <path d="M145,252.96800000000002 Q148,274.968 151,252.96800000000002 Q148,246.96800000000002 145,252.96800000000002Z" opacity="0.8"/>
+        <path d="M160,268.968 q-4,26 -6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M235,236.96800000000002 Q240,280.968 245,236.96800000000002 Q240,230.96800000000002 235,236.96800000000002Z"/>
+        <path d="M249,252.96800000000002 Q252,274.968 255,252.96800000000002 Q252,246.96800000000002 249,252.96800000000002Z" opacity="0.8"/>
+        <path d="M240,268.968 q4,26 6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(3,200,317)"><defs><linearGradient id="juniper-sheet-cry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-cry-eyeL"><path d="M135.04,213 A24.96,14.414400000000002 0 1 1 184.96,213 A24.96,14.414400000000002 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,14.414400000000002 0 1 1 184.96,213 A24.96,14.414400000000002 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-cry-sh3)"/>
+      <g clip-path="url(#juniper-sheet-cry-eyeL)">
+        <circle cx="159" cy="218" r="22.23936" fill="url(#juniper-sheet-cry-iris)"/>
+        <circle cx="159" cy="218" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="218" r="13.343616" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="209.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="225.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,14.414400000000002 0 1 1 184.96,213 A24.96,14.414400000000002 0 1 1 135.04,213Z" fill="url(#juniper-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="192.5856" width="57.92" height="8.88288" fill="url(#juniper-sheet-cry-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,14.414400000000002 0 1 1 184.96,213 A24.96,14.414400000000002 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-cry-eyeR"><path d="M215.04,213 A24.96,14.414400000000002 0 1 1 264.96,213 A24.96,14.414400000000002 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,14.414400000000002 0 1 1 264.96,213 A24.96,14.414400000000002 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-cry-sh3)"/>
+      <g clip-path="url(#juniper-sheet-cry-eyeR)">
+        <circle cx="241" cy="218" r="22.23936" fill="url(#juniper-sheet-cry-iris)"/>
+        <circle cx="241" cy="218" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="218" r="13.343616" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="209.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="225.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,14.414400000000002 0 1 1 264.96,213 A24.96,14.414400000000002 0 1 1 215.04,213Z" fill="url(#juniper-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="192.5856" width="57.92" height="8.88288" fill="url(#juniper-sheet-cry-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,14.414400000000002 0 1 1 264.96,213 A24.96,14.414400000000002 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-4) rotate(-18,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-4) rotate(18,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M176,299 q8.100000000000001,-12 15.9,0 q8.100000000000001,12 15.9,0 q8.100000000000001,-12 15.9,0" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M182,301 Q200,317 218,301" fill="#7a2a30" opacity="0.8"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-cry-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(3,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Crying</text></g><g transform="translate(340,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Angry</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-angry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-angry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-angry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-angry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-angry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-angry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-angry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-angry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-angry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-angry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-angry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-angry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-angry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-angry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-angry-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-angry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-angry-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-angry-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-angry-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-angry-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-angry-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-angry-fur)" filter="url(#juniper-sheet-angry-sh2)"/>
+    <g clip-path="url(#juniper-sheet-angry-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-angry-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-angry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-angry-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,317)"><defs><linearGradient id="juniper-sheet-angry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-angry-eyeL"><path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-angry-sh3)"/>
+      <g clip-path="url(#juniper-sheet-angry-eyeL)">
+        <circle cx="159" cy="214" r="22.23936" fill="url(#juniper-sheet-angry-iris)"/>
+        <circle cx="159" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="214" r="9.451728000000001" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z" fill="url(#juniper-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="188.6544" width="57.92" height="17.00736" fill="url(#juniper-sheet-angry-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-angry-eyeR"><path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-angry-sh3)"/>
+      <g clip-path="url(#juniper-sheet-angry-eyeR)">
+        <circle cx="241" cy="214" r="22.23936" fill="url(#juniper-sheet-angry-iris)"/>
+        <circle cx="241" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="214" r="9.451728000000001" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z" fill="url(#juniper-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="188.6544" width="57.92" height="17.00736" fill="url(#juniper-sheet-angry-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,10) rotate(16,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,10) rotate(-16,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,291 Q200,283 230,291 Q200,305 170,291Z" fill="#fff" stroke="#3a2a18" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M185,287 v12 M200,286 v14 M215,287 v12 M170,291 Q200,294 230,291" stroke="#3a2a18" stroke-width="1.6" fill="none" opacity="0.7"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-angry-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Angry</text></g><g transform="translate(660,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Furious</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-rage-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-rage-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-rage-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-rage-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-rage-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-rage-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-rage-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-rage-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-rage-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-rage-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-rage-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-rage-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-rage-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-rage-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-rage-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-rage-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-rage-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-rage-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-rage-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-2,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-rage-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-rage-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-2,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-rage-fur)" filter="url(#juniper-sheet-rage-sh2)"/>
+    <g clip-path="url(#juniper-sheet-rage-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-rage-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-rage-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-2,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-rage-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.5" filter="url(#juniper-sheet-rage-soft)"><ellipse cx="200" cy="225" rx="86.4" ry="55.199999999999996" fill="#e23b3b"/></g><g stroke="#b3202a" stroke-width="4" stroke-linecap="round" fill="none"><path d="M140,171.64 h24 M152,159.64 v24 M166,181.64 h16 M174,173.64 v16"/></g><g fill="#fff" opacity="0.8" filter="url(#juniper-sheet-rage-soft2)"><circle cx="94" cy="197.4" r="12"/><circle cx="80" cy="183.4" r="9"/><circle cx="70" cy="167.4" r="6"/></g><g fill="#fff" opacity="0.8" filter="url(#juniper-sheet-rage-soft2)"><circle cx="306" cy="197.4" r="12"/><circle cx="320" cy="183.4" r="9"/><circle cx="330" cy="167.4" r="6"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-2,200,317)"><defs><linearGradient id="juniper-sheet-rage-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-rage-eyeL"><path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-rage-sh3)"/>
+      <g clip-path="url(#juniper-sheet-rage-eyeL)">
+        <circle cx="159" cy="214" r="22.23936" fill="url(#juniper-sheet-rage-iris)"/>
+        <circle cx="159" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="214" r="6.671808" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z" fill="url(#juniper-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="183.4128" width="57.92" height="13.076160000000002" fill="url(#juniper-sheet-rage-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-rage-eyeR"><path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-rage-sh3)"/>
+      <g clip-path="url(#juniper-sheet-rage-eyeR)">
+        <circle cx="241" cy="214" r="22.23936" fill="url(#juniper-sheet-rage-iris)"/>
+        <circle cx="241" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="214" r="6.671808" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z" fill="url(#juniper-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="183.4128" width="57.92" height="13.076160000000002" fill="url(#juniper-sheet-rage-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,14) rotate(24,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,14) rotate(-24,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M168.5,279 Q200,269 231.5,279 Q227,343 200,347 Q173,343 168.5,279Z" fill="#7a2a30" stroke="#3a2a18" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M173,283 Q200,275 227,283 L221,291 L213.5,299 L206,291 L197,299 L188,291 L179,297Z" fill="#fff"/>
+              <path d="M185,333 Q200,317 215,333 Q200,343 185,333Z" fill="#e2797f"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-rage-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-2,200,317)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(74,265) rotate(-14)" filter="url(#juniper-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#juniper-sheet-rage-fur)"/>
+    <g stroke="#6d3d0f" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g><g transform="translate(326,265) rotate(14)" filter="url(#juniper-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#juniper-sheet-rage-fur)"/>
+    <g stroke="#6d3d0f" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Furious</text></g><g transform="translate(980,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Afraid</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-fear-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-fear-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-fear-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-fear-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-fear-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-fear-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-fear-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-fear-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-fear-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-fear-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-fear-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-fear-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-fear-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-fear-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-fear-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-fear-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-fear-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-fear-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-fear-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-fear-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-fear-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-fear-fur)" filter="url(#juniper-sheet-fear-sh2)"/>
+    <g clip-path="url(#juniper-sheet-fear-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-fear-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-fear-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-fear-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.3" filter="url(#juniper-sheet-fear-soft)"><ellipse cx="200" cy="195" rx="76.80000000000001" ry="46" fill="#8fa7e8"/></g>
+    <g stroke="#3d4f8a" stroke-width="2.5" opacity="0.5" stroke-linecap="round"><path d="M160,143 v32"/><path d="M176,143 v28"/><path d="M192,143 v24"/><path d="M208,143 v24"/><path d="M224,143 v28"/><path d="M240,143 v32"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M262.12,166.92000000000002 Q269.12,138.92000000000002 276.12,166.92000000000002 Q269.12,178.92000000000002 262.12,166.92000000000002Z"/><path d="M285.12,180.92000000000002 Q289.12,162.92000000000002 293.12,180.92000000000002 Q289.12,188.92000000000002 285.12,180.92000000000002Z" opacity="0.8"/></g>
+      <ellipse cx="267.12" cy="160.92000000000002" rx="2" ry="4" fill="#fff" opacity="0.7"/><g stroke="#3a2a18" stroke-width="2.5" stroke-linecap="round" opacity="0.45"><path d="M74,225 q-6,10 0,20 M64,205 q-6,10 0,20 M326,225 q6,10 0,20 M336,205 q6,10 0,20"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,317)"><defs><linearGradient id="juniper-sheet-fear-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-fear-eyeL"><path d="M135.04,213 A24.96,32.760000000000005 0 1 1 184.96,213 A24.96,32.760000000000005 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,32.760000000000005 0 1 1 184.96,213 A24.96,32.760000000000005 0 1 1 135.04,213Z" fill="#eef2ff" filter="url(#juniper-sheet-fear-sh3)"/>
+      <g clip-path="url(#juniper-sheet-fear-eyeL)">
+        <circle cx="159" cy="214" r="22.23936" fill="url(#juniper-sheet-fear-iris)"/>
+        <circle cx="159" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="214" r="6.115824000000001" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,32.760000000000005 0 1 1 184.96,213 A24.96,32.760000000000005 0 1 1 135.04,213Z" fill="url(#juniper-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M135.04,213 A24.96,32.760000000000005 0 1 1 184.96,213 A24.96,32.760000000000005 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-fear-eyeR"><path d="M215.04,213 A24.96,32.760000000000005 0 1 1 264.96,213 A24.96,32.760000000000005 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,32.760000000000005 0 1 1 264.96,213 A24.96,32.760000000000005 0 1 1 215.04,213Z" fill="#eef2ff" filter="url(#juniper-sheet-fear-sh3)"/>
+      <g clip-path="url(#juniper-sheet-fear-eyeR)">
+        <circle cx="241" cy="214" r="22.23936" fill="url(#juniper-sheet-fear-iris)"/>
+        <circle cx="241" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="214" r="6.115824000000001" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,32.760000000000005 0 1 1 264.96,213 A24.96,32.760000000000005 0 1 1 215.04,213Z" fill="url(#juniper-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M215.04,213 A24.96,32.760000000000005 0 1 1 264.96,213 A24.96,32.760000000000005 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-10) rotate(-10,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-10) rotate(10,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,289 Q200,279 221,289 Q224,321 200,327 Q176,321 179,289Z" fill="#7a2a30" stroke="#3a2a18" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M182,292 Q200,284 218,292 L216.5,298 Q200,294 183.5,298Z" fill="#fff"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-fear-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,317)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(80,255) rotate(-20) scale(1)" filter="url(#juniper-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-fear-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(320,255) rotate(20) scale(1)" filter="url(#juniper-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-fear-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Afraid</text></g><g transform="translate(20,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Surprised</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-surprise-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-surprise-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-surprise-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-surprise-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-surprise-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-surprise-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-surprise-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-surprise-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-surprise-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-surprise-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-surprise-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-surprise-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-surprise-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-surprise-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-surprise-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-surprise-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-surprise-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-surprise-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-surprise-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-surprise-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-surprise-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-surprise-fur)" filter="url(#juniper-sheet-surprise-sh2)"/>
+    <g clip-path="url(#juniper-sheet-surprise-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-surprise-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-surprise-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-surprise-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><text x="312" y="169.8" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="72" fill="#f5c542" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(-8,312,169.8)">!</text>
+      <g stroke="#3a2a18" stroke-width="3" stroke-linecap="round" opacity="0.6"><path d="M97.80900235343623,146 l-12.124355652982143,-6.999999999999999"/><path d="M141.00000000000003,102.80900235343623 l-6.9999999999999964,-12.124355652982143"/><path d="M200,87 l8.572527594031472e-16,-14"/><path d="M259,102.80900235343624 l7.000000000000002,-12.12435565298214"/><path d="M302.1909976465638,146 l12.124355652982143,-6.999999999999999"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,317)"><defs><linearGradient id="juniper-sheet-surprise-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-surprise-eyeL"><path d="M135.04,213 A24.96,34.0704 0 1 1 184.96,213 A24.96,34.0704 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,34.0704 0 1 1 184.96,213 A24.96,34.0704 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-surprise-sh3)"/>
+      <g clip-path="url(#juniper-sheet-surprise-eyeL)">
+        <circle cx="159" cy="214" r="22.23936" fill="url(#juniper-sheet-surprise-iris)"/>
+        <circle cx="159" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="214" r="8.33976" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,34.0704 0 1 1 184.96,213 A24.96,34.0704 0 1 1 135.04,213Z" fill="url(#juniper-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M135.04,213 A24.96,34.0704 0 1 1 184.96,213 A24.96,34.0704 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-surprise-eyeR"><path d="M215.04,213 A24.96,34.0704 0 1 1 264.96,213 A24.96,34.0704 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,34.0704 0 1 1 264.96,213 A24.96,34.0704 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-surprise-sh3)"/>
+      <g clip-path="url(#juniper-sheet-surprise-eyeR)">
+        <circle cx="241" cy="214" r="22.23936" fill="url(#juniper-sheet-surprise-iris)"/>
+        <circle cx="241" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="214" r="8.33976" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,34.0704 0 1 1 264.96,213 A24.96,34.0704 0 1 1 215.04,213Z" fill="url(#juniper-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M215.04,213 A24.96,34.0704 0 1 1 264.96,213 A24.96,34.0704 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-16) rotate(0,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-16) rotate(0,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><ellipse cx="200" cy="301" rx="13.5" ry="16.5" fill="#7a2a30" stroke="#3a2a18" stroke-width="3"/>
+              <ellipse cx="200" cy="311" rx="9" ry="6" fill="#e2797f" opacity="0.9"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-surprise-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Surprised</text></g><g transform="translate(340,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Disgusted</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-disgust-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-disgust-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-disgust-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-disgust-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-disgust-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-disgust-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-disgust-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-disgust-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-disgust-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-disgust-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-disgust-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-disgust-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-disgust-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-disgust-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-disgust-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-disgust-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-disgust-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-disgust-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-disgust-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-disgust-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-disgust-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-disgust-fur)" filter="url(#juniper-sheet-disgust-sh2)"/>
+    <g clip-path="url(#juniper-sheet-disgust-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-disgust-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-disgust-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,317)"><g stroke="#542400" stroke-width="2.5" fill="none" opacity="0.6" stroke-linecap="round"><path d="M186,237 q6,6 0,12"/><path d="M214,237 q-6,6 0,12"/><path d="M200,233 q-2,6 0,10"/></g><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-disgust-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.35" filter="url(#juniper-sheet-disgust-soft)"><ellipse cx="200" cy="215" rx="67.19999999999999" ry="46" fill="#6fcf7a"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,317)"><defs><linearGradient id="juniper-sheet-disgust-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-disgust-eyeL"><path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-disgust-sh3)"/>
+      <g clip-path="url(#juniper-sheet-disgust-eyeL)">
+        <circle cx="163" cy="212" r="22.23936" fill="url(#juniper-sheet-disgust-iris)"/>
+        <circle cx="163" cy="212" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="163" cy="212" r="10.007712000000001" fill="#120c0a"/>
+        
+        <circle cx="155.216224" cy="203.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="169.671808" cy="219.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z" fill="url(#juniper-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="191.2752" width="57.92" height="17.00736" fill="url(#juniper-sheet-disgust-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-disgust-eyeR"><path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-disgust-sh3)"/>
+      <g clip-path="url(#juniper-sheet-disgust-eyeR)">
+        <circle cx="245" cy="212" r="22.23936" fill="url(#juniper-sheet-disgust-iris)"/>
+        <circle cx="245" cy="212" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="245" cy="212" r="10.007712000000001" fill="#120c0a"/>
+        
+        <circle cx="237.216224" cy="203.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="251.671808" cy="219.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z" fill="url(#juniper-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="191.2752" width="57.92" height="17.00736" fill="url(#juniper-sheet-disgust-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,4) rotate(8,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-6) rotate(-2,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,291 q9,10 18,0 q9,-10 18,0 q9,10 18,0" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M188,295 Q184,323 200,327 Q216,323 212,295Z" fill="#e2797f" stroke="#3a2a18" stroke-width="2.5"/>
+              <path d="M200,301 v18" stroke="#a63d43" stroke-width="2" opacity="0.6"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-disgust-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Disgusted</text></g><g transform="translate(660,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: In love</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-love-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-love-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-love-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-love-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-love-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-love-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-love-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-love-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-love-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-love-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-love-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-love-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-love-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-love-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-love-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-love-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-love-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-love-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-love-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-5,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-love-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-love-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-5,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-love-fur)" filter="url(#juniper-sheet-love-sh2)"/>
+    <g clip-path="url(#juniper-sheet-love-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-love-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-love-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-5,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-love-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.49500000000000005" filter="url(#juniper-sheet-love-soft)"><ellipse cx="152" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="248" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M140,245 l6,10 M150,243 l6,10 M160,245 l6,10 M260,245 l-6,10 M250,243 l-6,10 M240,245 l-6,10"/></g><path transform="translate(306,169.8) scale(1.6)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.95" filter="url(#juniper-sheet-love-sh3)"/><path transform="translate(340,137.60000000000002) scale(1)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.8" filter="url(#juniper-sheet-love-sh3)"/><path transform="translate(86,151.39999999999998) scale(1.2)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.85" filter="url(#juniper-sheet-love-sh3)"/><path transform="translate(286,113) scale(0.8)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.7" filter="url(#juniper-sheet-love-sh3)"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-5,200,317)"><defs><linearGradient id="juniper-sheet-love-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-love-eyeL"><path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-love-sh3)"/>
+      <g clip-path="url(#juniper-sheet-love-eyeL)">
+        <circle cx="159" cy="212" r="22.23936" fill="url(#juniper-sheet-love-iris)"/>
+        <circle cx="159" cy="212" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="212" r="14.455584000000002" fill="#120c0a"/>
+        <path d="M159,225.0100256 C135.8710656,203.3266496 153.2177664,185.9799488 159,204.772208 C164.7822336,185.9799488 182.1289344,203.3266496 159,225.0100256Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="151.216224" cy="203.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="219.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z" fill="url(#juniper-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="188.6544" width="57.92" height="17.00736" fill="url(#juniper-sheet-love-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,18.345599999999997 0 1 1 184.96,213 A24.96,18.345599999999997 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-love-eyeR"><path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-love-sh3)"/>
+      <g clip-path="url(#juniper-sheet-love-eyeR)">
+        <circle cx="241" cy="212" r="22.23936" fill="url(#juniper-sheet-love-iris)"/>
+        <circle cx="241" cy="212" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="212" r="14.455584000000002" fill="#120c0a"/>
+        <path d="M241,225.0100256 C217.8710656,203.3266496 235.2177664,185.9799488 241,204.772208 C246.7822336,185.9799488 264.1289344,203.3266496 241,225.0100256Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="233.216224" cy="203.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="219.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z" fill="url(#juniper-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="188.6544" width="57.92" height="17.00736" fill="url(#juniper-sheet-love-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,18.345599999999997 0 1 1 264.96,213 A24.96,18.345599999999997 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-4) rotate(-6,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-4) rotate(6,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,291 Q200,309 221,291" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-love-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-5,200,317)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(182,365) rotate(12) scale(0.9)" filter="url(#juniper-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-love-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(218,365) rotate(-12) scale(0.9)" filter="url(#juniper-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-love-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">In love</text></g><g transform="translate(980,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Embarrassed</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-embarrassed-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-embarrassed-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-embarrassed-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-embarrassed-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-embarrassed-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-embarrassed-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-embarrassed-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-embarrassed-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-embarrassed-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-embarrassed-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-embarrassed-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-embarrassed-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-embarrassed-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-embarrassed-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-embarrassed-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-embarrassed-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-embarrassed-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-embarrassed-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-embarrassed-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-embarrassed-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-embarrassed-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-embarrassed-fur)" filter="url(#juniper-sheet-embarrassed-sh2)"/>
+    <g clip-path="url(#juniper-sheet-embarrassed-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-embarrassed-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-embarrassed-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-embarrassed-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><g opacity="0.55" filter="url(#juniper-sheet-embarrassed-soft)"><ellipse cx="152" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="248" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M140,245 l6,10 M150,243 l6,10 M160,245 l6,10 M260,245 l-6,10 M250,243 l-6,10 M240,245 l-6,10"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M262.12,166.92000000000002 Q269.12,138.92000000000002 276.12,166.92000000000002 Q269.12,178.92000000000002 262.12,166.92000000000002Z"/><path d="M285.12,180.92000000000002 Q289.12,162.92000000000002 293.12,180.92000000000002 Q289.12,188.92000000000002 285.12,180.92000000000002Z" opacity="0.8"/></g>
+      <ellipse cx="267.12" cy="160.92000000000002" rx="2" ry="4" fill="#fff" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,317)"><defs><linearGradient id="juniper-sheet-embarrassed-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-embarrassed-eyeL"><path d="M135.04,213 A24.96,20.966400000000004 0 1 1 184.96,213 A24.96,20.966400000000004 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,20.966400000000004 0 1 1 184.96,213 A24.96,20.966400000000004 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#juniper-sheet-embarrassed-eyeL)">
+        <circle cx="167" cy="216" r="22.23936" fill="url(#juniper-sheet-embarrassed-iris)"/>
+        <circle cx="167" cy="216" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="167" cy="216" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="159.216224" cy="207.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="173.671808" cy="223.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,20.966400000000004 0 1 1 184.96,213 A24.96,20.966400000000004 0 1 1 135.04,213Z" fill="url(#juniper-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="186.0336" width="57.92" height="10.193280000000001" fill="url(#juniper-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,20.966400000000004 0 1 1 184.96,213 A24.96,20.966400000000004 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-embarrassed-eyeR"><path d="M215.04,213 A24.96,20.966400000000004 0 1 1 264.96,213 A24.96,20.966400000000004 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,20.966400000000004 0 1 1 264.96,213 A24.96,20.966400000000004 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#juniper-sheet-embarrassed-eyeR)">
+        <circle cx="249" cy="216" r="22.23936" fill="url(#juniper-sheet-embarrassed-iris)"/>
+        <circle cx="249" cy="216" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="249" cy="216" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="241.216224" cy="207.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="255.671808" cy="223.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,20.966400000000004 0 1 1 264.96,213 A24.96,20.966400000000004 0 1 1 215.04,213Z" fill="url(#juniper-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="186.0336" width="57.92" height="10.193280000000001" fill="url(#juniper-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,20.966400000000004 0 1 1 264.96,213 A24.96,20.966400000000004 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-4) rotate(-10,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,-4) rotate(10,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M189.5,297 Q200,291 210.5,297" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <ellipse cx="200" cy="302" rx="9" ry="4" fill="#3a2a18" opacity="0.5"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-embarrassed-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,317)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(125.12,265) rotate(14) scale(0.95)" filter="url(#juniper-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-embarrassed-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(274.88,265) rotate(-14) scale(0.95)" filter="url(#juniper-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-embarrassed-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Embarrassed</text></g><g transform="translate(20,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Confused</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-confused-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-confused-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-confused-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-confused-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-confused-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-confused-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-confused-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-confused-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-confused-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-confused-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-confused-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-confused-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-confused-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-confused-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-confused-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-confused-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-confused-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-confused-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-confused-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(7,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-confused-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-confused-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(7,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-confused-fur)" filter="url(#juniper-sheet-confused-sh2)"/>
+    <g clip-path="url(#juniper-sheet-confused-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-confused-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-confused-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(7,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-confused-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><text x="318" y="160.60000000000002" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="64" fill="#5a3e8a" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(12,318,160.60000000000002)">?</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(7,200,317)"><defs><linearGradient id="juniper-sheet-confused-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-confused-eyeL"><path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-confused-sh3)"/>
+      <g clip-path="url(#juniper-sheet-confused-eyeL)">
+        <circle cx="154" cy="210" r="22.23936" fill="url(#juniper-sheet-confused-iris)"/>
+        <circle cx="154" cy="210" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="154" cy="210" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="146.216224" cy="201.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="160.671808" cy="217.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z" fill="url(#juniper-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M135.04,213 A24.96,23.587200000000003 0 1 1 184.96,213 A24.96,23.587200000000003 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-confused-eyeR"><path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-confused-sh3)"/>
+      <g clip-path="url(#juniper-sheet-confused-eyeR)">
+        <circle cx="236" cy="210" r="22.23936" fill="url(#juniper-sheet-confused-iris)"/>
+        <circle cx="236" cy="210" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="236" cy="210" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="228.216224" cy="201.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="242.671808" cy="217.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z" fill="url(#juniper-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M215.04,213 A24.96,23.587200000000003 0 1 1 264.96,213 A24.96,23.587200000000003 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-12) rotate(6,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,4) rotate(-4,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,299 Q197,291 218,297" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-confused-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(7,200,317)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(236,319) rotate(-30) scale(1)" filter="url(#juniper-sheet-confused-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#juniper-sheet-confused-fur)"/>
+    <g fill="#b08052"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#8e5e30" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Confused</text></g><g transform="translate(340,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Smug</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-smug-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-smug-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-smug-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-smug-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-smug-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-smug-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-smug-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-smug-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-smug-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-smug-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-smug-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-smug-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-smug-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-smug-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-smug-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-smug-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-smug-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-smug-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-smug-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-4,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-smug-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-smug-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-4,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-smug-fur)" filter="url(#juniper-sheet-smug-sh2)"/>
+    <g clip-path="url(#juniper-sheet-smug-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-smug-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-smug-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-4,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-smug-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-4,200,317)"><defs><linearGradient id="juniper-sheet-smug-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-smug-eyeL"><path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-smug-sh3)"/>
+      <g clip-path="url(#juniper-sheet-smug-eyeL)">
+        <circle cx="162" cy="215" r="22.23936" fill="url(#juniper-sheet-smug-iris)"/>
+        <circle cx="162" cy="215" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="162" cy="215" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="154.216224" cy="206.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="168.671808" cy="222.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z" fill="url(#juniper-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="191.2752" width="57.92" height="20.15232" fill="url(#juniper-sheet-smug-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,15.7248 0 1 1 184.96,213 A24.96,15.7248 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-smug-eyeR"><path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-smug-sh3)"/>
+      <g clip-path="url(#juniper-sheet-smug-eyeR)">
+        <circle cx="244" cy="215" r="22.23936" fill="url(#juniper-sheet-smug-iris)"/>
+        <circle cx="244" cy="215" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="244" cy="215" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="236.216224" cy="206.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="250.671808" cy="222.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z" fill="url(#juniper-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="191.2752" width="57.92" height="20.15232" fill="url(#juniper-sheet-smug-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,15.7248 0 1 1 264.96,213 A24.96,15.7248 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,-8) rotate(10,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,2) rotate(0,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,297 Q206,303 224,283" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M215,291 Q224,287 228.5,279" stroke="#3a2a18" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-smug-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-4,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Smug</text></g><g transform="translate(660,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Bored</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-bored-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-bored-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-bored-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-bored-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-bored-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-bored-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-bored-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-bored-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-bored-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-bored-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-bored-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-bored-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-bored-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-bored-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-bored-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-bored-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-bored-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-bored-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-bored-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-bored-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-bored-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-bored-fur)" filter="url(#juniper-sheet-bored-sh2)"/>
+    <g clip-path="url(#juniper-sheet-bored-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-bored-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-bored-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-bored-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><text x="306" y="179" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#5a3e8a" opacity="0.7">z</text><text x="326" y="151.39999999999998" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#5a3e8a" opacity="0.6">z</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,317)"><defs><linearGradient id="juniper-sheet-bored-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-bored-eyeL"><path d="M135.04,213 A24.96,13.104000000000001 0 1 1 184.96,213 A24.96,13.104000000000001 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,13.104000000000001 0 1 1 184.96,213 A24.96,13.104000000000001 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-bored-sh3)"/>
+      <g clip-path="url(#juniper-sheet-bored-eyeL)">
+        <circle cx="165" cy="214" r="22.23936" fill="url(#juniper-sheet-bored-iris)"/>
+        <circle cx="165" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="165" cy="214" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="157.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="171.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,13.104000000000001 0 1 1 184.96,213 A24.96,13.104000000000001 0 1 1 135.04,213Z" fill="url(#juniper-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="193.896" width="57.92" height="19.104" fill="url(#juniper-sheet-bored-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,13.104000000000001 0 1 1 184.96,213 A24.96,13.104000000000001 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-bored-eyeR"><path d="M215.04,213 A24.96,13.104000000000001 0 1 1 264.96,213 A24.96,13.104000000000001 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,13.104000000000001 0 1 1 264.96,213 A24.96,13.104000000000001 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-bored-sh3)"/>
+      <g clip-path="url(#juniper-sheet-bored-eyeR)">
+        <circle cx="247" cy="214" r="22.23936" fill="url(#juniper-sheet-bored-iris)"/>
+        <circle cx="247" cy="214" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="247" cy="214" r="11.11968" fill="#120c0a"/>
+        
+        <circle cx="239.216224" cy="205.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="253.671808" cy="221.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,13.104000000000001 0 1 1 264.96,213 A24.96,13.104000000000001 0 1 1 215.04,213Z" fill="url(#juniper-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="193.896" width="57.92" height="19.104" fill="url(#juniper-sheet-bored-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,13.104000000000001 0 1 1 264.96,213 A24.96,13.104000000000001 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,2) rotate(-2,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,2) rotate(2,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,295 L218,295" stroke="#3a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-bored-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,317)"></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Bored</text></g><g transform="translate(980,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Professor Juniper the Owl: Determined</title>
+  
+  <defs>
+    <radialGradient id="juniper-sheet-determined-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#b68658"/><stop offset="0.65" stop-color="#9a6a3c"/><stop offset="1" stop-color="#744416"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-determined-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f4e3c2"/><stop offset="1" stop-color="#ccbb9a"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-determined-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ac7c4e"/><stop offset="1" stop-color="#7c4c1e"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-determined-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="juniper-sheet-determined-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4e9a"/><stop offset="1" stop-color="#3c2a5e"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-determined-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffee76"/><stop offset="0.7" stop-color="#f2b23a"/><stop offset="1" stop-color="#ac6c00"/>
+    </radialGradient>
+    <radialGradient id="juniper-sheet-determined-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#80705e"/><stop offset="1" stop-color="#3a2a18"/>
+    </radialGradient>
+    <linearGradient id="juniper-sheet-determined-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="juniper-sheet-determined-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#cec5dc"/><stop offset="1" stop-color="#9482b3"/>
+    </radialGradient>
+    <filter id="juniper-sheet-determined-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3a2a18" flood-opacity="0.28"/></filter>
+    <filter id="juniper-sheet-determined-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-determined-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3a2a18" flood-opacity="0.35"/></filter>
+    <filter id="juniper-sheet-determined-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="juniper-sheet-determined-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="juniper-sheet-determined-clipHead"><ellipse cx="200" cy="225" rx="96" ry="92"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#juniper-sheet-determined-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#b5a8ca" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="#6e5598" filter="url(#juniper-sheet-determined-sh2)"/>
+    <path d="M68,500 C68,333 130,291 200,291 C270,291 332,333 332,500Z" fill="url(#juniper-sheet-determined-rim)" opacity="0.5"/>
+    <path d="M154,287 Q200,347 246,287" fill="url(#juniper-sheet-determined-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,317)"><g transform="translate(130.48000000000002,168.76) rotate(-20)">
+          <path d="M-26,36 C-30,0 -14,-40 -8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-determined-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 -4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g><g transform="translate(269.52,168.76) rotate(20)">
+          <path d="M-26,36 C-30,0 -14,-40 8,-62 C8,-30 18,0 20,36 Z" fill="url(#juniper-sheet-determined-ear)"/>
+          <path d="M-12,30 C-14,6 -6,-20 4,-38" stroke="#724214" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,317)">
+    <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-determined-fur)" filter="url(#juniper-sheet-determined-sh2)"/>
+    <g clip-path="url(#juniper-sheet-determined-clipHead)"><path d="M130,195 Q124,285 200,299 Q276,285 270,195 Q230,223 200,235 Q170,223 130,195Z" fill="url(#juniper-sheet-determined-fur2)"/>
+              <g stroke="#b8a786" stroke-width="2" fill="none" opacity="0.4"><path d="M144,245 q3,18 0,34"/><path d="M160,245 q3,18 0,34"/><path d="M176,245 q3,18 0,34"/><path d="M224,245 q-3,18 0,34"/><path d="M240,245 q-3,18 0,34"/><path d="M256,245 q-3,18 0,34"/></g><path d="M116,195 Q156,133 196,169 L200,185 L140,205Z" fill="#7c4c1e" opacity="0.7"/>
+              <path d="M284,195 Q244,133 204,169 L200,185 L260,205Z" fill="#7c4c1e" opacity="0.7"/>
+      <path d="M296,225L295.2,237L292.7,248.8L292.2,261.6L283.1,271L279.2,283.2L267.9,290.1L260.8,300.9L248,304.7L236.7,310L224.8,313.9L212.5,316.2L200,317L187.5,316.2L175.2,313.9L163.3,310L150.1,307.9L141.6,298L129.4,292.7L123.8,281L113.5,272.8L111.3,260.2L107.3,248.8L104.8,237L104,225L104.8,213L107.3,201.2L111.3,189.8L116.9,179L123.8,169L132.1,159.9L141.6,152L152,145.3L163.3,140L175.2,136.1L187.5,133.8L200,133L212.5,133.8L224.8,136.1L236.7,140L248,145.3L258.4,152L267.9,159.9L276.2,169L283.1,179L288.7,189.8L292.7,201.2L295.2,213Z" fill="url(#juniper-sheet-determined-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,317)"><path d="M186,243 Q200,233 214,243 L200,283Z" fill="#724214" filter="url(#juniper-sheet-determined-sh3)"/>
+            <path d="M192,245 Q200,239 204,245 L200,259Z" fill="#fff" opacity="0.25"/><path transform="translate(250,195)" d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z" fill="#fff" opacity="0.95"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,317)"><defs><linearGradient id="juniper-sheet-determined-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3a2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="juniper-sheet-determined-eyeL"><path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z"/></clipPath>
+      <path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-determined-sh3)"/>
+      <g clip-path="url(#juniper-sheet-determined-eyeL)">
+        <circle cx="159" cy="212" r="22.23936" fill="url(#juniper-sheet-determined-iris)"/>
+        <circle cx="159" cy="212" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="159" cy="212" r="10.563696" fill="#120c0a"/>
+        
+        <circle cx="151.216224" cy="203.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="165.671808" cy="219.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z" fill="url(#juniper-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="131.04" y="184.7232" width="57.92" height="12.68304" fill="url(#juniper-sheet-determined-fur)" />
+      </g>
+      <path d="M135.04,213 A24.96,22.2768 0 1 1 184.96,213 A24.96,22.2768 0 1 1 135.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><g class="eye">
+      <clipPath id="juniper-sheet-determined-eyeR"><path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z"/></clipPath>
+      <path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z" fill="#fbfaf6" filter="url(#juniper-sheet-determined-sh3)"/>
+      <g clip-path="url(#juniper-sheet-determined-eyeR)">
+        <circle cx="241" cy="212" r="22.23936" fill="url(#juniper-sheet-determined-iris)"/>
+        <circle cx="241" cy="212" r="22.23936" fill="none" stroke="#a26200" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="241" cy="212" r="10.563696" fill="#120c0a"/>
+        
+        <circle cx="233.216224" cy="203.104256" r="6.227020800000001" fill="#fff" opacity="0.9"/>
+        <circle cx="247.671808" cy="219.783776" r="2.6687232" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z" fill="url(#juniper-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="211.04" y="184.7232" width="57.92" height="12.68304" fill="url(#juniper-sheet-determined-fur)" />
+      </g>
+      <path d="M215.04,213 A24.96,22.2768 0 1 1 264.96,213 A24.96,22.2768 0 1 1 215.04,213Z" fill="none" stroke="#3a2a18" stroke-width="1.8" opacity="0.85"/>
+      
+    </g><path d="M143,183 Q160,173 177,181" transform="translate(0,6) rotate(10,160,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q240,173 257,181" transform="translate(0,6) rotate(-10,240,179)" stroke="#6d3d0f" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,291 Q200,311 227,285 Q200,299 173,291Z" fill="#fff" stroke="#3a2a18" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M188,295 v6 M200,296 v7 M212,294 v6" stroke="#3a2a18" stroke-width="1.5" opacity="0.6"/><g stroke="#6e529e" stroke-width="4" fill="none" filter="url(#juniper-sheet-determined-sh3)">
+        <circle cx="160" cy="213" r="30"/><circle cx="240" cy="213" r="30"/>
+        <path d="M190,211 q10,-6 20,0"/>
+        <path d="M130,209 l-22,-10 M270,209 l22,-10"/>
+        </g><g fill="#fff" opacity="0.18"><circle cx="160" cy="213" r="28"/><circle cx="240" cy="213" r="28"/></g></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,317)"></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(326,245) rotate(12)" filter="url(#juniper-sheet-determined-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#juniper-sheet-determined-fur)"/>
+    <g stroke="#6d3d0f" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Determined</text></g></svg>

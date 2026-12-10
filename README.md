@@ -32,3 +32,22 @@ Every portrait is eight stacked groups, each tagged `data-depth` from 0 (backgro
 | 7 | Hands |
 
 Keeping the same order for every character means rigs cut together and the same animation setup works on all of them.
+
+## Nowhere Tales: the narrated shorts
+
+Vertical (1080x1920, 30 fps) animated shorts in the spirit of Courage the Cowardly Dog: a quiet town at the end of the road, one character per episode, something strange at the door, and a dry narrator telling the whole thing. Ten episodes, one per character.
+
+- `episodes/ep01-alfie.mp4` and so on: the finished videos.
+- `tools/animate/episodes.mjs`: the scripts. Each scene names a background, the character and their reaction, a prop or monster, a camera move, an effect, and the narration line.
+- `tools/animate/scenery.mjs`: backgrounds and props (SVG, layered for parallax).
+- `tools/animate/stage.mjs`: the deterministic player. The page draws any moment of the episode on demand, with camera, idle motion, blinks, shake and punch reactions, and word-by-word captions.
+- `tools/animate/audio.mjs`: the synthesised music bed, wind and stingers.
+- `tools/animate/build.mjs`: the pipeline. It narrates each scene with ElevenLabs (with word timestamps, cached under `build/`), builds the timeline from the real audio lengths, renders frames with headless Chromium, mixes the sound and encodes the MP4.
+
+```
+node tools/animate/build.mjs                 # every episode
+node tools/animate/build.mjs ep03-poppy      # one episode
+node tools/animate/build.mjs ep03-poppy --preview   # one frame per scene, no video
+```
+
+Narration needs the ElevenLabs API reachable (this environment injects the key through its proxy). Change the narrator by setting `narratorVoice` in `episodes.mjs`.

@@ -1,8 +1,8 @@
 {
   "cast": [
     {
-      "id": "rook",
-      "name": "Rook",
+      "id": "alfie",
+      "name": "Alfie",
       "species": "Fox",
       "age": 27,
       "pronouns": "he/him",
@@ -34,8 +34,8 @@
       "irisScale": 1
     },
     {
-      "id": "bramble",
-      "name": "Bramble",
+      "id": "digby",
+      "name": "Digby",
       "species": "Bear",
       "age": 46,
       "pronouns": "he/him",
@@ -66,8 +66,8 @@
       "irisScale": 0.85
     },
     {
-      "id": "pip",
-      "name": "Pip",
+      "id": "poppy",
+      "name": "Poppy",
       "species": "Rabbit",
       "age": 19,
       "pronouns": "she/her",
@@ -99,8 +99,8 @@
       "irisScale": 1.1
     },
     {
-      "id": "ottoline",
-      "name": "Professor Ottoline",
+      "id": "juniper",
+      "name": "Professor Juniper",
       "species": "Owl",
       "age": 68,
       "pronouns": "she/her",
@@ -132,8 +132,8 @@
       "irisScale": 1.35
     },
     {
-      "id": "dex",
-      "name": "Dex",
+      "id": "otis",
+      "name": "Otis",
       "species": "Raccoon",
       "age": 24,
       "pronouns": "he/him",
@@ -165,8 +165,8 @@
       "irisScale": 1
     },
     {
-      "id": "sable",
-      "name": "Sable",
+      "id": "saffron",
+      "name": "Saffron",
       "species": "Deer",
       "age": 31,
       "pronouns": "she/her",
@@ -199,13 +199,13 @@
       "antlers": true
     },
     {
-      "id": "lorne",
-      "name": "Lorne",
+      "id": "ambrose",
+      "name": "Ambrose",
       "species": "Wolf",
       "age": 35,
       "pronouns": "he/him",
       "role": "Night-shift security at the old mill. Reads poetry on the job and would deny it under oath.",
-      "personality": "Brooding, principled, fiercely private. Rook's rival and, eventually, his closest friend.",
+      "personality": "Brooding, principled, fiercely private. Alfie's rival and, eventually, his closest friend.",
       "human": "Folds his arms, stares a beat too long, rubs the back of his neck when embarrassed, speaks only after everyone else has.",
       "flaw": "Mistakes solitude for strength.",
       "want": "To be left alone.",
@@ -232,8 +232,8 @@
       "irisScale": 0.95
     },
     {
-      "id": "tad",
-      "name": "Tad",
+      "id": "barnaby",
+      "name": "Barnaby",
       "species": "Frog",
       "age": 29,
       "pronouns": "he/him",
@@ -264,8 +264,8 @@
       "irisScale": 1.3
     },
     {
-      "id": "cleo",
-      "name": "Cleo",
+      "id": "marlowe",
+      "name": "Marlowe",
       "species": "Cat",
       "age": 33,
       "pronouns": "she/her",
@@ -297,8 +297,8 @@
       "irisScale": 1.05
     },
     {
-      "id": "hamish",
-      "name": "Hamish",
+      "id": "oswin",
+      "name": "Oswin",
       "species": "Pig",
       "age": 52,
       "pronouns": "he/him",

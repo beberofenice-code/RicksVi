@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 780" width="380" height="780"><g><defs>
+    <radialGradient id="poppy-side-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#d3c8e5"/><stop offset="0.7" stop-color="#b9aecb"/><stop offset="1" stop-color="#9186a3"/></radialGradient>
+    <radialGradient id="poppy-side-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#f9f4fd"/><stop offset="1" stop-color="#d5d0d9"/></radialGradient>
+    <linearGradient id="poppy-side-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb94d"/><stop offset="1" stop-color="#c47f1c"/></linearGradient>
+    <linearGradient id="poppy-side-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb94d"/><stop offset="1" stop-color="#d68d21"/></linearGradient>
+    <linearGradient id="poppy-side-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="poppy-side-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="poppy-side-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#3b3146" flood-opacity="0.32"/></filter>
+    <filter id="poppy-side-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#3b3146" flood-opacity="0.3"/></filter>
+    <filter id="poppy-side-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="90.51093333333334" ry="14" fill="#3b3146" opacity="0.25" filter="url(#poppy-side-blur)"/><circle cx="144" cy="596.928" r="22" fill="url(#poppy-side-bfur2)" filter="url(#poppy-side-bsh)"/></g><g class="layer" data-depth="2"><path d="M168.83477333333335,572.928 h26.330453333333335 v119.07199999999997 h-26.330453333333335Z" fill="url(#poppy-side-pants)" filter="url(#poppy-side-bsh2)"/><path d="M168.83477333333335,572.928 h26.330453333333335 v119.07199999999997 h-26.330453333333335Z" fill="#3b3146" opacity="0.18"/><g filter="url(#poppy-side-bsh2)"><ellipse cx="186" cy="702" rx="26" ry="11" fill="url(#poppy-side-bfur)"/><g fill="#cfc4e1"><circle cx="194" cy="700" r="4"/><circle cx="186" cy="697" r="4"/><circle cx="177" cy="699" r="4"/></g></g><path d="M184.83477333333335,572.928 h26.330453333333335 v119.07199999999997 h-26.330453333333335Z" fill="url(#poppy-side-pants)" filter="url(#poppy-side-bsh2)"/><g filter="url(#poppy-side-bsh2)"><ellipse cx="202" cy="702" rx="26" ry="11" fill="url(#poppy-side-bfur)"/><g fill="#cfc4e1"><circle cx="210" cy="700" r="4"/><circle cx="202" cy="697" r="4"/><circle cx="193" cy="699" r="4"/></g></g></g><g class="layer" data-depth="3"><path d="M163.6128,421.20000000000005 C154.6788352,505.064 159.94003946666666,568.928 163.25237333333334,588.928 L216.74762666666666,588.928 C225.81996053333333,568.928 227.4811648,505.064 216.3872,421.20000000000005Z" fill="url(#poppy-side-shirt)" filter="url(#poppy-side-bsh)"/><path d="M176.8064,461.20000000000005 L203.1936,461.20000000000005 L216.74762666666666,598.928 L163.25237333333334,598.928Z" fill="url(#poppy-side-cloth)" filter="url(#poppy-side-bsh2)"/><path d="M178.12576,465.20000000000005 L182.08384,417.20000000000005 M201.87424,465.20000000000005 L197.91616,417.20000000000005" stroke="#d2891d" stroke-width="9"/><rect x="168" y="481.20000000000005" width="44" height="30" rx="4" fill="#de9529"/><circle cx="178.917376" cy="467.20000000000005" r="4" fill="#c9a24a"/><circle cx="201.082624" cy="467.20000000000005" r="4" fill="#c9a24a"/><path d="M163.6128,421.20000000000005 C154.6788352,505.064 159.94003946666666,568.928 163.25237333333334,588.928 L216.74762666666666,588.928 C225.81996053333333,568.928 227.4811648,505.064 216.3872,421.20000000000005Z" fill="url(#poppy-side-rimL)" opacity="0.5"/></g><g class="layer" data-depth="4"><g transform="translate(192,435.20000000000005) rotate(4)" filter="url(#poppy-side-bsh2)">
+    <path d="M-10.2144,0 h20.4288 v132.32064 q0,10.2144 -10.2144,10.2144 q-10.2144,0 -10.2144,-10.2144Z" fill="url(#poppy-side-shirt)"/>
+    <rect x="-10.2144" y="116.32064" width="20.4288" height="10" fill="#b9aecb"/>
+    <g transform="translate(0,142.32064)"><ellipse rx="14.300159999999998" ry="16.34304" fill="url(#poppy-side-bfur)"/><g fill="#cfc4e1"><circle cx="-8" cy="10.2144" r="4"/><circle cx="0" cy="12.25728" r="4"/><circle cx="8" cy="10.2144" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(194,431.20000000000005) scale(0.8444444444444446) translate(-200,-315)"><defs>
+    <radialGradient id="poppy-side-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#d5cae7"/><stop offset="0.65" stop-color="#b9aecb"/><stop offset="1" stop-color="#9388a5"/>
+    </radialGradient>
+    <radialGradient id="poppy-side-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fbf6ff"/><stop offset="1" stop-color="#d3ced7"/>
+    </radialGradient>
+    <linearGradient id="poppy-side-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbc0dd"/><stop offset="1" stop-color="#9b90ad"/>
+    </linearGradient>
+    <linearGradient id="poppy-side-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="poppy-side-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb74b"/><stop offset="1" stop-color="#c47f1c"/>
+    </linearGradient>
+    <radialGradient id="poppy-side-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ab8be4"/><stop offset="0.7" stop-color="#6f4fa8"/><stop offset="1" stop-color="#290962"/>
+    </radialGradient>
+    <radialGradient id="poppy-side-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#81778c"/><stop offset="1" stop-color="#3b3146"/>
+    </radialGradient>
+    <linearGradient id="poppy-side-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="poppy-side-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#fbe5c4"/><stop offset="1" stop-color="#f5c680"/>
+    </radialGradient>
+    <filter id="poppy-side-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3b3146" flood-opacity="0.28"/></filter>
+    <filter id="poppy-side-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3b3146" flood-opacity="0.35"/></filter>
+    <filter id="poppy-side-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3b3146" flood-opacity="0.35"/></filter>
+    <filter id="poppy-side-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="poppy-side-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="poppy-side-h-clipHead"><ellipse cx="200" cy="225" rx="84" ry="90"/></clipPath>
+  </defs>
+    <g transform="translate(181.52,0) scale(0.85,1) translate(-200,0)"><g transform="translate(161.92000000000002,170.2) rotate(-10)">
+          <path d="M-30,20 C-33,-75 -15,-150 0,-150 C15,-150 33,-75 30,20 Z" fill="url(#poppy-side-h-ear)" filter="url(#poppy-side-h-sh1)"/>
+          <path d="M-15,10 C-18,-75 -9,-127.5 0,-129 C9,-127.5 18,-75 15,10 Z" fill="url(#poppy-side-h-earIn)" opacity="0.9"/>
+        </g><g transform="translate(238.07999999999998,170.2) rotate(10)">
+          <path d="M-30,20 C-33,-75 -15,-150 0,-150 C15,-150 33,-75 30,20 Z" fill="url(#poppy-side-h-ear)" filter="url(#poppy-side-h-sh1)"/>
+          <path d="M-15,10 C-18,-75 -9,-127.5 0,-129 C9,-127.5 18,-75 15,10 Z" fill="url(#poppy-side-h-earIn)" opacity="0.9"/>
+        </g></g>
+    <g filter="url(#poppy-side-h-sh2)"><g fill="url(#poppy-side-h-fur)"><ellipse cx="191.6" cy="225" rx="77.28" ry="90"/><ellipse cx="237.8" cy="253.8" rx="30.24" ry="37.8"/></g></g>
+    <g fill="url(#poppy-side-h-fur2)" opacity="0.95"><ellipse cx="243.8" cy="262.8" rx="27.215999999999998" ry="27"/></g>
+    
+    <path d="M258.04,235.8 q8,-4 10,4 q-2,6 -10,2Z" fill="#d98a8a"/><path d="M258.04,264.6 Q238.04000000000002,280.8 225.704,270" stroke="#3b3146" stroke-width="3.5" fill="none" stroke-linecap="round"/><g><ellipse cx="235.28" cy="213" rx="13.440000000000001" ry="16.8" fill="#fbfaf6" filter="url(#poppy-side-h-sh3)"/>
+    <clipPath id="poppy-side-h-peye"><ellipse cx="235.28" cy="213" rx="13.440000000000001" ry="16.8"/></clipPath>
+    <g clip-path="url(#poppy-side-h-peye)"><circle cx="239.28" cy="214" r="12.196800000000001" fill="url(#poppy-side-h-iris)"/><circle cx="239.28" cy="214" r="6.098400000000001" fill="#120c0a"/><circle cx="236.28" cy="208.12128" r="3.415104000000001" fill="#fff" opacity="0.9"/></g>
+    <ellipse cx="235.28" cy="213" rx="13.440000000000001" ry="16.8" fill="none" stroke="#3b3146" stroke-width="2.2" opacity="0.85"/>
+    <path d="M220.16,178.2 Q235.28,168.2 250.4,180.2" stroke="#3b3146" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/></g>
+    <g transform="translate(0,157)" filter="url(#poppy-side-h-sh1)">
+        <path d="M124.39999999999999,10 Q200,-16 275.6,10" stroke="#4f455a" stroke-width="12" fill="none"/>
+        <g fill="#594f64" stroke="#776d82" stroke-width="3">
+          <rect x="140" y="-18" width="52" height="38" rx="14"/><rect x="208" y="-18" width="52" height="38" rx="14"/></g>
+        <g fill="#8fd3ff" opacity="0.85"><rect x="146" y="-12" width="40" height="26" rx="10"/><rect x="214" y="-12" width="40" height="26" rx="10"/></g>
+        <g fill="#fff" opacity="0.5"><rect x="150" y="-9" width="14" height="6" rx="3"/><rect x="218" y="-9" width="14" height="6" rx="3"/></g>
+      </g></g></g></g></svg>

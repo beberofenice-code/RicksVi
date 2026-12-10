@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 780" width="380" height="780"><g><defs>
+    <radialGradient id="saffron-three-quarter-bfur" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#dea672"/><stop offset="0.7" stop-color="#c48c58"/><stop offset="1" stop-color="#9c6430"/></radialGradient>
+    <radialGradient id="saffron-three-quarter-bfur2" cx="45%" cy="30%" r="80%"><stop offset="0" stop-color="#fbebd4"/><stop offset="1" stop-color="#d7c7b0"/></radialGradient>
+    <linearGradient id="saffron-three-quarter-cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eb7d9c"/><stop offset="1" stop-color="#a94a67"/></linearGradient>
+    <linearGradient id="saffron-three-quarter-pants" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eb7d9c"/><stop offset="1" stop-color="#bf5170"/></linearGradient>
+    <linearGradient id="saffron-three-quarter-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ef"/><stop offset="1" stop-color="#d9d2c4"/></linearGradient>
+    <linearGradient id="saffron-three-quarter-rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="saffron-three-quarter-bsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#3f2a18" flood-opacity="0.32"/></filter>
+    <filter id="saffron-three-quarter-bsh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#3f2a18" flood-opacity="0.3"/></filter>
+    <filter id="saffron-three-quarter-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs><g class="layer" data-depth="1"><ellipse cx="190" cy="716" rx="93.10054901960784" ry="14" fill="#3f2a18" opacity="0.25" filter="url(#saffron-three-quarter-blur)"/><path d="M220,510.47058823529414 q-10,30 12,46 q22,-16 12,-46Z" fill="url(#saffron-three-quarter-bfur2)" stroke="#c48c58" stroke-width="4" filter="url(#saffron-three-quarter-bsh2)"/></g><g class="layer" data-depth="2"><g transform="translate(155.4840294117647,336.9411764705883) rotate(-6)" filter="url(#saffron-three-quarter-bsh2)">
+    <path d="M-9.20425882352941,0 h18.40851764705882 v160.30588235294115 q0,9.20425882352941 -9.20425882352941,9.20425882352941 q-9.20425882352941,0 -9.20425882352941,-9.20425882352941Z" fill="url(#saffron-three-quarter-bfur)"/>
+    
+    <g transform="translate(0,170.30588235294115)"><ellipse rx="12.885962352941172" ry="14.726814117647056" fill="url(#saffron-three-quarter-bfur)"/><g fill="#daa26e"><circle cx="-8" cy="9.20425882352941" r="4"/><circle cx="0" cy="11.045110588235291" r="4"/><circle cx="8" cy="9.20425882352941" r="4"/></g></g></g></g><g class="layer" data-depth="3"><path d="M161.64665098039217,506.47058823529414 h27.08379607843137 v185.52941176470586 h-27.08379607843137Z" fill="url(#saffron-three-quarter-bfur)" filter="url(#saffron-three-quarter-bsh2)"/><path d="M161.64665098039217,506.47058823529414 h27.08379607843137 v185.52941176470586 h-27.08379607843137Z" fill="#3f2a18" opacity="0.18"/><path d="M159.18854901960785,692 h32 v12 q0,8 -8,8 h-16 q-8,0 -8,-8Z" fill="#533e2c" filter="url(#saffron-three-quarter-bsh2)"/><path d="M175.18854901960785,692 v18" stroke="#2b1604" stroke-width="2"/><path d="M195.50139607843138,506.47058823529414 h27.08379607843137 v185.52941176470586 h-27.08379607843137Z" fill="url(#saffron-three-quarter-bfur)" filter="url(#saffron-three-quarter-bsh2)"/><path d="M193.04329411764706,692 h32 v12 q0,8 -8,8 h-16 q-8,0 -8,-8Z" fill="#533e2c" filter="url(#saffron-three-quarter-bsh2)"/><path d="M209.04329411764706,692 v18" stroke="#2b1604" stroke-width="2"/></g><g class="layer" data-depth="4"><path d="M157.46341176470588,512.4705882352941 L111.46341176470588,657.9411764705883 Q196,671.9411764705883 280.5365882352941,657.9411764705883 L234.53658823529412,512.4705882352941Z" fill="url(#saffron-three-quarter-cloth)" filter="url(#saffron-three-quarter-bsh)"/><path d="M161.4840294117647,322.9411764705883 C153.8559999117647,422.7058823529412 156.78902147058824,502.47058823529414 157.46341176470588,522.4705882352941 L234.53658823529412,522.4705882352941 C235.21097852941176,502.47058823529414 238.1440000882353,422.7058823529412 230.5159705882353,322.9411764705883Z" fill="url(#saffron-three-quarter-cloth)" filter="url(#saffron-three-quarter-bsh2)"/><path d="M170,322.9411764705883 Q196,362.9411764705883 222,322.9411764705883Z" fill="url(#saffron-three-quarter-bfur2)"/><path d="M153.46341176470588,514.4705882352941 Q196,530.4705882352941 238.53658823529412,514.4705882352941" stroke="#b14362" stroke-width="6" fill="none"/><path d="M161.4840294117647,322.9411764705883 C153.8559999117647,422.7058823529412 156.78902147058824,502.47058823529414 157.46341176470588,522.4705882352941 L234.53658823529412,522.4705882352941 C235.21097852941176,502.47058823529414 238.1440000882353,422.7058823529412 230.5159705882353,322.9411764705883Z" fill="url(#saffron-three-quarter-rimL)" opacity="0.5"/></g><g class="layer" data-depth="5"><g transform="translate(218.7633088235294,334.9411764705883) rotate(12)" filter="url(#saffron-three-quarter-bsh2)">
+    <path d="M-9.20425882352941,0 h18.40851764705882 v160.30588235294115 q0,9.20425882352941 -9.20425882352941,9.20425882352941 q-9.20425882352941,0 -9.20425882352941,-9.20425882352941Z" fill="url(#saffron-three-quarter-bfur)"/>
+    
+    <g transform="translate(0,170.30588235294115)"><ellipse rx="12.885962352941172" ry="14.726814117647056" fill="url(#saffron-three-quarter-bfur)"/><g fill="#daa26e"><circle cx="-8" cy="9.20425882352941" r="4"/><circle cx="0" cy="11.045110588235291" r="4"/><circle cx="8" cy="9.20425882352941" r="4"/></g></g></g></g><g class="layer" data-depth="6"><g transform="translate(200,332.9411764705883) scale(0.725735294117647,0.8063725490196078) translate(-200,-321)"><g transform="">
+  <defs>
+    <radialGradient id="saffron-three-quarter-h-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#e0a874"/><stop offset="0.65" stop-color="#c48c58"/><stop offset="1" stop-color="#9e6632"/>
+    </radialGradient>
+    <radialGradient id="saffron-three-quarter-h-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fdedd6"/><stop offset="1" stop-color="#d5c5ae"/>
+    </radialGradient>
+    <linearGradient id="saffron-three-quarter-h-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d69e6a"/><stop offset="1" stop-color="#a66e3a"/>
+    </linearGradient>
+    <linearGradient id="saffron-three-quarter-h-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="saffron-three-quarter-h-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e97b9a"/><stop offset="1" stop-color="#a94a67"/>
+    </linearGradient>
+    <radialGradient id="saffron-three-quarter-h-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#977660"/><stop offset="0.7" stop-color="#5b3a24"/><stop offset="1" stop-color="#150000"/>
+    </radialGradient>
+    <radialGradient id="saffron-three-quarter-h-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#85705e"/><stop offset="1" stop-color="#3f2a18"/>
+    </radialGradient>
+    <linearGradient id="saffron-three-quarter-h-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="saffron-three-quarter-h-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4d3dc"/><stop offset="1" stop-color="#e69fb3"/>
+    </radialGradient>
+    <filter id="saffron-three-quarter-h-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#3f2a18" flood-opacity="0.28"/></filter>
+    <filter id="saffron-three-quarter-h-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#3f2a18" flood-opacity="0.35"/></filter>
+    <filter id="saffron-three-quarter-h-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#3f2a18" flood-opacity="0.35"/></filter>
+    <filter id="saffron-three-quarter-h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="saffron-three-quarter-h-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="saffron-three-quarter-h-clipHead"><ellipse cx="200" cy="225" rx="82" ry="96"/></clipPath>
+  </defs>
+    <g filter="url(#saffron-three-quarter-h-sh1)"><g transform="translate(156,135) scale(-1,1)">
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#b7a790" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#dfcfb8" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6" transform="translate(-2,-2)"/>
+  </g><g transform="translate(244,135) scale(1,1)">
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#b7a790" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M0,0 C4,-30 10,-60 30,-84 M14,-44 C26,-56 36,-62 52,-66 M8,-24 C2,-40 -8,-52 -22,-60" stroke="#dfcfb8" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6" transform="translate(-2,-2)"/>
+  </g></g><g transform="translate(139.16,181.88) rotate(-50)">
+          <path d="M-22,30 C-32,-10 -18,-60 0,-70 C18,-60 32,-10 22,30 Z" fill="url(#saffron-three-quarter-h-ear)"/>
+          <path d="M-12,24 C-18,-6 -10,-44 0,-52 C10,-44 18,-6 12,24 Z" fill="url(#saffron-three-quarter-h-earIn)" opacity="0.9"/>
+        </g><g transform="translate(260.84000000000003,181.88) rotate(50)">
+          <path d="M-22,30 C-32,-10 -18,-60 0,-70 C18,-60 32,-10 22,30 Z" fill="url(#saffron-three-quarter-h-ear)"/>
+          <path d="M-12,24 C-18,-6 -10,-44 0,-52 C10,-44 18,-6 12,24 Z" fill="url(#saffron-three-quarter-h-earIn)" opacity="0.9"/>
+        </g>
+    <path d="M282,225L281.3,237.5L279.2,249.8L278.8,263.2L271,273L267.7,285.8L258,292.9L251.9,304.2L241,308.1L231.4,313.7L221.2,317.7L210.7,320.2L200,321L189.3,320.2L178.8,317.7L168.6,313.7L157.4,311.5L150.1,301.2L139.7,295.6L134.9,283.4L126.1,274.9L124.2,261.7L120.8,249.8L118.7,237.5L118,225L118.7,212.5L120.8,200.2L124.2,188.3L129,177L134.9,166.6L142,157.1L150.1,148.8L159,141.9L168.6,136.3L178.8,132.3L189.3,129.8L200,129L210.7,129.8L221.2,132.3L231.4,136.3L241,141.9L249.9,148.8L258,157.1L265.1,166.6L271,177L275.8,188.3L279.2,200.2L281.3,212.5Z" fill="url(#saffron-three-quarter-h-fur)" filter="url(#saffron-three-quarter-h-sh2)"/>
+    <g clip-path="url(#saffron-three-quarter-h-clipHead)"><g fill="#f3e3cc" opacity="0.8"><circle cx="146" cy="185" r="5"/><circle cx="134" cy="211" r="5"/><circle cx="258" cy="189" r="5"/><circle cx="268" cy="215" r="5"/><circle cx="156" cy="159" r="5"/><circle cx="248" cy="161" r="5"/></g><path d="M282,225L281.3,237.5L279.2,249.8L278.8,263.2L271,273L267.7,285.8L258,292.9L251.9,304.2L241,308.1L231.4,313.7L221.2,317.7L210.7,320.2L200,321L189.3,320.2L178.8,317.7L168.6,313.7L157.4,311.5L150.1,301.2L139.7,295.6L134.9,283.4L126.1,274.9L124.2,261.7L120.8,249.8L118.7,237.5L118,225L118.7,212.5L120.8,200.2L124.2,188.3L129,177L134.9,166.6L142,157.1L150.1,148.8L159,141.9L168.6,136.3L178.8,132.3L189.3,129.8L200,129L210.7,129.8L221.2,132.3L231.4,136.3L241,141.9L249.9,148.8L258,157.1L265.1,166.6L271,177L275.8,188.3L279.2,200.2L281.3,212.5Z" fill="url(#saffron-three-quarter-h-rim)" opacity="0.5"/></g>
+    
+    <path d="M150,247 Q200,227 250,247 Q248,321 200,329 Q152,321 150,247Z" fill="url(#saffron-three-quarter-h-fur2)" filter="url(#saffron-three-quarter-h-sh3)"/><path d="M182,251 Q200,241 218,251 Q214,269 200,273 Q186,269 182,251Z" fill="url(#saffron-three-quarter-h-nose)" filter="url(#saffron-three-quarter-h-sh3)"/>
+            <ellipse cx="193" cy="252" rx="5" ry="2.5" fill="#fff" opacity="0.5"/><defs><linearGradient id="saffron-three-quarter-h-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f2a18" stop-opacity="0.6"/><stop offset="0.35" stop-color="#3f2a18" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="saffron-three-quarter-h-eyeL"><path d="M142.73,214.7343 Q152.365,192.1884 160.073,194.78985 Q175.489,197.3913 181.27,213.86715 Q171.635,232.0773 162,231.21015 Q152.365,232.0773 142.73,214.7343Z"/></clipPath>
+      <path d="M142.73,214.7343 Q152.365,192.1884 160.073,194.78985 Q175.489,197.3913 181.27,213.86715 Q171.635,232.0773 162,231.21015 Q152.365,232.0773 142.73,214.7343Z" fill="#fbfaf6" filter="url(#saffron-three-quarter-h-sh3)"/>
+      <g clip-path="url(#saffron-three-quarter-h-eyeL)">
+        <circle cx="161" cy="214" r="14.625929999999999" fill="url(#saffron-three-quarter-h-iris)"/>
+        <circle cx="161" cy="214" r="14.625929999999999" fill="none" stroke="#0b0000" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="7.312964999999999" fill="#120c0a"/>
+        
+        <circle cx="155.8809245" cy="208.149628" r="4.0952604" fill="#fff" opacity="0.9"/>
+        <circle cx="165.387779" cy="219.1190755" r="1.7551115999999998" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M142.73,214.7343 Q152.365,192.1884 160.073,194.78985 Q175.489,197.3913 181.27,213.86715 Q171.635,232.0773 162,231.21015 Q152.365,232.0773 142.73,214.7343Z" fill="url(#saffron-three-quarter-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M142.73,214.7343 Q152.365,192.1884 160.073,194.78985 Q175.489,197.3913 181.27,213.86715 Q171.635,232.0773 162,231.21015 Q152.365,232.0773 142.73,214.7343Z" fill="none" stroke="#3f2a18" stroke-width="2.4" opacity="0.85"/>
+      <path d="M144.657,197.3913 q-10,-4 -14,-1" stroke="#3f2a18" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="saffron-three-quarter-h-eyeR"><path d="M218.73,214.7343 Q228.365,192.1884 239.927,194.78985 Q251.489,197.3913 257.27,213.86715 Q247.635,232.0773 238,231.21015 Q228.365,232.0773 218.73,214.7343Z"/></clipPath>
+      <path d="M218.73,214.7343 Q228.365,192.1884 239.927,194.78985 Q251.489,197.3913 257.27,213.86715 Q247.635,232.0773 238,231.21015 Q228.365,232.0773 218.73,214.7343Z" fill="#fbfaf6" filter="url(#saffron-three-quarter-h-sh3)"/>
+      <g clip-path="url(#saffron-three-quarter-h-eyeR)">
+        <circle cx="239" cy="214" r="14.625929999999999" fill="url(#saffron-three-quarter-h-iris)"/>
+        <circle cx="239" cy="214" r="14.625929999999999" fill="none" stroke="#0b0000" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="7.312964999999999" fill="#120c0a"/>
+        
+        <circle cx="233.8809245" cy="208.149628" r="4.0952604" fill="#fff" opacity="0.9"/>
+        <circle cx="243.387779" cy="219.1190755" r="1.7551115999999998" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M218.73,214.7343 Q228.365,192.1884 239.927,194.78985 Q251.489,197.3913 257.27,213.86715 Q247.635,232.0773 238,231.21015 Q228.365,232.0773 218.73,214.7343Z" fill="url(#saffron-three-quarter-h-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M218.73,214.7343 Q228.365,192.1884 239.927,194.78985 Q251.489,197.3913 257.27,213.86715 Q247.635,232.0773 238,231.21015 Q228.365,232.0773 218.73,214.7343Z" fill="none" stroke="#3f2a18" stroke-width="2.4" opacity="0.85"/>
+      <path d="M255.343,197.3913 q10,-4 14,-1" stroke="#3f2a18" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,0) rotate(0,162,179)" stroke="#3f2a18" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,0) rotate(0,238,179)" stroke="#3f2a18" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,301 Q200,311 218,301" stroke="#3f2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <g transform="translate(259.04,167.4)" filter="url(#saffron-three-quarter-h-sh1)"><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(0)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(72)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(144)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(216)"/><ellipse cx="0" cy="-14" rx="8" ry="14" fill="#e189a1" transform="rotate(288)"/><circle r="7" fill="#f6d35b"/></g>
+  </g></g></g></g></svg>

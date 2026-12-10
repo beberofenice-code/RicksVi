@@ -1,0 +1,1730 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1790" width="1300" height="1790">
+  <rect width="1300" height="1790" fill="#efe9dd"/>
+  <text x="20" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Otis · Raccoon</text>
+  <text x="20" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Expression sheet · 16 human reactions · 2.5D layered rig</text>
+  <g transform="translate(20,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Neutral</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-neutral-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-neutral-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-neutral-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-neutral-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-neutral-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-neutral-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-neutral-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-neutral-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-neutral-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-neutral-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-neutral-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-neutral-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-neutral-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-neutral-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-neutral-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-neutral-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-neutral-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-neutral-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-neutral-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-neutral-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-neutral-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-neutral-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-neutral-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-neutral-fur)" filter="url(#otis-sheet-neutral-sh2)"/>
+    <g clip-path="url(#otis-sheet-neutral-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-neutral-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-neutral-fur2)" filter="url(#otis-sheet-neutral-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-neutral-nose)" filter="url(#otis-sheet-neutral-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,313)"><defs><linearGradient id="otis-sheet-neutral-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-neutral-eyeL"><path d="M140.85,214.9035 Q151.425,190.15800000000002 159.885,193.01325 Q176.805,195.8685 183.15,213.95175 Q172.575,233.9385 162,232.98675 Q151.425,233.9385 140.85,214.9035Z"/></clipPath>
+      <path d="M140.85,214.9035 Q151.425,190.15800000000002 159.885,193.01325 Q176.805,195.8685 183.15,213.95175 Q172.575,233.9385 162,232.98675 Q151.425,233.9385 140.85,214.9035Z" fill="#fbfaf6" filter="url(#otis-sheet-neutral-sh3)"/>
+      <g clip-path="url(#otis-sheet-neutral-eyeL)">
+        <circle cx="161" cy="214" r="13.959" fill="url(#otis-sheet-neutral-iris)"/>
+        <circle cx="161" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.9035 Q151.425,190.15800000000002 159.885,193.01325 Q176.805,195.8685 183.15,213.95175 Q172.575,233.9385 162,232.98675 Q151.425,233.9385 140.85,214.9035Z" fill="url(#otis-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M140.85,214.9035 Q151.425,190.15800000000002 159.885,193.01325 Q176.805,195.8685 183.15,213.95175 Q172.575,233.9385 162,232.98675 Q151.425,233.9385 140.85,214.9035Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,195.8685 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-neutral-eyeR"><path d="M216.85,214.9035 Q227.425,190.15800000000002 240.115,193.01325 Q252.805,195.8685 259.15,213.95175 Q248.575,233.9385 238,232.98675 Q227.425,233.9385 216.85,214.9035Z"/></clipPath>
+      <path d="M216.85,214.9035 Q227.425,190.15800000000002 240.115,193.01325 Q252.805,195.8685 259.15,213.95175 Q248.575,233.9385 238,232.98675 Q227.425,233.9385 216.85,214.9035Z" fill="#fbfaf6" filter="url(#otis-sheet-neutral-sh3)"/>
+      <g clip-path="url(#otis-sheet-neutral-eyeR)">
+        <circle cx="239" cy="214" r="13.959" fill="url(#otis-sheet-neutral-iris)"/>
+        <circle cx="239" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.9035 Q227.425,190.15800000000002 240.115,193.01325 Q252.805,195.8685 259.15,213.95175 Q248.575,233.9385 238,232.98675 Q227.425,233.9385 216.85,214.9035Z" fill="url(#otis-sheet-neutral-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.85,214.9035 Q227.425,190.15800000000002 240.115,193.01325 Q252.805,195.8685 259.15,213.95175 Q248.575,233.9385 238,232.98675 Q227.425,233.9385 216.85,214.9035Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,195.8685 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,0) rotate(0,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,0) rotate(0,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,301 Q200,311 218,301" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,313)"><g filter="url(#otis-sheet-neutral-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-neutral-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Neutral</text></g><g transform="translate(340,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Joy</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-joy-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-joy-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-joy-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-joy-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-joy-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-joy-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-joy-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-joy-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-joy-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-joy-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-joy-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-joy-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-joy-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-joy-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-joy-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-joy-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-joy-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-joy-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-joy-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-joy-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-joy-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-joy-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-joy-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-joy-fur)" filter="url(#otis-sheet-joy-sh2)"/>
+    <g clip-path="url(#otis-sheet-joy-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-joy-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-joy-fur2)" filter="url(#otis-sheet-joy-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-joy-nose)" filter="url(#otis-sheet-joy-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.33" filter="url(#otis-sheet-joy-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path transform="translate(90,181) scale(1)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(316,145.8) scale(0.8)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/><path transform="translate(298,113) scale(0.6)" d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12Z" fill="#ffe27a" stroke="#f0b429" stroke-width="1"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,313)"><defs><linearGradient id="otis-sheet-joy-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-joy-eyeL"><path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z"/></clipPath>
+      <path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z" fill="#fbfaf6" filter="url(#otis-sheet-joy-sh3)"/>
+      <g clip-path="url(#otis-sheet-joy-eyeL)">
+        <circle cx="161" cy="213" r="13.959" fill="url(#otis-sheet-joy-iris)"/>
+        <circle cx="161" cy="213" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="213" r="7.328475" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="207.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="217.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z" fill="url(#otis-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,198.438225 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-joy-eyeR"><path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z"/></clipPath>
+      <path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z" fill="#fbfaf6" filter="url(#otis-sheet-joy-sh3)"/>
+      <g clip-path="url(#otis-sheet-joy-eyeR)">
+        <circle cx="239" cy="213" r="13.959" fill="url(#otis-sheet-joy-iris)"/>
+        <circle cx="239" cy="213" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="213" r="7.328475" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="207.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="217.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z" fill="url(#otis-sheet-joy-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,198.438225 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-6) rotate(4,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-6) rotate(-4,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,297 Q200,329 230,297 Q200,315 170,297Z" fill="#7a2a30" stroke="#26262c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M176,301 Q200,315 224,301 L224,305 Q200,309 176,305Z" fill="#fff"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,313)"><g filter="url(#otis-sheet-joy-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-joy-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Joy</text></g><g transform="translate(660,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Laughing</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-laugh-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-laugh-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-laugh-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-laugh-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-laugh-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-laugh-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-laugh-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-laugh-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-laugh-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-laugh-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-laugh-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-laugh-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-laugh-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-laugh-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-laugh-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-laugh-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-laugh-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-laugh-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-laugh-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-8,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-laugh-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-laugh-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-laugh-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-laugh-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-8,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-laugh-fur)" filter="url(#otis-sheet-laugh-sh2)"/>
+    <g clip-path="url(#otis-sheet-laugh-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-laugh-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-8,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-laugh-fur2)" filter="url(#otis-sheet-laugh-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-laugh-nose)" filter="url(#otis-sheet-laugh-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.385" filter="url(#otis-sheet-laugh-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><path d="M136.85,219 Q138.85,241 144.85,219 Q140.85,213 136.85,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/><path d="M255.14999999999998,219 Q261.15,241 263.15,219 Q259.15,213 255.14999999999998,219Z" fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-8,200,313)"><defs><linearGradient id="otis-sheet-laugh-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><path d="M140.85,215 Q162,197.5 183.15,215" stroke="#26262c" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M216.85,215 Q238,197.5 259.15,215" stroke="#26262c" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M147,183 Q162,173 177,181" transform="translate(0,-8) rotate(6,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-8) rotate(-6,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M167,293 Q200,301 233,293 Q230,347 200,349 Q170,347 167,293Z" fill="#7a2a30" stroke="#26262c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M171.5,297 Q200,305 228.5,297 L227,305 Q200,313 173,305Z" fill="#fff"/>
+              <ellipse cx="200" cy="339" rx="18" ry="12" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-8,200,313)"><g filter="url(#otis-sheet-laugh-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-laugh-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Laughing</text></g><g transform="translate(980,110)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Sad</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-sad-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-sad-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-sad-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-sad-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-sad-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-sad-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-sad-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-sad-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-sad-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-sad-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-sad-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-sad-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-sad-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-sad-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-sad-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-sad-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-sad-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-sad-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-sad-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(5,200,313)"><g transform="translate(144.2,169.64) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-sad-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-sad-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-sad-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-sad-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(5,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-sad-fur)" filter="url(#otis-sheet-sad-sh2)"/>
+    <g clip-path="url(#otis-sheet-sad-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-sad-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(5,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-sad-fur2)" filter="url(#otis-sheet-sad-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-sad-nose)" filter="url(#otis-sheet-sad-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(5,200,313)"><defs><linearGradient id="otis-sheet-sad-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-sad-eyeL"><path d="M140.85,214.427625 Q151.425,195.8685 159.885,198.0099375 Q176.805,200.151375 183.15,213.7138125 Q172.575,228.703875 162,227.9900625 Q151.425,228.703875 140.85,214.427625Z"/></clipPath>
+      <path d="M140.85,214.427625 Q151.425,195.8685 159.885,198.0099375 Q176.805,200.151375 183.15,213.7138125 Q172.575,228.703875 162,227.9900625 Q151.425,228.703875 140.85,214.427625Z" fill="#fbfaf6" filter="url(#otis-sheet-sad-sh3)"/>
+      <g clip-path="url(#otis-sheet-sad-eyeL)">
+        <circle cx="155" cy="219" r="13.959" fill="url(#otis-sheet-sad-iris)"/>
+        <circle cx="155" cy="219" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="155" cy="219" r="7.67745" fill="#120c0a"/>
+        
+        <circle cx="150.11435" cy="213.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="159.1877" cy="223.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.427625 Q151.425,195.8685 159.885,198.0099375 Q176.805,200.151375 183.15,213.7138125 Q172.575,228.703875 162,227.9900625 Q151.425,228.703875 140.85,214.427625Z" fill="url(#otis-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="192.72375" width="50.3" height="13.138124999999999" fill="url(#otis-sheet-sad-fur)" />
+      </g>
+      <path d="M140.85,214.427625 Q151.425,195.8685 159.885,198.0099375 Q176.805,200.151375 183.15,213.7138125 Q172.575,228.703875 162,227.9900625 Q151.425,228.703875 140.85,214.427625Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,200.151375 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-sad-eyeR"><path d="M216.85,214.427625 Q227.425,195.8685 240.115,198.0099375 Q252.805,200.151375 259.15,213.7138125 Q248.575,228.703875 238,227.9900625 Q227.425,228.703875 216.85,214.427625Z"/></clipPath>
+      <path d="M216.85,214.427625 Q227.425,195.8685 240.115,198.0099375 Q252.805,200.151375 259.15,213.7138125 Q248.575,228.703875 238,227.9900625 Q227.425,228.703875 216.85,214.427625Z" fill="#fbfaf6" filter="url(#otis-sheet-sad-sh3)"/>
+      <g clip-path="url(#otis-sheet-sad-eyeR)">
+        <circle cx="233" cy="219" r="13.959" fill="url(#otis-sheet-sad-iris)"/>
+        <circle cx="233" cy="219" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="233" cy="219" r="7.67745" fill="#120c0a"/>
+        
+        <circle cx="228.11435" cy="213.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="237.1877" cy="223.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.427625 Q227.425,195.8685 240.115,198.0099375 Q252.805,200.151375 259.15,213.7138125 Q248.575,228.703875 238,227.9900625 Q227.425,228.703875 216.85,214.427625Z" fill="url(#otis-sheet-sad-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="192.72375" width="50.3" height="13.138124999999999" fill="url(#otis-sheet-sad-fur)" />
+      </g>
+      <path d="M216.85,214.427625 Q227.425,195.8685 240.115,198.0099375 Q252.805,200.151375 259.15,213.7138125 Q248.575,228.703875 238,227.9900625 Q227.425,228.703875 216.85,214.427625Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,200.151375 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-2) rotate(-14,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-2) rotate(14,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,311 Q200,295 221,311" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(5,200,313)"><g filter="url(#otis-sheet-sad-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-sad-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Sad</text></g><g transform="translate(20,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Crying</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-cry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-cry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-cry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-cry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-cry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-cry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-cry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-cry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-cry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-cry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-cry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-cry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-cry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-cry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-cry-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-cry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-cry-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-cry-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-cry-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(3,200,313)"><g transform="translate(144.2,169.64) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-cry-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-cry-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-cry-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-cry-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(3,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-cry-fur)" filter="url(#otis-sheet-cry-sh2)"/>
+    <g clip-path="url(#otis-sheet-cry-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-cry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(3,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-cry-fur2)" filter="url(#otis-sheet-cry-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-cry-nose)" filter="url(#otis-sheet-cry-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.22000000000000003" filter="url(#otis-sheet-cry-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M157,233.92 Q162,277.91999999999996 167,233.92 Q162,227.92 157,233.92Z"/>
+        <path d="M147,249.92 Q150,271.91999999999996 153,249.92 Q150,243.92 147,249.92Z" opacity="0.8"/>
+        <path d="M162,265.91999999999996 q-4,26 -6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5" opacity="0.9">
+        <path d="M233,233.92 Q238,277.91999999999996 243,233.92 Q238,227.92 233,233.92Z"/>
+        <path d="M247,249.92 Q250,271.91999999999996 253,249.92 Q250,243.92 247,249.92Z" opacity="0.8"/>
+        <path d="M238,265.91999999999996 q4,26 6,60" stroke="#7fc4ff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(3,200,313)"><defs><linearGradient id="otis-sheet-cry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-cry-eyeL"><path d="M140.85,214.046925 Q151.425,200.4369 159.885,202.0072875 Q176.805,203.577675 183.15,213.5234625 Q172.575,224.516175 162,223.9927125 Q151.425,224.516175 140.85,214.046925Z"/></clipPath>
+      <path d="M140.85,214.046925 Q151.425,200.4369 159.885,202.0072875 Q176.805,203.577675 183.15,213.5234625 Q172.575,224.516175 162,223.9927125 Q151.425,224.516175 140.85,214.046925Z" fill="#fbfaf6" filter="url(#otis-sheet-cry-sh3)"/>
+      <g clip-path="url(#otis-sheet-cry-eyeL)">
+        <circle cx="161" cy="218" r="13.959" fill="url(#otis-sheet-cry-iris)"/>
+        <circle cx="161" cy="218" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="218" r="8.375399999999999" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="212.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="222.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.046925 Q151.425,200.4369 159.885,202.0072875 Q176.805,203.577675 183.15,213.5234625 Q172.575,224.516175 162,223.9927125 Q151.425,224.516175 140.85,214.046925Z" fill="url(#otis-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="196.53075" width="50.3" height="8.09385" fill="url(#otis-sheet-cry-fur)" />
+      </g>
+      <path d="M140.85,214.046925 Q151.425,200.4369 159.885,202.0072875 Q176.805,203.577675 183.15,213.5234625 Q172.575,224.516175 162,223.9927125 Q151.425,224.516175 140.85,214.046925Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,203.577675 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-cry-eyeR"><path d="M216.85,214.046925 Q227.425,200.4369 240.115,202.0072875 Q252.805,203.577675 259.15,213.5234625 Q248.575,224.516175 238,223.9927125 Q227.425,224.516175 216.85,214.046925Z"/></clipPath>
+      <path d="M216.85,214.046925 Q227.425,200.4369 240.115,202.0072875 Q252.805,203.577675 259.15,213.5234625 Q248.575,224.516175 238,223.9927125 Q227.425,224.516175 216.85,214.046925Z" fill="#fbfaf6" filter="url(#otis-sheet-cry-sh3)"/>
+      <g clip-path="url(#otis-sheet-cry-eyeR)">
+        <circle cx="239" cy="218" r="13.959" fill="url(#otis-sheet-cry-iris)"/>
+        <circle cx="239" cy="218" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="218" r="8.375399999999999" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="212.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="222.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.046925 Q227.425,200.4369 240.115,202.0072875 Q252.805,203.577675 259.15,213.5234625 Q248.575,224.516175 238,223.9927125 Q227.425,224.516175 216.85,214.046925Z" fill="url(#otis-sheet-cry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="196.53075" width="50.3" height="8.09385" fill="url(#otis-sheet-cry-fur)" />
+      </g>
+      <path d="M216.85,214.046925 Q227.425,200.4369 240.115,202.0072875 Q252.805,203.577675 259.15,213.5234625 Q248.575,224.516175 238,223.9927125 Q227.425,224.516175 216.85,214.046925Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,203.577675 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-18,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(18,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M176,309 q8.100000000000001,-12 15.9,0 q8.100000000000001,12 15.9,0 q8.100000000000001,-12 15.9,0" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M182,311 Q200,327 218,311" fill="#7a2a30" opacity="0.8"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(3,200,313)"><g filter="url(#otis-sheet-cry-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-cry-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Crying</text></g><g transform="translate(340,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Angry</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-angry-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-angry-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-angry-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-angry-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-angry-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-angry-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-angry-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-angry-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-angry-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-angry-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-angry-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-angry-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-angry-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-angry-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-angry-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-angry-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-angry-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-angry-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-angry-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-angry-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-angry-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-angry-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-angry-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-angry-fur)" filter="url(#otis-sheet-angry-sh2)"/>
+    <g clip-path="url(#otis-sheet-angry-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-angry-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-angry-fur2)" filter="url(#otis-sheet-angry-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-angry-nose)" filter="url(#otis-sheet-angry-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,313)"><defs><linearGradient id="otis-sheet-angry-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-angry-eyeL"><path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z"/></clipPath>
+      <path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z" fill="#fbfaf6" filter="url(#otis-sheet-angry-sh3)"/>
+      <g clip-path="url(#otis-sheet-angry-eyeL)">
+        <circle cx="161" cy="214" r="13.959" fill="url(#otis-sheet-angry-iris)"/>
+        <circle cx="161" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="5.932575" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z" fill="url(#otis-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="193.6755" width="50.3" height="13.994699999999998" fill="url(#otis-sheet-angry-fur)" />
+      </g>
+      <path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,201.00795 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-angry-eyeR"><path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z"/></clipPath>
+      <path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z" fill="#fbfaf6" filter="url(#otis-sheet-angry-sh3)"/>
+      <g clip-path="url(#otis-sheet-angry-eyeR)">
+        <circle cx="239" cy="214" r="13.959" fill="url(#otis-sheet-angry-iris)"/>
+        <circle cx="239" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="5.932575" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z" fill="url(#otis-sheet-angry-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="193.6755" width="50.3" height="13.994699999999998" fill="url(#otis-sheet-angry-fur)" />
+      </g>
+      <path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,201.00795 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,10) rotate(16,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,10) rotate(-16,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M170,301 Q200,293 230,301 Q200,315 170,301Z" fill="#fff" stroke="#26262c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M185,297 v12 M200,296 v14 M215,297 v12 M170,301 Q200,304 230,301" stroke="#26262c" stroke-width="1.6" fill="none" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,313)"><g filter="url(#otis-sheet-angry-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-angry-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Angry</text></g><g transform="translate(660,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Furious</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-rage-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-rage-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-rage-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-rage-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-rage-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-rage-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-rage-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-rage-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-rage-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-rage-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-rage-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-rage-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-rage-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-rage-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-rage-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-rage-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-rage-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-rage-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-rage-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-2,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-rage-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-rage-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-rage-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-rage-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-2,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-rage-fur)" filter="url(#otis-sheet-rage-sh2)"/>
+    <g clip-path="url(#otis-sheet-rage-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-rage-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-2,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-rage-fur2)" filter="url(#otis-sheet-rage-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-rage-nose)" filter="url(#otis-sheet-rage-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.5" filter="url(#otis-sheet-rage-soft)"><ellipse cx="200" cy="225" rx="81" ry="52.8" fill="#e23b3b"/></g><g stroke="#b3202a" stroke-width="4" stroke-linecap="round" fill="none"><path d="M143,173.96 h24 M155,161.96 v24 M169,183.96 h16 M177,175.96 v16"/></g><g fill="#fff" opacity="0.8" filter="url(#otis-sheet-rage-soft2)"><circle cx="100" cy="198.6" r="12"/><circle cx="86" cy="184.6" r="9"/><circle cx="76" cy="168.6" r="6"/></g><g fill="#fff" opacity="0.8" filter="url(#otis-sheet-rage-soft2)"><circle cx="300" cy="198.6" r="12"/><circle cx="314" cy="184.6" r="9"/><circle cx="324" cy="168.6" r="6"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-2,200,313)"><defs><linearGradient id="otis-sheet-rage-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-rage-eyeL"><path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z"/></clipPath>
+      <path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z" fill="#fbfaf6" filter="url(#otis-sheet-rage-sh3)"/>
+      <g clip-path="url(#otis-sheet-rage-eyeL)">
+        <circle cx="161" cy="214" r="13.959" fill="url(#otis-sheet-rage-iris)"/>
+        <circle cx="161" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="4.1876999999999995" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z" fill="url(#otis-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="189.8685" width="50.3" height="11.13945" fill="url(#otis-sheet-rage-fur)" />
+      </g>
+      <path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,197.58165 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-rage-eyeR"><path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z"/></clipPath>
+      <path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z" fill="#fbfaf6" filter="url(#otis-sheet-rage-sh3)"/>
+      <g clip-path="url(#otis-sheet-rage-eyeR)">
+        <circle cx="239" cy="214" r="13.959" fill="url(#otis-sheet-rage-iris)"/>
+        <circle cx="239" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="4.1876999999999995" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z" fill="url(#otis-sheet-rage-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="189.8685" width="50.3" height="11.13945" fill="url(#otis-sheet-rage-fur)" />
+      </g>
+      <path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,197.58165 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,14) rotate(24,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,14) rotate(-24,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M168.5,289 Q200,279 231.5,289 Q227,353 200,357 Q173,353 168.5,289Z" fill="#7a2a30" stroke="#26262c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M173,293 Q200,285 227,293 L221,301 L213.5,309 L206,301 L197,309 L188,301 L179,307Z" fill="#fff"/>
+              <path d="M185,343 Q200,327 215,343 Q200,353 185,343Z" fill="#e2797f"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-2,200,313)"><g filter="url(#otis-sheet-rage-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-rage-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(80,265) rotate(-14)" filter="url(#otis-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#otis-sheet-rage-fur)"/>
+    <g stroke="#5f6066" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g><g transform="translate(320,265) rotate(14)" filter="url(#otis-sheet-rage-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#otis-sheet-rage-fur)"/>
+    <g stroke="#5f6066" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Furious</text></g><g transform="translate(980,530)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Afraid</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-fear-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-fear-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-fear-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-fear-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-fear-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-fear-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-fear-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-fear-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-fear-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-fear-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-fear-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-fear-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-fear-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-fear-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-fear-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-fear-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-fear-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-fear-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-fear-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,313)"><g transform="translate(144.2,169.64) rotate(-8)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-fear-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-fear-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(8)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-fear-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-fear-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-fear-fur)" filter="url(#otis-sheet-fear-sh2)"/>
+    <g clip-path="url(#otis-sheet-fear-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-fear-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-fear-fur2)" filter="url(#otis-sheet-fear-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-fear-nose)" filter="url(#otis-sheet-fear-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.3" filter="url(#otis-sheet-fear-soft)"><ellipse cx="200" cy="195" rx="72" ry="44" fill="#8fa7e8"/></g>
+    <g stroke="#3d4f8a" stroke-width="2.5" opacity="0.5" stroke-linecap="round"><path d="M160,147 v32"/><path d="M176,147 v28"/><path d="M192,147 v24"/><path d="M208,147 v24"/><path d="M224,147 v28"/><path d="M240,147 v32"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M257.8,169.88 Q264.8,141.88 271.8,169.88 Q264.8,181.88 257.8,169.88Z"/><path d="M280.8,183.88 Q284.8,165.88 288.8,183.88 Q284.8,191.88 280.8,183.88Z" opacity="0.8"/></g>
+      <ellipse cx="262.8" cy="163.88" rx="2" ry="4" fill="#fff" opacity="0.7"/><g stroke="#26262c" stroke-width="2.5" stroke-linecap="round" opacity="0.45"><path d="M80,225 q-6,10 0,20 M70,205 q-6,10 0,20 M320,225 q6,10 0,20 M330,205 q6,10 0,20"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,313)"><defs><linearGradient id="otis-sheet-fear-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-fear-eyeL"><path d="M140.85,215.379375 Q151.425,184.4475 159.885,188.0165625 Q176.805,191.585625 183.15,214.1896875 Q172.575,239.173125 162,237.9834375 Q151.425,239.173125 140.85,215.379375Z"/></clipPath>
+      <path d="M140.85,215.379375 Q151.425,184.4475 159.885,188.0165625 Q176.805,191.585625 183.15,214.1896875 Q172.575,239.173125 162,237.9834375 Q151.425,239.173125 140.85,215.379375Z" fill="#eef2ff" filter="url(#otis-sheet-fear-sh3)"/>
+      <g clip-path="url(#otis-sheet-fear-eyeL)">
+        <circle cx="161" cy="214" r="13.959" fill="url(#otis-sheet-fear-iris)"/>
+        <circle cx="161" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="3.838725" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,215.379375 Q151.425,184.4475 159.885,188.0165625 Q176.805,191.585625 183.15,214.1896875 Q172.575,239.173125 162,237.9834375 Q151.425,239.173125 140.85,215.379375Z" fill="url(#otis-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M140.85,215.379375 Q151.425,184.4475 159.885,188.0165625 Q176.805,191.585625 183.15,214.1896875 Q172.575,239.173125 162,237.9834375 Q151.425,239.173125 140.85,215.379375Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,191.585625 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-fear-eyeR"><path d="M216.85,215.379375 Q227.425,184.4475 240.115,188.0165625 Q252.805,191.585625 259.15,214.1896875 Q248.575,239.173125 238,237.9834375 Q227.425,239.173125 216.85,215.379375Z"/></clipPath>
+      <path d="M216.85,215.379375 Q227.425,184.4475 240.115,188.0165625 Q252.805,191.585625 259.15,214.1896875 Q248.575,239.173125 238,237.9834375 Q227.425,239.173125 216.85,215.379375Z" fill="#eef2ff" filter="url(#otis-sheet-fear-sh3)"/>
+      <g clip-path="url(#otis-sheet-fear-eyeR)">
+        <circle cx="239" cy="214" r="13.959" fill="url(#otis-sheet-fear-iris)"/>
+        <circle cx="239" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="3.838725" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,215.379375 Q227.425,184.4475 240.115,188.0165625 Q252.805,191.585625 259.15,214.1896875 Q248.575,239.173125 238,237.9834375 Q227.425,239.173125 216.85,215.379375Z" fill="url(#otis-sheet-fear-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.85,215.379375 Q227.425,184.4475 240.115,188.0165625 Q252.805,191.585625 259.15,214.1896875 Q248.575,239.173125 238,237.9834375 Q227.425,239.173125 216.85,215.379375Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,191.585625 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-10) rotate(-10,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-10) rotate(10,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,299 Q200,289 221,299 Q224,331 200,337 Q176,331 179,299Z" fill="#7a2a30" stroke="#26262c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M182,302 Q200,294 218,302 L216.5,308 Q200,304 183.5,308Z" fill="#fff"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,313)"><g filter="url(#otis-sheet-fear-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-fear-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(86,255) rotate(-20) scale(1)" filter="url(#otis-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-fear-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(314,255) rotate(20) scale(1)" filter="url(#otis-sheet-fear-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-fear-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Afraid</text></g><g transform="translate(20,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Surprised</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-surprise-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-surprise-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-surprise-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-surprise-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-surprise-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-surprise-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-surprise-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-surprise-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-surprise-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-surprise-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-surprise-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-surprise-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-surprise-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-surprise-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-surprise-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-surprise-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-surprise-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-surprise-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-surprise-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(0,200,313)"><g transform="translate(144.2,169.64) rotate(-8)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-surprise-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-surprise-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(8)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-surprise-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-surprise-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(0,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-surprise-fur)" filter="url(#otis-sheet-surprise-sh2)"/>
+    <g clip-path="url(#otis-sheet-surprise-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-surprise-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(0,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-surprise-fur2)" filter="url(#otis-sheet-surprise-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-surprise-nose)" filter="url(#otis-sheet-surprise-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><text x="306" y="172.2" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="72" fill="#f5c542" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(-8,306,172.2)">!</text>
+      <g stroke="#26262c" stroke-width="3" stroke-linecap="round" opacity="0.6"><path d="M103.00515477614286,148 l-12.124355652982143,-6.999999999999999"/><path d="M144.00000000000003,106.27310396857399 l-6.9999999999999964,-12.124355652982143"/><path d="M200,91 l8.572527594031472e-16,-14"/><path d="M256,106.273103968574 l7.000000000000002,-12.12435565298214"/><path d="M296.99484522385717,148 l12.124355652982143,-6.999999999999999"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(0,200,313)"><defs><linearGradient id="otis-sheet-surprise-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-surprise-eyeL"><path d="M140.85,215.47455 Q151.425,183.3054 159.885,187.017225 Q176.805,190.72905 183.15,214.237275 Q172.575,240.22005000000001 162,238.982775 Q151.425,240.22005000000001 140.85,215.47455Z"/></clipPath>
+      <path d="M140.85,215.47455 Q151.425,183.3054 159.885,187.017225 Q176.805,190.72905 183.15,214.237275 Q172.575,240.22005000000001 162,238.982775 Q151.425,240.22005000000001 140.85,215.47455Z" fill="#fbfaf6" filter="url(#otis-sheet-surprise-sh3)"/>
+      <g clip-path="url(#otis-sheet-surprise-eyeL)">
+        <circle cx="161" cy="214" r="13.959" fill="url(#otis-sheet-surprise-iris)"/>
+        <circle cx="161" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="214" r="5.234624999999999" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,215.47455 Q151.425,183.3054 159.885,187.017225 Q176.805,190.72905 183.15,214.237275 Q172.575,240.22005000000001 162,238.982775 Q151.425,240.22005000000001 140.85,215.47455Z" fill="url(#otis-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M140.85,215.47455 Q151.425,183.3054 159.885,187.017225 Q176.805,190.72905 183.15,214.237275 Q172.575,240.22005000000001 162,238.982775 Q151.425,240.22005000000001 140.85,215.47455Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,190.72905 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-surprise-eyeR"><path d="M216.85,215.47455 Q227.425,183.3054 240.115,187.017225 Q252.805,190.72905 259.15,214.237275 Q248.575,240.22005000000001 238,238.982775 Q227.425,240.22005000000001 216.85,215.47455Z"/></clipPath>
+      <path d="M216.85,215.47455 Q227.425,183.3054 240.115,187.017225 Q252.805,190.72905 259.15,214.237275 Q248.575,240.22005000000001 238,238.982775 Q227.425,240.22005000000001 216.85,215.47455Z" fill="#fbfaf6" filter="url(#otis-sheet-surprise-sh3)"/>
+      <g clip-path="url(#otis-sheet-surprise-eyeR)">
+        <circle cx="239" cy="214" r="13.959" fill="url(#otis-sheet-surprise-iris)"/>
+        <circle cx="239" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="214" r="5.234624999999999" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,215.47455 Q227.425,183.3054 240.115,187.017225 Q252.805,190.72905 259.15,214.237275 Q248.575,240.22005000000001 238,238.982775 Q227.425,240.22005000000001 216.85,215.47455Z" fill="url(#otis-sheet-surprise-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.85,215.47455 Q227.425,183.3054 240.115,187.017225 Q252.805,190.72905 259.15,214.237275 Q248.575,240.22005000000001 238,238.982775 Q227.425,240.22005000000001 216.85,215.47455Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,190.72905 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-16) rotate(0,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-16) rotate(0,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><ellipse cx="200" cy="311" rx="13.5" ry="16.5" fill="#7a2a30" stroke="#26262c" stroke-width="3"/>
+              <ellipse cx="200" cy="321" rx="9" ry="6" fill="#e2797f" opacity="0.9"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(0,200,313)"><g filter="url(#otis-sheet-surprise-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-surprise-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Surprised</text></g><g transform="translate(340,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Disgusted</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-disgust-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-disgust-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-disgust-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-disgust-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-disgust-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-disgust-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-disgust-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-disgust-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-disgust-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-disgust-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-disgust-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-disgust-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-disgust-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-disgust-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-disgust-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-disgust-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-disgust-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-disgust-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-disgust-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-disgust-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-disgust-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-disgust-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-disgust-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-disgust-fur)" filter="url(#otis-sheet-disgust-sh2)"/>
+    <g clip-path="url(#otis-sheet-disgust-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-disgust-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-disgust-fur2)" filter="url(#otis-sheet-disgust-sh3)"/><g stroke="#46474d" stroke-width="2.5" fill="none" opacity="0.6" stroke-linecap="round"><path d="M186,237 q6,6 0,12"/><path d="M214,237 q-6,6 0,12"/><path d="M200,233 q-2,6 0,10"/></g><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-disgust-nose)" filter="url(#otis-sheet-disgust-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.35" filter="url(#otis-sheet-disgust-soft)"><ellipse cx="200" cy="215" rx="62.99999999999999" ry="44" fill="#6fcf7a"/></g></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,313)"><defs><linearGradient id="otis-sheet-disgust-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-disgust-eyeL"><path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z"/></clipPath>
+      <path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z" fill="#fbfaf6" filter="url(#otis-sheet-disgust-sh3)"/>
+      <g clip-path="url(#otis-sheet-disgust-eyeL)">
+        <circle cx="165" cy="212" r="13.959" fill="url(#otis-sheet-disgust-iris)"/>
+        <circle cx="165" cy="212" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="165" cy="212" r="6.28155" fill="#120c0a"/>
+        
+        <circle cx="160.11435" cy="206.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="169.1877" cy="216.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z" fill="url(#otis-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="195.579" width="50.3" height="13.994699999999998" fill="url(#otis-sheet-disgust-fur)" />
+      </g>
+      <path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,202.7211 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-disgust-eyeR"><path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z"/></clipPath>
+      <path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z" fill="#fbfaf6" filter="url(#otis-sheet-disgust-sh3)"/>
+      <g clip-path="url(#otis-sheet-disgust-eyeR)">
+        <circle cx="243" cy="212" r="13.959" fill="url(#otis-sheet-disgust-iris)"/>
+        <circle cx="243" cy="212" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="243" cy="212" r="6.28155" fill="#120c0a"/>
+        
+        <circle cx="238.11435" cy="206.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="247.1877" cy="216.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z" fill="url(#otis-sheet-disgust-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="195.579" width="50.3" height="13.994699999999998" fill="url(#otis-sheet-disgust-fur)" />
+      </g>
+      <path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,202.7211 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,4) rotate(8,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-6) rotate(-2,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,301 q9,10 18,0 q9,-10 18,0 q9,10 18,0" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M188,305 Q184,333 200,337 Q216,333 212,305Z" fill="#e2797f" stroke="#26262c" stroke-width="2.5"/>
+              <path d="M200,311 v18" stroke="#a63d43" stroke-width="2" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,313)"><g filter="url(#otis-sheet-disgust-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-disgust-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Disgusted</text></g><g transform="translate(660,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: In love</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-love-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-love-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-love-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-love-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-love-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-love-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-love-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-love-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-love-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-love-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-love-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-love-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-love-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-love-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-love-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-love-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-love-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-love-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-love-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-5,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-love-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-love-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-love-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-love-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-5,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-love-fur)" filter="url(#otis-sheet-love-sh2)"/>
+    <g clip-path="url(#otis-sheet-love-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-love-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-5,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-love-fur2)" filter="url(#otis-sheet-love-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-love-nose)" filter="url(#otis-sheet-love-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.49500000000000005" filter="url(#otis-sheet-love-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M142,245 l6,10 M152,243 l6,10 M162,245 l6,10 M258,245 l-6,10 M248,243 l-6,10 M238,245 l-6,10"/></g><path transform="translate(300,172.2) scale(1.6)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.95" filter="url(#otis-sheet-love-sh3)"/><path transform="translate(334,141.4) scale(1)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.8" filter="url(#otis-sheet-love-sh3)"/><path transform="translate(92,154.6) scale(1.2)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.85" filter="url(#otis-sheet-love-sh3)"/><path transform="translate(280,117) scale(0.8)" d="M0,10 C-14,-4 -8,-16 0,-8 C8,-16 14,-4 0,10Z" fill="#e8476b" opacity="0.7" filter="url(#otis-sheet-love-sh3)"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-5,200,313)"><defs><linearGradient id="otis-sheet-love-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-love-eyeL"><path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z"/></clipPath>
+      <path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z" fill="#fbfaf6" filter="url(#otis-sheet-love-sh3)"/>
+      <g clip-path="url(#otis-sheet-love-eyeL)">
+        <circle cx="161" cy="212" r="13.959" fill="url(#otis-sheet-love-iris)"/>
+        <circle cx="161" cy="212" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="212" r="9.07335" fill="#120c0a"/>
+        <path d="M161,220.166015 C146.48264,206.55599 157.37066,195.66797 161,207.463325 C164.62934,195.66797 175.51736,206.55599 161,220.166015Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="156.11435" cy="206.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="216.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z" fill="url(#otis-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="193.6755" width="50.3" height="13.994699999999998" fill="url(#otis-sheet-love-fur)" />
+      </g>
+      <path d="M140.85,214.33245 Q151.425,197.0106 159.885,199.009275 Q176.805,201.00795 183.15,213.666225 Q172.575,227.65695 162,226.990725 Q151.425,227.65695 140.85,214.33245Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,201.00795 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-love-eyeR"><path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z"/></clipPath>
+      <path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z" fill="#fbfaf6" filter="url(#otis-sheet-love-sh3)"/>
+      <g clip-path="url(#otis-sheet-love-eyeR)">
+        <circle cx="239" cy="212" r="13.959" fill="url(#otis-sheet-love-iris)"/>
+        <circle cx="239" cy="212" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="212" r="9.07335" fill="#120c0a"/>
+        <path d="M239,220.166015 C224.48264,206.55599 235.37066,195.66797 239,207.463325 C242.62934,195.66797 253.51736,206.55599 239,220.166015Z" fill="#e8476b" opacity="0.9"/>
+        <circle cx="234.11435" cy="206.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="216.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z" fill="url(#otis-sheet-love-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="193.6755" width="50.3" height="13.994699999999998" fill="url(#otis-sheet-love-fur)" />
+      </g>
+      <path d="M216.85,214.33245 Q227.425,197.0106 240.115,199.009275 Q252.805,201.00795 259.15,213.666225 Q248.575,227.65695 238,226.990725 Q227.425,227.65695 216.85,214.33245Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,201.00795 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-6,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(6,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M179,301 Q200,319 221,301" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-5,200,313)"><g filter="url(#otis-sheet-love-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-love-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(182,361) rotate(12) scale(0.9)" filter="url(#otis-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-love-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(218,361) rotate(-12) scale(0.9)" filter="url(#otis-sheet-love-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-love-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">In love</text></g><g transform="translate(980,950)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Embarrassed</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-embarrassed-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-embarrassed-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-embarrassed-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-embarrassed-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-embarrassed-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-embarrassed-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-embarrassed-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-embarrassed-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-embarrassed-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-embarrassed-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-embarrassed-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-embarrassed-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-embarrassed-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-embarrassed-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-embarrassed-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-embarrassed-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-embarrassed-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-embarrassed-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-embarrassed-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(4,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-embarrassed-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-embarrassed-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-embarrassed-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-embarrassed-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(4,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-embarrassed-fur)" filter="url(#otis-sheet-embarrassed-sh2)"/>
+    <g clip-path="url(#otis-sheet-embarrassed-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-embarrassed-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(4,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-embarrassed-fur2)" filter="url(#otis-sheet-embarrassed-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-embarrassed-nose)" filter="url(#otis-sheet-embarrassed-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><g opacity="0.55" filter="url(#otis-sheet-embarrassed-soft)"><ellipse cx="154" cy="251" rx="26" ry="12" fill="#f06a7a"/><ellipse cx="246" cy="251" rx="26" ry="12" fill="#f06a7a"/></g><g stroke="#c84a5a" stroke-width="2" opacity="0.5"><path d="M142,245 l6,10 M152,243 l6,10 M162,245 l6,10 M258,245 l-6,10 M248,243 l-6,10 M238,245 l-6,10"/></g><g fill="#7fc4ff" stroke="#3d8fd6" stroke-width="1.5"><path d="M257.8,169.88 Q264.8,141.88 271.8,169.88 Q264.8,181.88 257.8,169.88Z"/><path d="M280.8,183.88 Q284.8,165.88 288.8,183.88 Q284.8,191.88 280.8,183.88Z" opacity="0.8"/></g>
+      <ellipse cx="262.8" cy="163.88" rx="2" ry="4" fill="#fff" opacity="0.7"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(4,200,313)"><defs><linearGradient id="otis-sheet-embarrassed-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-embarrassed-eyeL"><path d="M140.85,214.5228 Q151.425,194.7264 159.885,197.0106 Q176.805,199.2948 183.15,213.7614 Q172.575,229.7508 162,228.9894 Q151.425,229.7508 140.85,214.5228Z"/></clipPath>
+      <path d="M140.85,214.5228 Q151.425,194.7264 159.885,197.0106 Q176.805,199.2948 183.15,213.7614 Q172.575,229.7508 162,228.9894 Q151.425,229.7508 140.85,214.5228Z" fill="#fbfaf6" filter="url(#otis-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#otis-sheet-embarrassed-eyeL)">
+        <circle cx="169" cy="216" r="13.959" fill="url(#otis-sheet-embarrassed-iris)"/>
+        <circle cx="169" cy="216" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="169" cy="216" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="164.11435" cy="210.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="173.1877" cy="220.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.5228 Q151.425,194.7264 159.885,197.0106 Q176.805,199.2948 183.15,213.7614 Q172.575,229.7508 162,228.9894 Q151.425,229.7508 140.85,214.5228Z" fill="url(#otis-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="191.772" width="50.3" height="9.0456" fill="url(#otis-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M140.85,214.5228 Q151.425,194.7264 159.885,197.0106 Q176.805,199.2948 183.15,213.7614 Q172.575,229.7508 162,228.9894 Q151.425,229.7508 140.85,214.5228Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,199.2948 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-embarrassed-eyeR"><path d="M216.85,214.5228 Q227.425,194.7264 240.115,197.0106 Q252.805,199.2948 259.15,213.7614 Q248.575,229.7508 238,228.9894 Q227.425,229.7508 216.85,214.5228Z"/></clipPath>
+      <path d="M216.85,214.5228 Q227.425,194.7264 240.115,197.0106 Q252.805,199.2948 259.15,213.7614 Q248.575,229.7508 238,228.9894 Q227.425,229.7508 216.85,214.5228Z" fill="#fbfaf6" filter="url(#otis-sheet-embarrassed-sh3)"/>
+      <g clip-path="url(#otis-sheet-embarrassed-eyeR)">
+        <circle cx="247" cy="216" r="13.959" fill="url(#otis-sheet-embarrassed-iris)"/>
+        <circle cx="247" cy="216" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="247" cy="216" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="242.11435" cy="210.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="251.1877" cy="220.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.5228 Q227.425,194.7264 240.115,197.0106 Q252.805,199.2948 259.15,213.7614 Q248.575,229.7508 238,228.9894 Q227.425,229.7508 216.85,214.5228Z" fill="url(#otis-sheet-embarrassed-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="191.772" width="50.3" height="9.0456" fill="url(#otis-sheet-embarrassed-fur)" />
+      </g>
+      <path d="M216.85,214.5228 Q227.425,194.7264 240.115,197.0106 Q252.805,199.2948 259.15,213.7614 Q248.575,229.7508 238,228.9894 Q227.425,229.7508 216.85,214.5228Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,199.2948 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-4) rotate(-10,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,-4) rotate(10,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M189.5,307 Q200,301 210.5,307" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <ellipse cx="200" cy="312" rx="9" ry="4" fill="#26262c" opacity="0.5"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(4,200,313)"><g filter="url(#otis-sheet-embarrassed-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-embarrassed-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(129.8,265) rotate(14) scale(0.95)" filter="url(#otis-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-embarrassed-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g><g transform="translate(270.2,265) rotate(-14) scale(0.95)" filter="url(#otis-sheet-embarrassed-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-embarrassed-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Embarrassed</text></g><g transform="translate(20,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Confused</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-confused-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-confused-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-confused-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-confused-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-confused-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-confused-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-confused-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-confused-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-confused-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-confused-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-confused-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-confused-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-confused-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-confused-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-confused-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-confused-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-confused-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-confused-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-confused-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(7,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-confused-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-confused-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-confused-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-confused-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(7,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-confused-fur)" filter="url(#otis-sheet-confused-sh2)"/>
+    <g clip-path="url(#otis-sheet-confused-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-confused-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(7,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-confused-fur2)" filter="url(#otis-sheet-confused-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-confused-nose)" filter="url(#otis-sheet-confused-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><text x="312" y="163.4" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="64" fill="#d94b5a" stroke="#fff" stroke-width="4" paint-order="stroke" transform="rotate(12,312,163.4)">?</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(7,200,313)"><defs><linearGradient id="otis-sheet-confused-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-confused-eyeL"><path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z"/></clipPath>
+      <path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z" fill="#fbfaf6" filter="url(#otis-sheet-confused-sh3)"/>
+      <g clip-path="url(#otis-sheet-confused-eyeL)">
+        <circle cx="156" cy="210" r="13.959" fill="url(#otis-sheet-confused-iris)"/>
+        <circle cx="156" cy="210" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="156" cy="210" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="151.11435" cy="204.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="160.1877" cy="214.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z" fill="url(#otis-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M140.85,214.71315 Q151.425,192.4422 159.885,195.011925 Q176.805,197.58165 183.15,213.856575 Q172.575,231.84465 162,230.988075 Q151.425,231.84465 140.85,214.71315Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,197.58165 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-confused-eyeR"><path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z"/></clipPath>
+      <path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z" fill="#fbfaf6" filter="url(#otis-sheet-confused-sh3)"/>
+      <g clip-path="url(#otis-sheet-confused-eyeR)">
+        <circle cx="234" cy="210" r="13.959" fill="url(#otis-sheet-confused-iris)"/>
+        <circle cx="234" cy="210" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="234" cy="210" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="229.11435" cy="204.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="238.1877" cy="214.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z" fill="url(#otis-sheet-confused-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        
+      </g>
+      <path d="M216.85,214.71315 Q227.425,192.4422 240.115,195.011925 Q252.805,197.58165 259.15,213.856575 Q248.575,231.84465 238,230.988075 Q227.425,231.84465 216.85,214.71315Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,197.58165 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-12) rotate(6,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,4) rotate(-4,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,309 Q197,301 218,307" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(7,200,313)"><g filter="url(#otis-sheet-confused-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-confused-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(236,315) rotate(-30) scale(1)" filter="url(#otis-sheet-confused-sh1)">
+    <ellipse rx="26" ry="30" fill="url(#otis-sheet-confused-fur)"/>
+    <g fill="#a2a3a9"><circle cx="-14" cy="-20" r="8"/><circle cx="0" cy="-26" r="8"/><circle cx="14" cy="-20" r="8"/><circle cx="24" cy="-4" r="7"/></g>
+    <g fill="#808187" opacity="0.5"><ellipse cx="0" cy="4" rx="12" ry="9"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Confused</text></g><g transform="translate(340,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Smug</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-smug-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-smug-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-smug-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-smug-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-smug-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-smug-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-smug-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-smug-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-smug-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-smug-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-smug-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-smug-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-smug-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-smug-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-smug-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-smug-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-smug-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-smug-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-smug-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-4,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-smug-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-smug-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-smug-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-smug-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-4,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-smug-fur)" filter="url(#otis-sheet-smug-sh2)"/>
+    <g clip-path="url(#otis-sheet-smug-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-smug-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-4,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-smug-fur2)" filter="url(#otis-sheet-smug-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-smug-nose)" filter="url(#otis-sheet-smug-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-4,200,313)"><defs><linearGradient id="otis-sheet-smug-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-smug-eyeL"><path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z"/></clipPath>
+      <path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z" fill="#fbfaf6" filter="url(#otis-sheet-smug-sh3)"/>
+      <g clip-path="url(#otis-sheet-smug-eyeL)">
+        <circle cx="164" cy="215" r="13.959" fill="url(#otis-sheet-smug-iris)"/>
+        <circle cx="164" cy="215" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="164" cy="215" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="159.11435" cy="209.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="168.1877" cy="219.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z" fill="url(#otis-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="195.579" width="50.3" height="16.2789" fill="url(#otis-sheet-smug-fur)" />
+      </g>
+      <path d="M140.85,214.1421 Q151.425,199.2948 159.885,201.00795 Q176.805,202.7211 183.15,213.57105 Q172.575,225.5631 162,224.99205 Q151.425,225.5631 140.85,214.1421Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,202.7211 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-smug-eyeR"><path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z"/></clipPath>
+      <path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z" fill="#fbfaf6" filter="url(#otis-sheet-smug-sh3)"/>
+      <g clip-path="url(#otis-sheet-smug-eyeR)">
+        <circle cx="242" cy="215" r="13.959" fill="url(#otis-sheet-smug-iris)"/>
+        <circle cx="242" cy="215" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="242" cy="215" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="237.11435" cy="209.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="246.1877" cy="219.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z" fill="url(#otis-sheet-smug-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="195.579" width="50.3" height="16.2789" fill="url(#otis-sheet-smug-fur)" />
+      </g>
+      <path d="M216.85,214.1421 Q227.425,199.2948 240.115,201.00795 Q252.805,202.7211 259.15,213.57105 Q248.575,225.5631 238,224.99205 Q227.425,225.5631 216.85,214.1421Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,202.7211 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,-8) rotate(10,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(0,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,307 Q206,313 224,293" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M215,301 Q224,297 228.5,289" stroke="#26262c" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-4,200,313)"><g filter="url(#otis-sheet-smug-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-smug-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Smug</text></g><g transform="translate(660,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Bored</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-bored-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-bored-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-bored-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-bored-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-bored-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-bored-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-bored-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-bored-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-bored-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-bored-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-bored-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-bored-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-bored-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-bored-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-bored-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-bored-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-bored-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-bored-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-bored-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(6,200,313)"><g transform="translate(144.2,169.64) rotate(-26)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-bored-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-bored-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(26)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-bored-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-bored-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(6,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-bored-fur)" filter="url(#otis-sheet-bored-sh2)"/>
+    <g clip-path="url(#otis-sheet-bored-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-bored-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(6,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-bored-fur2)" filter="url(#otis-sheet-bored-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-bored-nose)" filter="url(#otis-sheet-bored-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><text x="300" y="181" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#d94b5a" opacity="0.7">z</text><text x="320" y="154.6" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#d94b5a" opacity="0.6">z</text></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(6,200,313)"><defs><linearGradient id="otis-sheet-bored-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-bored-eyeL"><path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z"/></clipPath>
+      <path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z" fill="#fbfaf6" filter="url(#otis-sheet-bored-sh3)"/>
+      <g clip-path="url(#otis-sheet-bored-eyeL)">
+        <circle cx="167" cy="214" r="13.959" fill="url(#otis-sheet-bored-iris)"/>
+        <circle cx="167" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="167" cy="214" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="162.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="171.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z" fill="url(#otis-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="197.4825" width="50.3" height="15.5175" fill="url(#otis-sheet-bored-fur)" />
+      </g>
+      <path d="M140.85,213.95175 Q151.425,201.579 159.885,203.00662499999999 Q176.805,204.43425 183.15,213.475875 Q172.575,223.46925 162,222.99337500000001 Q151.425,223.46925 140.85,213.95175Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,204.43425 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-bored-eyeR"><path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z"/></clipPath>
+      <path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z" fill="#fbfaf6" filter="url(#otis-sheet-bored-sh3)"/>
+      <g clip-path="url(#otis-sheet-bored-eyeR)">
+        <circle cx="245" cy="214" r="13.959" fill="url(#otis-sheet-bored-iris)"/>
+        <circle cx="245" cy="214" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="245" cy="214" r="6.9795" fill="#120c0a"/>
+        
+        <circle cx="240.11435" cy="208.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="249.1877" cy="218.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z" fill="url(#otis-sheet-bored-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="197.4825" width="50.3" height="15.5175" fill="url(#otis-sheet-bored-fur)" />
+      </g>
+      <path d="M216.85,213.95175 Q227.425,201.579 240.115,203.00662499999999 Q252.805,204.43425 259.15,213.475875 Q248.575,223.46925 238,222.99337500000001 Q227.425,223.46925 216.85,213.95175Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,204.43425 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,2) rotate(-2,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,2) rotate(2,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M182,305 L218,305" stroke="#26262c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(6,200,313)"><g filter="url(#otis-sheet-bored-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-bored-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Bored</text></g><g transform="translate(980,1370)"><rect width="300" height="360" rx="18" fill="#fff"/><svg x="0" y="0" width="300" height="360" viewBox="0 0 400 480">
+  <title>Otis the Raccoon: Determined</title>
+  
+  <defs>
+    <radialGradient id="otis-sheet-determined-fur" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#a8a9af"/><stop offset="0.65" stop-color="#8c8d93"/><stop offset="1" stop-color="#66676d"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-determined-fur2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e9eaee"/><stop offset="1" stop-color="#c1c2c6"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-determined-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9e9fa5"/><stop offset="1" stop-color="#6e6f75"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-determined-earIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3b9a6"/><stop offset="1" stop-color="#b8695a"/>
+    </linearGradient>
+    <linearGradient id="otis-sheet-determined-outfit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e95b6a"/><stop offset="1" stop-color="#9c2f3b"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-determined-iris" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#96cb78"/><stop offset="0.7" stop-color="#5a8f3c"/><stop offset="1" stop-color="#144900"/>
+    </radialGradient>
+    <radialGradient id="otis-sheet-determined-nose" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6c6c72"/><stop offset="1" stop-color="#26262c"/>
+    </radialGradient>
+    <linearGradient id="otis-sheet-determined-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otis-sheet-determined-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f4c9ce"/><stop offset="1" stop-color="#e68a94"/>
+    </radialGradient>
+    <filter id="otis-sheet-determined-sh1" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#26262c" flood-opacity="0.28"/></filter>
+    <filter id="otis-sheet-determined-sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-determined-sh3" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#26262c" flood-opacity="0.35"/></filter>
+    <filter id="otis-sheet-determined-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="otis-sheet-determined-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <clipPath id="otis-sheet-determined-clipHead"><ellipse cx="200" cy="225" rx="90" ry="88"/></clipPath>
+  </defs>
+  <g class="layer" data-depth="0"><rect width="400" height="480" fill="url(#otis-sheet-determined-bg)"/>
+    <ellipse cx="200" cy="255" rx="150" ry="170" fill="#eeaeb5" opacity="0.6"/></g>
+  <g class="layer" data-depth="1"><g>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="#de616e" filter="url(#otis-sheet-determined-sh2)"/>
+    <path d="M68,500 C68,329 130,287 200,287 C270,287 332,329 332,500Z" fill="url(#otis-sheet-determined-rim)" opacity="0.5"/>
+    <path d="M154,283 Q200,343 246,283" fill="url(#otis-sheet-determined-fur)"/>
+  </g></g>
+  <g class="layer" data-depth="2"><g transform="rotate(-3,200,313)"><g transform="translate(144.2,169.64) rotate(-16)">
+          <path d="M-40,28 Q-20,-49 -2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-determined-ear)"/>
+          <path d="M-22,24 Q-10,-35 -1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-determined-earIn)" opacity="0.9"/>
+        </g><g transform="translate(255.8,169.64) rotate(16)">
+          <path d="M-40,28 Q-20,-49 2,-70 Q24,-42 40,30 Z" fill="url(#otis-sheet-determined-ear)"/>
+          <path d="M-22,24 Q-10,-35 1,-47.6 Q16,-31.5 22,26 Z" fill="url(#otis-sheet-determined-earIn)" opacity="0.9"/>
+        </g></g></g>
+  <g class="layer" data-depth="3"><g transform="rotate(-3,200,313)">
+    <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-determined-fur)" filter="url(#otis-sheet-determined-sh2)"/>
+    <g clip-path="url(#otis-sheet-determined-clipHead)"><path d="M117.2,195 Q160,181 200,209 Q240,181 282.8,195 Q272,249 228,245 Q200,231 172,245 Q128,249 117.2,195Z" fill="#26262c" opacity="0.85"/>
+              <path d="M174,165 Q200,153 226,165 L210,197 L190,197Z" fill="#dfe0e4" opacity="0.9"/>
+      <path d="M290,225L289.2,236.5L286.9,247.8L286.5,260L277.9,269L274.3,280.7L263.6,287.2L257,297.6L245,301.2L234.4,306.3L223.3,310L211.7,312.2L200,313L188.3,312.2L176.7,310L165.6,306.3L153.2,304.3L145.2,294.8L133.8,289.7L128.6,278.6L118.9,270.8L116.9,258.7L113.1,247.8L110.8,236.5L110,225L110.8,213.5L113.1,202.2L116.9,191.3L122.1,181L128.6,171.4L136.4,162.8L145.2,155.2L155,148.8L165.6,143.7L176.7,140L188.3,137.8L200,137L211.7,137.8L223.3,140L234.4,143.7L245,148.8L254.8,155.2L263.6,162.8L271.4,171.4L277.9,181L283.1,191.3L286.9,202.2L289.2,213.5Z" fill="url(#otis-sheet-determined-rim)" opacity="0.5"/>
+    </g>
+    
+  </g></g>
+  <g class="layer" data-depth="4"><g transform="rotate(-3,200,313)"><path d="M148,253 Q200,235 252,253 Q244,317 200,323 Q156,317 148,253Z" fill="url(#otis-sheet-determined-fur2)" filter="url(#otis-sheet-determined-sh3)"/><path d="M184,247 Q200,239 216,247 Q212,265 200,269 Q188,265 184,247Z" fill="url(#otis-sheet-determined-nose)" filter="url(#otis-sheet-determined-sh3)"/>
+            <ellipse cx="194" cy="249" rx="4" ry="2.5" fill="#fff" opacity="0.5"/>
+            <path d="M200,267 v12" stroke="#26262c" stroke-width="2.5" opacity="0.6"/><path transform="translate(248,195)" d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z" fill="#fff" opacity="0.95"/></g></g>
+  <g class="layer" data-depth="5"><g transform="rotate(-3,200,313)"><defs><linearGradient id="otis-sheet-determined-lidShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262c" stop-opacity="0.6"/><stop offset="0.35" stop-color="#26262c" stop-opacity="0"/></linearGradient></defs><g class="eye">
+      <clipPath id="otis-sheet-determined-eyeL"><path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z"/></clipPath>
+      <path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z" fill="#fbfaf6" filter="url(#otis-sheet-determined-sh3)"/>
+      <g clip-path="url(#otis-sheet-determined-eyeL)">
+        <circle cx="161" cy="212" r="13.959" fill="url(#otis-sheet-determined-iris)"/>
+        <circle cx="161" cy="212" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="161" cy="212" r="6.630525" fill="#120c0a"/>
+        
+        <circle cx="156.11435" cy="206.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="165.1877" cy="216.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z" fill="url(#otis-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="136.85" y="190.82025" width="50.3" height="10.853925" fill="url(#otis-sheet-determined-fur)" />
+      </g>
+      <path d="M140.85,214.617975 Q151.425,193.5843 159.885,196.0112625 Q176.805,198.438225 183.15,213.8089875 Q172.575,230.797725 162,229.9887375 Q151.425,230.797725 140.85,214.617975Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M142.965,198.438225 q-10,-4 -14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><g class="eye">
+      <clipPath id="otis-sheet-determined-eyeR"><path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z"/></clipPath>
+      <path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z" fill="#fbfaf6" filter="url(#otis-sheet-determined-sh3)"/>
+      <g clip-path="url(#otis-sheet-determined-eyeR)">
+        <circle cx="239" cy="212" r="13.959" fill="url(#otis-sheet-determined-iris)"/>
+        <circle cx="239" cy="212" r="13.959" fill="none" stroke="#0a3f00" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="239" cy="212" r="6.630525" fill="#120c0a"/>
+        
+        <circle cx="234.11435" cy="206.4164" r="3.90852" fill="#fff" opacity="0.9"/>
+        <circle cx="243.1877" cy="216.88565" r="1.67508" fill="#fff" opacity="0.6"/>
+        <!-- upper shadow from lid -->
+        <path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z" fill="url(#otis-sheet-determined-lidShade)" opacity="0.35"/>
+        <!-- lid -->
+        <rect x="212.85" y="190.82025" width="50.3" height="10.853925" fill="url(#otis-sheet-determined-fur)" />
+      </g>
+      <path d="M216.85,214.617975 Q227.425,193.5843 240.115,196.0112625 Q252.805,198.438225 259.15,213.8089875 Q248.575,230.797725 238,229.9887375 Q227.425,230.797725 216.85,214.617975Z" fill="none" stroke="#26262c" stroke-width="2.4" opacity="0.85"/>
+      <path d="M257.035,198.438225 q10,-4 14,-1" stroke="#26262c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </g><path d="M147,183 Q162,173 177,181" transform="translate(0,6) rotate(10,162,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M223,183 Q238,173 253,181" transform="translate(0,6) rotate(-10,238,179)" stroke="#26262c" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.92"/><path d="M173,301 Q200,321 227,295 Q200,309 173,301Z" fill="#fff" stroke="#26262c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M188,305 v6 M200,306 v7 M212,304 v6" stroke="#26262c" stroke-width="1.5" opacity="0.6"/></g></g>
+  <g class="layer" data-depth="6"><g transform="rotate(-3,200,313)"><g filter="url(#otis-sheet-determined-sh1)">
+        <path d="M111.8,173 Q110,107 200,93 Q290,107 288.2,173 Q200,147 111.8,173Z" fill="url(#otis-sheet-determined-outfit)"/>
+        <path d="M108.2,181 Q200,151 291.8,181 L288.2,161 Q200,133 111.8,161Z" fill="#bb2d3c"/>
+        <g stroke="#a21423" stroke-width="2" opacity="0.4"><path d="M140,147 q-6,-30 -7.5,-40"/><path d="M160,147 q-4,-30 -5,-40"/><path d="M180,147 q-2,-30 -2.5,-40"/><path d="M200,147 q0,-30 0,-40"/><path d="M220,147 q2,-30 2.5,-40"/><path d="M240,147 q4,-30 5,-40"/><path d="M260,147 q6,-30 7.5,-40"/></g>
+        <circle cx="200" cy="93" r="12" fill="#dfe0e4"/>
+      </g></g></g>
+  <g class="layer" data-depth="7"><g transform="translate(320,245) rotate(12)" filter="url(#otis-sheet-determined-sh1)">
+    <rect x="-24" y="-26" width="48" height="52" rx="18" fill="url(#otis-sheet-determined-fur)"/>
+    <g stroke="#5f6066" stroke-width="2.5" fill="none" opacity="0.6"><path d="M-14,-10 q6,-6 12,0 M-2,-10 q6,-6 12,0 M-8,4 q6,-6 12,0"/></g>
+  </g></g>
+</svg>
+      <text x="150" y="388" text-anchor="middle" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="22" fill="#2b2a33">Determined</text></g></svg>

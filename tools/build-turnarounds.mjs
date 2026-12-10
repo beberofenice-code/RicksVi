@@ -11,16 +11,16 @@ const NEUTRAL = EMOTIONS.find((e) => e.id === 'neutral');
 
 // Per-character body parameters. height: fraction of the tallest character.
 const BODY = {
-  rook:     { height: 0.86, heads: 3.2, shoulder: 0.62, hip: 0.56, belly: 0.1,  legs: 0.46, tail: 'bushy',    feet: 'paw',    outfit: 'jacket',     pants: '#3c4a6b', shoe: '#2a2a2e' },
-  bramble:  { height: 1.0,  heads: 3.0, shoulder: 0.98, hip: 0.95, belly: 0.9,  legs: 0.36, tail: 'stub',     feet: 'paw',    outfit: 'apron',      pants: '#5b4a3a', shoe: '#3a2a1e' },
-  pip:      { height: 0.76, heads: 2.8, shoulder: 0.6,  hip: 0.58, belly: 0.2,  legs: 0.44, tail: 'puff',     feet: 'bigpaw', outfit: 'overalls',   pants: '#f0a73b', shoe: null },
-  ottoline: { height: 0.72, heads: 2.6, shoulder: 0.82, hip: 0.86, belly: 0.6,  legs: 0.3,  tail: 'feathers', feet: 'talon',  outfit: 'cardigan',   pants: '#4a3a66', shoe: null },
-  dex:      { height: 0.82, heads: 3.0, shoulder: 0.66, hip: 0.6,  belly: 0.25, legs: 0.42, tail: 'ringed',   feet: 'paw',    outfit: 'hoodie',     pants: '#4a4a52', shoe: '#e9e2d6' },
-  sable:    { height: 0.94, heads: 3.4, shoulder: 0.58, hip: 0.64, belly: 0.05, legs: 0.5,  tail: 'tuft',     feet: 'hoof',   outfit: 'dress',      pants: '#d96b8a', shoe: null },
-  lorne:    { height: 0.97, heads: 3.3, shoulder: 0.84, hip: 0.66, belly: 0.1,  legs: 0.46, tail: 'bushy',    feet: 'boot',   outfit: 'longcoat',   pants: '#2a2f3c', shoe: '#1e2026' },
-  tad:      { height: 0.68, heads: 2.5, shoulder: 0.76, hip: 0.84, belly: 0.7,  legs: 0.3,  tail: 'none',     feet: 'webbed', outfit: 'waistcoat',  pants: '#4a3b2a', shoe: null },
-  cleo:     { height: 0.82, heads: 3.2, shoulder: 0.6,  hip: 0.62, belly: 0.05, legs: 0.48, tail: 'thin',     feet: 'paw',    outfit: 'turtleneck', pants: '#3b2d6b', shoe: '#1d1b22' },
-  hamish:   { height: 0.9,  heads: 2.9, shoulder: 0.98, hip: 1.0,  belly: 0.95, legs: 0.36, tail: 'curly',    feet: 'hoof',   outfit: 'suspenders', pants: '#5a5a4a', shoe: '#3a2a1e' },
+  alfie:     { height: 0.86, heads: 3.2, shoulder: 0.62, hip: 0.56, belly: 0.1,  legs: 0.46, tail: 'bushy',    feet: 'paw',    outfit: 'jacket',     pants: '#3c4a6b', shoe: '#2a2a2e' },
+  digby:  { height: 1.0,  heads: 3.0, shoulder: 0.98, hip: 0.95, belly: 0.9,  legs: 0.36, tail: 'stub',     feet: 'paw',    outfit: 'apron',      pants: '#5b4a3a', shoe: '#3a2a1e' },
+  poppy:      { height: 0.76, heads: 2.8, shoulder: 0.6,  hip: 0.58, belly: 0.2,  legs: 0.44, tail: 'puff',     feet: 'bigpaw', outfit: 'overalls',   pants: '#f0a73b', shoe: null },
+  juniper: { height: 0.72, heads: 2.6, shoulder: 0.82, hip: 0.86, belly: 0.6,  legs: 0.3,  tail: 'feathers', feet: 'talon',  outfit: 'cardigan',   pants: '#4a3a66', shoe: null },
+  otis:      { height: 0.82, heads: 3.0, shoulder: 0.66, hip: 0.6,  belly: 0.25, legs: 0.42, tail: 'ringed',   feet: 'paw',    outfit: 'hoodie',     pants: '#4a4a52', shoe: '#e9e2d6' },
+  saffron:    { height: 0.94, heads: 3.4, shoulder: 0.58, hip: 0.64, belly: 0.05, legs: 0.5,  tail: 'tuft',     feet: 'hoof',   outfit: 'dress',      pants: '#d96b8a', shoe: null },
+  ambrose:    { height: 0.97, heads: 3.3, shoulder: 0.84, hip: 0.66, belly: 0.1,  legs: 0.46, tail: 'bushy',    feet: 'boot',   outfit: 'longcoat',   pants: '#2a2f3c', shoe: '#1e2026' },
+  barnaby:      { height: 0.68, heads: 2.5, shoulder: 0.76, hip: 0.84, belly: 0.7,  legs: 0.3,  tail: 'none',     feet: 'webbed', outfit: 'waistcoat',  pants: '#4a3b2a', shoe: null },
+  marlowe:     { height: 0.82, heads: 3.2, shoulder: 0.6,  hip: 0.62, belly: 0.05, legs: 0.48, tail: 'thin',     feet: 'paw',    outfit: 'turtleneck', pants: '#3b2d6b', shoe: '#1d1b22' },
+  oswin:   { height: 0.9,  heads: 2.9, shoulder: 0.98, hip: 1.0,  belly: 0.95, legs: 0.36, tail: 'curly',    feet: 'hoof',   outfit: 'suspenders', pants: '#5a5a4a', shoe: '#3a2a1e' },
 };
 
 const VW = 380, VH = 780, GROUND = 710, MAXH = 560; // one view box
@@ -389,7 +389,7 @@ function turnaround(c) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${sw} ${sh}" width="${sw}" height="${sh}">
   <rect width="${sw}" height="${sh}" fill="#efe9dd"/>
   <text x="${pad}" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">${c.name} · ${c.species}</text>
-  <text x="${pad}" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Full-body turnaround · ${heads} heads tall · ${Math.round(m.b.height * 100)}% of Bramble's height · neutral pose</text>
+  <text x="${pad}" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Full-body turnaround · ${heads} heads tall · ${Math.round(m.b.height * 100)}% of Digby's height · neutral pose</text>
   ${body}</svg>`;
 }
 
@@ -406,7 +406,7 @@ function lineup() {
   <rect width="${sw}" height="${sh}" fill="#efe9dd"/>
   <line x1="${pad}" y1="${titleH + GROUND * scale}" x2="${sw - pad}" y2="${titleH + GROUND * scale}" stroke="#c9c2b4" stroke-width="2"/>
   <text x="${pad}" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Cast height lineup</text>
-  <text x="${pad}" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Front views to scale. Bramble sets the ceiling; Tad is the shortest.</text>
+  <text x="${pad}" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Front views to scale. Digby sets the ceiling; Barnaby is the shortest.</text>
   ${body}</svg>`;
 }
 

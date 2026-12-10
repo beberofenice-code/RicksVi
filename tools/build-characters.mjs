@@ -29,7 +29,7 @@ const mix = (a, b, t) => {
 // ---------- the cast ----------
 export const CAST = [
   {
-    id: 'rook', name: 'Rook', species: 'Fox', age: 27, pronouns: 'he/him',
+    id: 'alfie', name: 'Alfie', species: 'Fox', age: 27, pronouns: 'he/him',
     role: 'Bicycle courier and fixer. The one everybody calls when a plan goes sideways.',
     personality: 'Quick, charming, allergic to sitting still. Covers worry with jokes. Loyal past the point of sense.',
     human: 'Talks with his hands, taps his foot in queues, chews the end of pens, over-apologises when he is actually hurt.',
@@ -41,7 +41,7 @@ export const CAST = [
     accessory: 'scarf', eyeColor: '#c98a2b', eyeShape: 'almond', irisScale: 1,
   },
   {
-    id: 'bramble', name: 'Bramble', species: 'Bear', age: 46, pronouns: 'he/him',
+    id: 'digby', name: 'Digby', species: 'Bear', age: 46, pronouns: 'he/him',
     role: 'Runs the corner bakery. Opens at five, hums while kneading, remembers every regular\'s order.',
     personality: 'Slow to speak, impossible to rush, enormous patience with children and dough. Cries at weddings.',
     human: 'Pushes his glasses up with a floury knuckle, sighs before standing up, hugs with one arm because two feels like too much.',
@@ -53,7 +53,7 @@ export const CAST = [
     accessory: 'apron', eyeColor: '#4a3220', eyeShape: 'round', irisScale: 0.85,
   },
   {
-    id: 'pip', name: 'Pip', species: 'Rabbit', age: 19, pronouns: 'she/her',
+    id: 'poppy', name: 'Poppy', species: 'Rabbit', age: 19, pronouns: 'she/her',
     role: 'Self-taught inventor. Her workshop is a garage that smells of solder and carrot cake.',
     personality: 'Anxious optimist. Thinks in diagrams, speaks in run-on sentences, apologises to furniture she bumps into.',
     human: 'Bites her lip, pushes her goggles up when excited, bounces on her toes, counts on her fingers while planning.',
@@ -65,7 +65,7 @@ export const CAST = [
     accessory: 'goggles', eyeColor: '#6f4fa8', eyeShape: 'round', irisScale: 1.1,
   },
   {
-    id: 'ottoline', name: 'Professor Ottoline', species: 'Owl', age: 68, pronouns: 'she/her',
+    id: 'juniper', name: 'Professor Juniper', species: 'Owl', age: 68, pronouns: 'she/her',
     role: 'Retired professor, now town librarian. Knows where every book and every secret is shelved.',
     personality: 'Dry, precise, secretly sentimental. Treats gossip as primary-source research.',
     human: 'Peers over her spectacles, taps a finger on her beak when deciding, clears her throat before bad news.',
@@ -77,7 +77,7 @@ export const CAST = [
     accessory: 'spectacles', eyeColor: '#f2b23a', eyeShape: 'round', irisScale: 1.35,
   },
   {
-    id: 'dex', name: 'Dex', species: 'Raccoon', age: 24, pronouns: 'he/him',
+    id: 'otis', name: 'Otis', species: 'Raccoon', age: 24, pronouns: 'he/him',
     role: 'Street musician and part-time locksmith. Nobody is sure which pays the rent.',
     personality: 'Trickster with a soft centre. Flirts with everyone, commits to nobody, feeds the strays.',
     human: 'Spins a coin across his knuckles, grins before he lies, adjusts his beanie when caught out.',
@@ -89,7 +89,7 @@ export const CAST = [
     accessory: 'beanie', eyeColor: '#5a8f3c', eyeShape: 'almond', irisScale: 1,
   },
   {
-    id: 'sable', name: 'Sable', species: 'Deer', age: 31, pronouns: 'she/her',
+    id: 'saffron', name: 'Saffron', species: 'Deer', age: 31, pronouns: 'she/her',
     role: 'Florist. Arranges bouquets that say what people are too shy to.',
     personality: 'Graceful, romantic, stubborn in velvet gloves. Falls in love with ideas and places as easily as people.',
     human: 'Tucks a flower behind her ear, tilts her head when listening, hums under her breath, hides a smile behind a hand.',
@@ -101,9 +101,9 @@ export const CAST = [
     accessory: 'flower', eyeColor: '#5b3a24', eyeShape: 'almond', irisScale: 1.15, antlers: true,
   },
   {
-    id: 'lorne', name: 'Lorne', species: 'Wolf', age: 35, pronouns: 'he/him',
+    id: 'ambrose', name: 'Ambrose', species: 'Wolf', age: 35, pronouns: 'he/him',
     role: 'Night-shift security at the old mill. Reads poetry on the job and would deny it under oath.',
-    personality: 'Brooding, principled, fiercely private. Rook\'s rival and, eventually, his closest friend.',
+    personality: 'Brooding, principled, fiercely private. Alfie\'s rival and, eventually, his closest friend.',
     human: 'Folds his arms, stares a beat too long, rubs the back of his neck when embarrassed, speaks only after everyone else has.',
     flaw: 'Mistakes solitude for strength.',
     want: 'To be left alone.', need: 'To be known.',
@@ -113,7 +113,7 @@ export const CAST = [
     accessory: 'coat', eyeColor: '#d9b545', eyeShape: 'sharp', irisScale: 0.95,
   },
   {
-    id: 'tad', name: 'Tad', species: 'Frog', age: 29, pronouns: 'he/him',
+    id: 'barnaby', name: 'Barnaby', species: 'Frog', age: 29, pronouns: 'he/him',
     role: 'Food critic with a ferocious appetite and a three-star palate. Comic relief who is never only comic.',
     personality: 'Theatrical, generous, terrified of silence. Turns every meal into a performance.',
     human: 'Dabs his mouth with a napkin after one bite, kisses his fingers at good food, faints theatrically at bad news.',
@@ -125,7 +125,7 @@ export const CAST = [
     accessory: 'bowtie', eyeColor: '#f0a93b', eyeShape: 'round', irisScale: 1.3,
   },
   {
-    id: 'cleo', name: 'Cleo', species: 'Cat', age: 33, pronouns: 'she/her',
+    id: 'marlowe', name: 'Marlowe', species: 'Cat', age: 33, pronouns: 'she/her',
     role: 'Fashion designer with a tiny shop and enormous opinions.',
     personality: 'Sassy, exacting, loyal to a very short list. Pretends not to care, cares violently.',
     human: 'Inspects her claws while delivering verdicts, raises one eyebrow, drapes herself over chairs, tuts.',
@@ -137,7 +137,7 @@ export const CAST = [
     accessory: 'beret', eyeColor: '#4bb38f', eyeShape: 'sharp', irisScale: 1.05,
   },
   {
-    id: 'hamish', name: 'Hamish', species: 'Pig', age: 52, pronouns: 'he/him',
+    id: 'oswin', name: 'Oswin', species: 'Pig', age: 52, pronouns: 'he/him',
     role: 'Farmer and, by accident, mayor. Nobody else wanted the job and everybody trusts him with it.',
     personality: 'Big-hearted, blunt, allergic to paperwork. Laughs with his whole body. Cannot keep a secret.',
     human: 'Slaps his knee, hooks thumbs in his suspenders, wipes his brow with a handkerchief, points with his whole arm.',
@@ -821,8 +821,8 @@ function bible() {
     md += `![${c.name} neutral](./${c.id}/neutral.svg)\n\n`;
     md += `- **Age / pronouns:** ${c.age}, ${c.pronouns}\n- **Role:** ${c.role}\n- **Personality:** ${c.personality}\n- **Human habits:** ${c.human}\n- **Flaw:** ${c.flaw}\n- **Wants:** ${c.want}\n- **Needs:** ${c.need}\n- **Voice:** ${c.voice}\n- **Palette:** fur ${c.fur}, light fur ${c.fur2}, dark ${c.dark}, accent ${c.accent}\n- **Files:** [expression sheet](./${c.id}/sheet.svg), [full-body turnaround](./${c.id}/turnaround.svg), one SVG per reaction and per body view in \`characters/${c.id}/\`\n\n![${c.name} turnaround](./${c.id}/turnaround.svg)\n\n`;
   }
-  md += `## Full bodies\n\nEvery character also has a four-view turnaround (front, three-quarter, side, back) in a neutral standing pose, drawn with the same head rig scaled onto a chibi body of roughly three heads. Heights are relative to Bramble, the tallest: see [lineup.svg](./lineup.svg). Body builds, outfits, tails and feet are set per character in \`tools/build-turnarounds.mjs\`.\n\n![Cast lineup](./lineup.svg)\n\n`;
-  md += `## Relationships\n\n- **Rook and Lorne** start as rivals (courier vs. the guard who keeps catching him cutting through the mill yard) and become the closest friendship in the show.\n- **Bramble** is the town's quiet father figure. Pip rents his garage; he pretends not to notice when she blows the fuses.\n- **Ottoline** taught half the cast at school and still grades their decisions.\n- **Dex and Cleo** bicker like siblings. Cleo made his beanie. He will never admit it.\n- **Sable** is in love with the idea of Lorne. Lorne has not noticed. Everyone else has.\n- **Tad** reviews Bramble's bakery every single week and has never given it fewer than three stars.\n- **Hamish** runs the town meetings nobody attends and the harvest festival everybody does.\n`;
+  md += `## Full bodies\n\nEvery character also has a four-view turnaround (front, three-quarter, side, back) in a neutral standing pose, drawn with the same head rig scaled onto a chibi body of roughly three heads. Heights are relative to Digby, the tallest: see [lineup.svg](./lineup.svg). Body builds, outfits, tails and feet are set per character in \`tools/build-turnarounds.mjs\`.\n\n![Cast lineup](./lineup.svg)\n\n`;
+  md += `## Relationships\n\n- **Alfie and Ambrose** start as rivals (courier vs. the guard who keeps catching him cutting through the mill yard) and become the closest friendship in the show.\n- **Digby** is the town's quiet father figure. Poppy rents his garage; he pretends not to notice when she blows the fuses.\n- **Juniper** taught half the cast at school and still grades their decisions.\n- **Otis and Marlowe** bicker like siblings. Marlowe made his beanie. He will never admit it.\n- **Saffron** is in love with the idea of Ambrose. Ambrose has not noticed. Everyone else has.\n- **Barnaby** reviews Digby's bakery every single week and has never given it fewer than three stars.\n- **Oswin** runs the town meetings nobody attends and the harvest festival everybody does.\n`;
   return md;
 }
 
