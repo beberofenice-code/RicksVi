@@ -1,57 +1,30 @@
-# RicksVi — Unique Animal Cast in 3D Rick's Clips-Style Comedy Shorts
+# Pinoy Animated Shorts — Claude skill
 
-Ten original animal characters (`characters/`) brought to life inside **detailed, realistically lit Three.js PBR 3D worlds** rendered with **Remotion** (`720×1280`, `30 fps` CFR, Thin-Lens Bokeh Depth of Field, Selective HDR Bloom, ACES Filmic tone mapping, real 3D cast shadows, `-14.0 LUFS` audio, and Rick's Clips word-highlighted captions & comic stamps).
+Gumawa ng animated story shorts (YouTube Shorts, TikTok, Reels) para sa Pinoy audience, kasama si Claude:
+idea → fact-check → Taglish script → 2D characters sa 3D na mundo (nipa hut, barrio) → boses → sound effects → final video.
 
-## Verification Stills (720×1280, Three.js + Remotion)
+Make Filipino / Taglish animated story shorts with Claude, Three.js and Remotion.
 
-| London Eastcheap Street (Alfie & Digby) | Science Optics Stage (Juniper & Poppy) | Vegas Vdara Pool (Otis & Barnaby) |
-| :---: | :---: | :---: |
-| ![London Street](test_renders/01_london_street.jpg) | ![Science Stage](test_renders/02_science_stage.jpg) | ![Vegas Pool](test_renders/03_vegas_pool.jpg) |
+## Ano ang laman / What is inside
+- `SKILL.md` — ang skill mismo (binabasa ni Claude)
+- `MASTER_PROMPT.md` — i-copy at i-paste sa bagong Claude chat para simulan ang buong proseso
+- `references/` — workflow, story formula, camera, checks, light, Pinoy edition (08), voice + SFX + render (09)
+- `library/` — 20 kit characters + 6 Filipino characters (`PH_CAST.md`), sets, palette
+- `code/` — ang studio: characters, nipa hut + barrio set, camera, checkers, render scripts, tools
+  - Example video: `code/src/videos/02_fe_del_mundo` ("Basket ng Labahan", Dr. Fe del Mundo) — kumpleto ang
+    picture, timing at sound-effect cues. Walang kasamang voice file (gumawa ng sarili, tingnan ang `references/09`).
 
-## Quick Start (Three.js + Remotion 2D-in-3D Pipeline)
+## Paano i-install / How to install
+1. I-download ang zip. **Claude Code:** i-unzip para ang file ay nasa
+   `~/.claude/skills/pinoy-animated-shorts/SKILL.md`, tapos i-restart ang Claude Code.
+   **Claude.ai:** Settings → Capabilities → ON ang "Create and edit files" → Skills → Upload skill → piliin ang zip.
+2. Para mag-render sa sariling computer: Node.js LTS, Python 3.10+, ffmpeg.
+3. Buksan ang `MASTER_PROMPT.md`, i-copy lahat, at i-paste sa bagong chat. Si Claude na ang gagabay step by step.
 
-```bash
-# 1. Install dependencies, cut all 10 animal SVG rigs into public/cast/, and typecheck
-bash env-setup.sh
+Unang render: sa `code/` folder, `npm install`, tapos double-click `render.bat` (Windows) o `render.command` (Mac).
 
-# 2. Render the 3 canonical 720x1280 3D verification stills into test_renders/
-npm run stills:verify
-
-# 3. Export Episode 1 ("The Fryscraper") timeline & master -14.0 LUFS stereo audio mix
-npm run timeline:fryscraper
-npm run audio:fryscraper
-
-# (Optional) Generate ElevenLabs eleven_v4 voiceover + word timings:
-# python3 scripts/gen_voice_v4.py --text shorts/episodes/fryscraper/SCRIPT.md --out-dir voice/fryscraper
-# python3 audio/mix.py --timeline out/fryscraper/timeline.json --voice voice/fryscraper/voice.wav --out out/fryscraper/mix.wav
-
-# 4. Render per-shot chunks, stitch 720x1280 30fps CFR MP4, and run automated QA gate
-npm run render:fryscraper
-npm run qa:fryscraper
-```
-
-## Architecture Overview
-
-| Path | Description |
-|---|---|
-| `characters/` | The unique 10-character animal cast (`alfie`, `digby`, `poppy`, `juniper`, `otis`, `saffron`, `ambrose`, `barnaby`, `marlowe`, `oswin`), 16 SVG reactions each, full-body turnarounds, `cast.json`, and `CHARACTER_BIBLE.md` |
-| `scripts/build_cast_rigs.py` | Zero-dependency Python XML builder that cuts all 10 SVG characters into articulated parts (body, arms with shoulder pivots, legs with hip pivots, 16 expression heads with neck pivots) under `public/cast/` |
-| `src/characters/` | `AnimalRig2D.ts` (high-DPI `900×1350` 2D canvas billboard in 3D space with real 3D cast shadows & Bokeh depth), `castLoader.ts` (deterministic `delayRender` SVG loader), `poseSolver.ts` (walk cycles, micro-anim, beat reactions) |
-| `src/scenes/` | Procedural PBR textures & PMREM (`pbrTextures.ts`), two-pass Thin-Lens Bokeh DOF + Selective HDR Bloom + ACES (`postfx.tsx`), fast-paced Camera Director (`cameraDirector.ts`), 3D PBR worlds (`LondonStreetEnv.ts`, `ScienceStageEnv.ts`, `VegasPoolEnv.ts`), Episode 1 (`FryscraperShort.tsx`, `fryscraperStory.ts`), and `CastShowcase.tsx` |
-| `src/overlays/OverlayLayer.tsx` | Rick's Clips bold uppercase `1–3` word `PopCaptions` (yellow `#FFD23F` active word), `StampOverlay`, `FlashOverlay`, and `CameraHUD` |
-| `audio/mix.py` | BS.1770-4 (`-14.0 LUFS` / `-1.2 dBTP`) 48 kHz stereo mixer with original 104-BPM plucked score, voice ducking, and frame-synced SFX |
-| `scripts/` | `render.mjs`, `export_timeline.mjs`, `gen_voice_v4.py`, `make_review_grid.py`, `short_qa.py` |
-| `index.html` & `tools/` | Interactive 2.5D character gallery, portrait/turnaround generators, and legacy Nowhere Tales / Python prototype (`shorts/`) |
-
-## The Cast (`characters/CHARACTER_BIBLE.md`)
-
-- **Alfie** (Fox, 1.63m) — Bicycle courier & fixer
-- **Digby** (Bear, 1.90m) — Corner baker
-- **Poppy** (Rabbit, 1.44m) — Self-taught inventor
-- **Professor Juniper** (Owl, 1.37m) — Retired professor & librarian
-- **Otis** (Raccoon, 1.56m) — Street musician & locksmith
-- **Saffron** (Deer, 1.79m) — Florist
-- **Ambrose** (Wolf, 1.84m) — Night-shift security
-- **Barnaby** (Frog, 1.29m) — Theatrical food critic
-- **Marlowe** (Cat, 1.56m) — Fashion designer & shopkeeper
-- **Oswin** (Pig, 1.71m) — Farmer & accidental mayor
+## Credits / Licences
+- Built on the "animated-shorts-kit" starter kit (characters, grocery + downtown sets, camera, checkers).
+- Sound effects in `code/public/02_fe_del_mundo/sfx_sources/` are CC0 or CC BY from Openverse / Freesound.
+  **CC BY sounds must be credited** where you publish — the list is in `CREDITS.md` in that folder.
+- Fact used in the example: Dr. Fe del Mundo (1911–2011), National Scientist of the Philippines (1980).

@@ -1,17 +1,7 @@
-build/
-nowhere-hollow-cast.zip
-
-# shorts pipeline outputs
-shorts/rig/
-shorts/episodes/*/out/
-shorts/episodes/*/stills/
-__pycache__/
-
-# Three.js + Remotion 2D-in-3D pipeline build & render outputs
 node_modules/
-.remotion-bundle/
-public/cast/
 out/
-voice/
+.remotion-bundle/
+__pycache__/
 *.tmp.mp4
 .DS_Store
+.env
