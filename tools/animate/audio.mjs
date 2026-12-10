@@ -42,3 +42,16 @@ export function stinger(kind) {
     else { const f = 70 * Math.exp(-t * 3) + 38; ph += (2 * Math.PI * f) / SR; out[i] = (Math.sin(ph) + Math.sin(ph * 2.01) * 0.4 + (Math.random() * 2 - 1) * Math.exp(-t * 18) * 0.5) * Math.exp(-t * 2.6) * 0.8; } }
   return out;
 }
+
+export function sfx(kind) {
+  const d = { scream: 1.1, yelp: 0.35, whoosh: 0.5, thud: 0.4, boing: 0.5 }[kind] || 0.5, n = Math.floor(d * SR), out = new Float32Array(n);
+  let ph = 0, lp = 0;
+  for (let i = 0; i < n; i++) { const t = i / SR, p = t / d; let v = 0;
+    if (kind === 'scream') { const f = 520 + 380 * Math.sin(p * Math.PI) + Math.sin(t * 55) * 40; ph += (2 * Math.PI * f) / SR; v = (Math.sin(ph) + 0.5 * Math.sin(2 * ph) + 0.3 * Math.sin(3 * ph) + 0.2 * Math.sin(5 * ph)) * Math.min(1, t / 0.05) * (1 - p) * 0.5; }
+    else if (kind === 'yelp') { const f = 900 - 500 * p; ph += (2 * Math.PI * f) / SR; v = (Math.sin(ph) + 0.4 * Math.sin(2 * ph)) * Math.min(1, t / 0.02) * (1 - p) * 0.5; }
+    else if (kind === 'whoosh') { const w = Math.random() * 2 - 1; lp += (w - lp) * (0.05 + 0.3 * Math.sin(p * Math.PI)); v = lp * 3 * Math.sin(p * Math.PI) * 0.5; }
+    else if (kind === 'thud') { const f = 90 * Math.exp(-t * 12) + 40; ph += (2 * Math.PI * f) / SR; v = (Math.sin(ph) + (Math.random() * 2 - 1) * Math.exp(-t * 30) * 0.6) * Math.exp(-t * 7) * 0.9; }
+    else if (kind === 'boing') { const f = 220 + 180 * Math.exp(-t * 6) * Math.cos(t * 60); ph += (2 * Math.PI * f) / SR; v = Math.sin(ph) * Math.exp(-t * 5) * 0.5; }
+    out[i] = v; }
+  return out;
+}

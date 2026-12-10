@@ -6,8 +6,8 @@ import { SW, SH } from './scenery.mjs';
 const here = dirname(fileURLToPath(import.meta.url));
 const font = (f) => `data:font/woff2;base64,${readFileSync(join(here, 'fonts', f)).toString('base64')}`;
 
-export function stageHtml({ series, episode, timeline, art, backgrounds, props, cast }) {
-  const data = JSON.stringify({ series, episode: { id: episode.id, number: episode.number, title: episode.title, char: episode.char }, timeline, art, backgrounds, props, cast }).split('</').join('<\\/');
+export function stageHtml({ series, episode, timeline, art, backgrounds, props, cast, rigs = {} }) {
+  const data = JSON.stringify({ series, episode: { id: episode.id, number: episode.number, title: episode.title, char: episode.char }, timeline, art, backgrounds, props, cast, rigs }).split('</').join('<\\/');
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${episode.id}</title>
 <style>
 @font-face{font-family:'Baloo 2';font-weight:800;src:url(${font('baloo2-800.woff2')}) format('woff2')}
@@ -17,6 +17,8 @@ html,body{margin:0;background:#000;width:${SW}px;height:${SH}px;overflow:hidden}
 #cam{position:absolute;inset:0;transform-origin:50% 55%;will-change:transform}
 .full{position:absolute;inset:0}
 .full svg{width:${SW}px;height:${SH}px;display:block}
+#bg img{position:absolute;left:0;top:0;width:${SW}px;height:${SH}px}
+#bg img[data-depth="5"]{mix-blend-mode:overlay}
 #bg .bgl{transform-box:view-box}
 #char{position:absolute;left:0;top:0;transform-origin:50% 100%}
 #char svg{display:block}
@@ -26,6 +28,11 @@ html,body{margin:0;background:#000;width:${SW}px;height:${SH}px;overflow:hidden}
 .prop svg{width:${SW}px;height:${SH}px}
 .prop .peye{transform-box:fill-box;transform-origin:50% 50%}
 .prop.blink .peye{transform:scaleY(0.06)}
+.actor{position:absolute;left:0;top:0;transform-origin:50% 100%}
+.actor svg{display:block;overflow:visible}
+.actor .part{transform-box:view-box}
+.actor .eye{transform-box:fill-box;transform-origin:50% 50%}
+.actor.blink .eye{transform:scaleY(0.08)}
 #vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%);pointer-events:none}
 #dark{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 25%,rgba(5,3,10,.85) 80%);opacity:0}
 #flash{position:absolute;inset:0;background:#fff;opacity:0}
@@ -49,6 +56,7 @@ html,body{margin:0;background:#000;width:${SW}px;height:${SH}px;overflow:hidden}
     <div id="bg" class="full"></div>
     <div id="pback" class="prop"></div>
     <div id="char"></div>
+    <div id="actors"></div>
     <div id="pfront" class="prop"></div>
     <div id="dark"></div>
   </div>
@@ -70,7 +78,7 @@ html,body{margin:0;background:#000;width:${SW}px;height:${SH}px;overflow:hidden}
   let cur = { bg: null, char: null, pb: null, pf: null, card: null };
   $('wm').textContent = D.series.title;
 
-  function setBg(id){ if (cur.bg === id) return; cur.bg = id; $('bg').innerHTML = D.backgrounds[id] || ''; }
+  function setBg(id){ if (cur.bg === id) return; cur.bg = id; const layers = D.backgrounds[id] || []; $('bg').innerHTML = layers.map(l => '<img class="bgl" data-depth="' + l.depth + '" src="' + l.src + '">').join(''); }
   function setChar(key){ if (cur.char === key) return; cur.char = key; const [c, mode, expr] = key.split('|'); const svg = mode === 'body' ? D.art[c].body : D.art[c].bust[expr]; $('char').innerHTML = svg || ''; }
   function setProp(slot, id){ const el = $(slot); const k = slot + ':' + (id||''); if (cur[slot] === k) return; cur[slot] = k; el.innerHTML = id ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">' + D.props[id].svg + '</svg>' : ''; el.dataset.anim = id ? D.props[id].anim : 'none'; }
   function setCard(s, p, t){
@@ -86,6 +94,69 @@ html,body{margin:0;background:#000;width:${SW}px;height:${SH}px;overflow:hidden}
     who.style.opacity = pop;
   }
 
+  // ---- actors ----
+  const actors = {};
+  function actorEl(id){ if (actors[id]) return actors[id]; const el = document.createElement('div'); el.className = 'actor'; el.id = 'actor-' + id; $('actors').appendChild(el); actors[id] = { el, view: null, head: null }; return actors[id]; }
+  function setActorView(a, id, view, headKey){
+    const rig = D.rigs[id];
+    if (a.view !== view) { a.view = view; a.head = null; a.el.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 780">' + rig.views[view] + '<g class="headslot"></g></svg>'; }
+    if (a.head !== headKey) { a.head = headKey; const h = rig.head; const slot = a.el.querySelector('.headslot');
+      const [kind, expr] = headKey.split(':'); const squash = view === 'three-quarter' ? h.threeQuarter.squash : 1, dx = view === 'three-quarter' ? h.threeQuarter.dx : view === 'side' ? 4 : 0;
+      slot.setAttribute('transform', 'translate(' + (h.x + dx) + ',' + h.y + ') scale(' + (h.s * squash) + ',' + h.s + ') translate(' + (-h.cx) + ',' + (-h.chin) + ')');
+      slot.innerHTML = kind === 'front' ? rig.heads.front[expr] : rig.heads[kind]; }
+  }
+  const GAITS = { walk: { f: 7, leg: 22, arm: 18, bob: 5 }, run: { f: 12, leg: 38, arm: 40, bob: 10 }, tiptoe: { f: 4, leg: 12, arm: 6, bob: 3 } };
+  const GEST = { none: [0, 0, 0], handsUp: [-165, -165, 0], point: [0, -110, 0], wave: [0, -150, 0], facepalm: [0, -168, 8], shrug: [-55, -55, -6], clutch: [-30, -30, 0], arms: [-35, -35, 0] };
+  function actorState(s, lt, p){
+    const a = s.actor || {}; const st = { x: a.x ?? 0.5, face: a.face || 'three-quarter', dir: a.dir ?? 1, expr: a.expr || s.expr || 'neutral', gesture: a.gesture || 'none', gait: null, jump: 0, shiver: 0, scale: a.scale ?? 1, hop: 0, lean: 0 };
+    const dur = s.end - s.start;
+    let prevX = st.x;
+    for (const act of (s.actions || [])) {
+      const t0 = act.at * dur; if (lt < t0) break;
+      const q = act.dur ? clamp((lt - t0) / act.dur, 0, 1) : 1;
+      if (act.do === 'move') { st.x = prevX + (act.to - prevX) * q; if (q < 1) { st.gait = act.gait || 'walk'; st.dir = act.to >= prevX ? 1 : -1; } else prevX = act.to; if (q >= 1) prevX = act.to; if (act.face) st.face = act.face; }
+      else if (act.do === 'face') { st.face = act.face || st.face; if (act.dir !== undefined) st.dir = act.dir; }
+      else if (act.do === 'expr') st.expr = act.expr;
+      else if (act.do === 'gesture') st.gesture = act.g;
+      else if (act.do === 'jump') st.jump = q < 1 ? Math.sin(q * Math.PI) : 0;
+      else if (act.do === 'shiver') st.shiver = q < 1 ? 1 : 0;
+      else if (act.do === 'scream') { if (q < 1) { st.shiver = 1; st.gesture = 'handsUp'; st.expr = act.expr || 'fear'; st.jump = Math.max(0, Math.sin(Math.min(1, (lt - t0) / 0.35) * Math.PI)) * 0.6; } }
+      else if (act.do === 'hop') st.hop = q < 1 ? Math.abs(Math.sin(q * Math.PI * (act.n || 3))) : 0;
+      else if (act.do === 'lean') st.lean = act.deg || 0;
+      else if (act.do === 'scale') st.scale = act.to;
+    }
+    return st;
+  }
+  function drawActor(id, st, t){
+    const a = actorEl(id); const rig = D.rigs[id];
+    const view = st.face === '3q' ? 'three-quarter' : st.face;
+    const headKey = view === 'side' ? 'side:' : view === 'back' ? 'back:' : 'front:' + st.expr;
+    setActorView(a, id, view, headKey);
+    const k = 1.12 * st.scale; const w = 380 * k, h = 780 * k;
+    const groundY = 1400; const feet = rig.metrics.ground * k;
+    const x = st.x * 1080 - w / 2; let y = groundY - feet;
+    const g = st.gait ? GAITS[st.gait] : null; const ph = t * (g ? g.f : 2.2);
+    const bob = g ? Math.abs(Math.sin(ph)) * -g.bob : Math.sin(t * 2.2) * 3;
+    y += bob - st.jump * 160 - st.hop * 70;
+    let jx = 0; if (st.shiver) { const f = Math.floor(t * 40); jx = (rnd(f + 7) - .5) * 10; }
+    const flip = st.dir < 0 && view !== 'front' && view !== 'back';
+    a.el.style.transform = 'translate(' + (x + jx) + 'px,' + y + 'px) rotate(' + (st.lean + (g ? Math.sin(ph) * 1.5 : Math.sin(t * 1.3) * 0.8)) + 'deg)';
+    const svg = a.el.firstElementChild; svg.setAttribute('width', w); svg.setAttribute('height', h); svg.style.transform = flip ? 'scaleX(-1)' : ''; svg.style.transformOrigin = '50% 50%';
+    // limbs
+    const rot = (el, deg) => { if (!el) return; const px = +el.dataset.px, py = +el.dataset.py; const base = +(el.dataset.rot || 0); el.setAttribute('transform', 'translate(' + px + ',' + py + ') rotate(' + (base + deg) + ')' + (el.classList.contains('leg') ? ' translate(' + (-px) + ',' + (-py) + ')' : '')); };
+    const legL = svg.querySelector('.legL'), legR = svg.querySelector('.legR'), armL = svg.querySelector('.armL'), armR = svg.querySelector('.armR'), tail = svg.querySelector('.tail');
+    const swing = g ? Math.sin(ph) * g.leg : 0;
+    rot(legL, swing + (st.jump ? -20 : 0)); rot(legR, -swing + (st.jump ? 20 : 0));
+    const ge = GEST[st.gesture] || GEST.none; const aswing = g ? Math.sin(ph) * g.arm : Math.sin(t * 1.6) * 3;
+    // armL rotates with negative sign in rig (dir -1), so mirror gesture angles
+    const wig = st.gesture === 'wave' ? Math.sin(t * 14) * 18 : st.gesture === 'handsUp' && st.shiver ? Math.sin(t * 30) * 6 : 0;
+    rot(armL, -(ge[0]) - aswing * (ge[0] ? 0 : 1)); rot(armR, ge[1] + aswing * (ge[1] ? 0 : 1) + wig);
+    if (tail) { const px = +tail.dataset.px, py = +tail.dataset.py; tail.setAttribute('transform', 'translate(' + px + ',' + py + ') rotate(' + (Math.sin(t * (g ? 9 : 2.5)) * (g ? 10 : 5) + (st.shiver ? Math.sin(t * 40) * 8 : 0)) + ') translate(' + (-px) + ',' + (-py) + ')'); }
+    const bl = (t * 1.1) % 3.7; a.el.classList.toggle('blink', bl > 3.4 && bl < 3.52 && !['laugh','fear','surprise','rage'].includes(st.expr));
+    a.el.style.display = 'block';
+  }
+  function hideActors(except){ for (const id in actors) if (!except.includes(id)) actors[id].el.style.display = 'none'; }
+
   window.seek = function(t){
     let s = TL[TL.length - 1];
     for (const sc of TL) if (t >= sc.start && t < sc.end) { s = sc; break; }
@@ -93,19 +164,22 @@ html,body{margin:0;background:#000;width:${SW}px;height:${SH}px;overflow:hidden}
     if (s.type === 'title' || s.type === 'end') { setCard(s, p, lt); $('cam').style.transform = ''; $('char').style.display = 'none'; }
     else {
       setCard(null);
-      $('char').style.display = 'block';
-      setBg(s.bg); setChar(s.char + '|' + s.mode + '|' + s.expr);
+      $('char').style.display = s.mode === 'act' ? 'none' : 'block';
+      setBg(s.bg); if (s.mode !== 'act') setChar(s.char + '|' + s.mode + '|' + s.expr);
       setProp('pback', s.prop && D.props[s.prop].layer === 'back' ? s.prop : null);
       setProp('pfront', s.prop && D.props[s.prop].layer === 'front' ? s.prop : null);
       // camera
       const c = s.cam || {}; const z = (c.z0 ?? 1) + ((c.z1 ?? c.z0 ?? 1) - (c.z0 ?? 1)) * ease(p);
       let cx = (c.x0 ?? 0) + ((c.x1 ?? c.x0 ?? 0) - (c.x0 ?? 0)) * ease(p), cy = (c.y0 ?? 0) + ((c.y1 ?? c.y0 ?? 0) - (c.y0 ?? 0)) * ease(p);
+      if (s.mode === 'act' && s.cam && s.cam.follow) { const st = actorState(s, lt, p); cx += (0.5 - st.x) * 1080 * 0.6 * (z - 1 + 0.15); }
       let punch = 0; if (s.fx === 'punch') punch = Math.max(0, 1 - lt / 0.35) * 0.12;
       let sx = 0, sy = 0; if (s.fx === 'shake') { const a = 16 * (1 - p * 0.6); const f = Math.floor(t * 30); sx = (rnd(f) - .5) * 2 * a; sy = (rnd(f + 999) - .5) * 2 * a; }
       $('cam').style.transform = 'translate(' + (cx + sx) + 'px,' + (cy + sy) + 'px) scale(' + (z + punch) + ')';
       // parallax drift on background layers
       const drift = Math.sin(t * 0.35) * 10 + cx * 0.05;
-      $('bg').querySelectorAll('.bgl').forEach(l => { const d = +l.dataset.depth; l.style.transform = 'translate(' + (drift * (d - 2) * 0.6) + 'px,' + (Math.cos(t * 0.3) * 4 * (d - 2)) + 'px)'; });
+      $('bg').querySelectorAll('.bgl').forEach(l => { const d = +l.dataset.depth; if (d === 5) { const f = Math.floor(t * 30); l.style.transform = 'translate(' + ((rnd(f + 3) - .5) * 6) + 'px,' + ((rnd(f + 11) - .5) * 6) + 'px) scale(1.02)'; } else l.style.transform = 'translate(' + (drift * (d - 2) * 0.6) + 'px,' + (Math.cos(t * 0.3) * 4 * (d - 2)) + 'px)'; });
+      if (s.mode === 'act') { const ids = [s.char || D.episode.char]; const st = actorState(s, lt, p); drawActor(ids[0], st, t); hideActors(ids); if (st.jump > 0.5 && s.actions) {} }
+      else hideActors([]);
       // character placement + idle
       const ch = $('char'); const isBody = s.mode === 'body';
       const hasBack = !!(s.prop && D.props[s.prop].layer === 'back');

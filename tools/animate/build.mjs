@@ -7,9 +7,9 @@ import { execFileSync } from 'node:child_process';
 import { SERIES, EPISODES } from './episodes.mjs';
 import { BACKGROUNDS, PROPS } from './scenery.mjs';
 import { stageHtml } from './stage.mjs';
-import { wav, musicBed, wind, stinger } from './audio.mjs';
+import { wav, musicBed, wind, stinger, sfx } from './audio.mjs';
 import { CAST, EMOTIONS, portrait } from '../build-characters.mjs';
-import { turnaroundViews } from '../build-turnarounds.mjs';
+import { turnaroundViews, actorRig } from '../build-turnarounds.mjs';
 import pw from '/opt/node-tools/node_modules/playwright/index.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -45,6 +45,29 @@ async function tts(text, file) {
   return info;
 }
 
+const BGCACHE = join(BUILD, 'bgcache');
+async function rasterBackgrounds(ids) {
+  mkdirSync(BGCACHE, { recursive: true });
+  const out = {};
+  let browser = null, page = null;
+  for (const id of ids) {
+    const svg = BACKGROUNDS[id]; const depths = [...svg.matchAll(/class="bgl" data-depth="(\d)"/g)].map((m) => +m[1]);
+    out[id] = [];
+    for (const d of depths) {
+      const f = join(BGCACHE, `${id}-${d}.png`);
+      if (!existsSync(f)) {
+        if (!browser) { browser = await pw.chromium.launch(); page = await browser.newPage({ viewport: { width: 1080, height: 1920 } }); }
+        const html = `<body style="margin:0;background:transparent"><style>.bgl{visibility:hidden}.bgl[data-depth="${d}"]{visibility:visible}</style>${svg}</body>`;
+        writeFileSync(join(BGCACHE, 'tmp.html'), html); await page.goto('file://' + join(BGCACHE, 'tmp.html'));
+        await page.screenshot({ path: f, omitBackground: true });
+      }
+      out[id].push({ depth: d, src: 'data:image/png;base64,' + readFileSync(f).toString('base64') });
+    }
+  }
+  if (browser) await browser.close();
+  return out;
+}
+
 function artFor(charId) {
   const c = CAST.find((x) => x.id === charId);
   const bust = {}; for (const e of EMOTIONS) bust[e.id] = portrait(c, e, { background: false, uid: `st-${c.id}` });
@@ -61,16 +84,19 @@ for (const ep of episodes) {
     const info = await tts(s.text, f);
     const lead = s.type === 'title' ? 1.2 : 0.3, tail = s.type === 'end' ? 2.2 : s.type === 'title' ? 0.8 : 0.55;
     const start = t, audioAt = t + lead, end = audioAt + info.duration + tail;
-    timeline.push({ ...s, start, end, audioAt, audio: f, words: info.words.map((w) => ({ w: w.w, t0: audioAt + w.t0, t1: audioAt + w.t1 })) });
+    timeline.push({ ...s, char: s.char || ep.char, start, end, audioAt, audio: f, words: info.words.map((w) => ({ w: w.w, t0: audioAt + w.t0, t1: audioAt + w.t1 })) });
     t = end;
   }
   const total = t;
   console.log(`  ${timeline.length} scenes, ${total.toFixed(1)}s`);
   // 2. stage
   const chars = [...new Set(timeline.map((s) => s.char || ep.char))];
-  const art = {}; for (const c of chars) art[c] = artFor(c);
+  const art = {}, rigs = {}; for (const c of chars) { art[c] = artFor(c); rigs[c] = actorRig(CAST.find((x) => x.id === c)); }
   const cast = Object.fromEntries(CAST.map((c) => [c.id, { name: c.name, species: c.species }]));
-  const html = stageHtml({ series: SERIES, episode: ep, timeline: timeline.map(({ audio, ...s }) => s), art, backgrounds: BACKGROUNDS, props: PROPS, cast });
+  const bgIds = [...new Set(timeline.filter((s) => s.bg).map((s) => s.bg))];
+  const backgrounds = await rasterBackgrounds(bgIds);
+  console.log(`  ${bgIds.length} backgrounds rasterised`);
+  const html = stageHtml({ series: SERIES, episode: ep, timeline: timeline.map(({ audio, ...s }) => s), art, backgrounds, props: PROPS, cast, rigs });
   writeFileSync(join(dir, 'stage.html'), html);
   // 3. frames
   const frames = join(dir, 'frames'); rmSync(frames, { recursive: true, force: true }); mkdirSync(frames);
@@ -92,6 +118,12 @@ for (const ep of episodes) {
   const inputs = ['-i', bedF, '-i', windF]; const chains = ['[0:a]volume=0.9[bed]', '[1:a]volume=0.7[wind]']; const mixIn = ['[bed]', '[wind]']; let k = 2;
   for (const s of timeline) { inputs.push('-i', s.audio); chains.push(`[${k}:a]adelay=${Math.round(s.audioAt * 1000)}|${Math.round(s.audioAt * 1000)},volume=1.6[n${k}]`); mixIn.push(`[n${k}]`); k++; }
   for (const s of timeline) { if (!s.fx || s.fx === 'dark') continue; const f = s.fx === 'flash' ? shimF : hitF; inputs.push('-i', f); chains.push(`[${k}:a]adelay=${Math.round(s.start * 1000)}|${Math.round(s.start * 1000)},volume=${s.fx === 'punch' ? 0.9 : 0.7}[x${k}]`); mixIn.push(`[x${k}]`); k++; }
+  for (const kind of ['scream', 'yelp', 'whoosh', 'thud', 'boing']) wav(join(dir, 'audio', `sfx-${kind}.wav`), sfx(kind));
+  for (const s of timeline) for (const a of (s.actions || [])) {
+    const kind = a.sfx || (a.do === 'scream' ? 'scream' : a.do === 'jump' ? 'boing' : a.do === 'move' && a.gait === 'run' ? 'whoosh' : null);
+    if (!kind) continue; const at = Math.round((s.start + a.at * (s.end - s.start)) * 1000);
+    inputs.push('-i', join(dir, 'audio', `sfx-${kind}.wav`)); chains.push(`[${k}:a]adelay=${at}|${at},volume=0.8[s${k}]`); mixIn.push(`[s${k}]`); k++;
+  }
   const mixF = join(dir, 'audio', 'mix.wav');
   sh('ffmpeg', ['-y', ...inputs, '-filter_complex', `${chains.join(';')};${mixIn.join('')}amix=inputs=${mixIn.length}:normalize=0:dropout_transition=0,loudnorm=I=-16:TP=-1.5:LRA=11[out]`, '-map', '[out]', '-t', String(total), '-ar', '44100', mixF]);
   // 5. video

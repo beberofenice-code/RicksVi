@@ -69,6 +69,10 @@ function placeHead(c, m, uid, x0, { mirror = false, hideFace = false, squash = 1
 }
 
 function tail(c, u, m, x0, view) {
+  const inner = tailInner(c, u, m, x0, view);
+  return inner ? `<g class="part tail" data-px="${view === 'side' ? x0 - 30 : x0 + (view === 'back' ? 0 : 44)}" data-py="${m.hipY - 6}">${inner}</g>` : '';
+}
+function tailInner(c, u, m, x0, view) {
   const b = m.b;
   const y = m.hipY - 6;
   const fur = `url(#${u('bfur')})`, tip = `url(#${u('bfur2')})`;
@@ -160,13 +164,13 @@ function legsAndFeet(c, u, m, x0, view) {
     }
     return '';
   };
-  const leg = (x, dir, dark = false) => `<path d="M${x - legW / 2},${hipY - 10} h${legW} v${legH - 8} h${-legW}Z" fill="${legFill}" filter="url(#${u('bsh2')})"/>${dark ? `<path d="M${x - legW / 2},${hipY - 10} h${legW} v${legH - 8} h${-legW}Z" fill="${c.dark}" opacity="0.18"/>` : ''}${foot(x, GROUND, dir)}`;
+  const leg = (x, dir, dark = false) => `<g class="part leg ${dir < 0 ? 'legL' : 'legR'}" data-px="${x}" data-py="${hipY - 10}"><path d="M${x - legW / 2},${hipY - 10} h${legW} v${legH - 8} h${-legW}Z" fill="${legFill}" filter="url(#${u('bsh2')})"/>${dark ? `<path d="M${x - legW / 2},${hipY - 10} h${legW} v${legH - 8} h${-legW}Z" fill="${c.dark}" opacity="0.18"/>` : ''}${foot(x, GROUND, dir)}</g>`;
   if (view === 'front' || view === 'back') {
     s += leg(x0 - hw * 0.55, -1) + leg(x0 + hw * 0.55, 1);
   } else if (view === 'three-quarter') {
     s += leg(x0 - hw * 0.35, -1, true) + leg(x0 + hw * 0.45, 1);
   } else {
-    s += leg(x0 - 8, 1, true) + leg(x0 + 8, 1);
+    s += leg(x0 - 8, 1, true).replace('legR', 'legL') + leg(x0 + 8, 1);
   }
   // skirts for dress/cardigan/turtleneck outfits get drawn in torso
   return s;
@@ -257,7 +261,7 @@ function arm(c, u, m, x, y, angle, len, sleeve, dir) {
   const w = Math.max(18, b.shoulder * 0.24);
   const sleeveCol = sleeve === 'shirt' ? `url(#${u('shirt')})` : sleeve === 'cloth' ? `url(#${u('cloth')})` : `url(#${u('bfur')})`;
   const paw = `<g transform="translate(0,${len})"><ellipse rx="${w * 0.7}" ry="${w * 0.8}" fill="url(#${u('bfur')})"/><g fill="${shade(c.fur, 22)}"><circle cx="-8" cy="${w * 0.5}" r="4"/><circle cx="0" cy="${w * 0.6}" r="4"/><circle cx="8" cy="${w * 0.5}" r="4"/></g></g>`;
-  return `<g transform="translate(${x},${y}) rotate(${angle * dir})" filter="url(#${u('bsh2')})">
+  return `<g class="part arm ${dir < 0 ? 'armL' : 'armR'}" data-px="${x}" data-py="${y}" data-rot="${angle * dir}" transform="translate(${x},${y}) rotate(${angle * dir})" filter="url(#${u('bsh2')})">
     <path d="M${-w / 2},0 h${w} v${len - 10} q0,${w / 2} ${-w / 2},${w / 2} q${-w / 2},0 ${-w / 2},${-w / 2}Z" fill="${sleeveCol}"/>
     ${sleeve === 'none' ? '' : `<rect x="${-w / 2}" y="${len - 26}" width="${w}" height="10" fill="${shade(c.fur, 0)}"/>`}
     ${paw}</g>`;
@@ -408,6 +412,24 @@ function lineup() {
   <text x="${pad}" y="52" font-family="Baloo 2, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="40" fill="#2b2a33">Cast height lineup</text>
   <text x="${pad}" y="78" font-family="Nunito, Arial, sans-serif" font-size="18" fill="#5b586a">Front views to scale. Digby sets the ceiling; Barnaby is the shortest.</text>
   ${body}</svg>`;
+}
+
+export function actorRig(c) {
+  const m = metrics(c);
+  const x0 = VW / 2;
+  const views = {};
+  for (const v of VIEWS) {
+    let svg = view(c, v, `${c.id}-act-${v}`);
+    // strip the baked head (depth 6 layer) and leave a slot with the placement transform
+    svg = svg.replace(/<g class="layer" data-depth="6">[\s\S]*?<\/g><\/g><\/g>/, '');
+    svg = svg.replace(/<g class="layer" data-depth="6">[\s\S]*$/, '');
+    views[v] = svg;
+  }
+  const chin = CY + c.headRy;
+  const head = { x: x0, y: m.neckY + 10, s: m.s, chin, cx: CX, threeQuarter: { squash: 0.9, dx: 10 } };
+  const heads = { front: {}, side: profileHead(c, m, `${c.id}-ah-side`, x0).replace(/^<g transform="[^"]*">/, '<g>'), back: headOnly(c, NEUTRAL, `${c.id}-ah-back`, { hideFace: true }) };
+  for (const e of EMOTIONS) heads.front[e.id] = headOnly(c, e, `${c.id}-ah-${e.id}`);
+  return { views, head, heads, metrics: { top: m.top, neckY: m.neckY, hipY: m.hipY, ground: GROUND, vw: VW, vh: VH, total: m.total } };
 }
 
 export function turnaroundViews(c) {
