@@ -1,2 +1,8 @@
 build/
 nowhere-hollow-cast.zip
+
+# shorts pipeline outputs
+shorts/rig/
+shorts/episodes/*/out/
+shorts/episodes/*/stills/
+__pycache__/
