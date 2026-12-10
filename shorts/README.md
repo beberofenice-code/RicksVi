@@ -9,7 +9,11 @@ These are true stories that went hilariously wrong, told by one deadpan narrator
 - `audio.py`: synthesized sound effects and an original music loop that drops under the narration.
 - `episodes/fryscraper/`: example episode "The Fryscraper" (London's Walkie-Talkie tower, 2013), with the script and sources, word timings, the 19-shot plan and the backgrounds.
 
-## Run (from the repo root)
+## Slash command
+
+In Claude Code, from this repo, run `/rickclip <story idea>`, or just `/rickclip` to let Claude pick a story. It researches the story, writes the script, shows it to you for approval, then makes the backgrounds, voice, captions and sound, and renders `shorts/episodes/<slug>/out/final.mp4`. The command lives in `.claude/commands/rickclip.md`.
+
+## Run by hand (from the repo root)
 
 ```
 pip install opencv-python numpy scipy cairocffi    # also needs rsvg-convert and ffmpeg

@@ -54,4 +54,4 @@ Narration needs the ElevenLabs API reachable (this environment injects the key t
 
 ## Comedy shorts (Rick's Clips style)
 
-This is a pipeline for true-story comedy shorts in the Rick's Clips style, using this cast on realistic photo backgrounds, with no Blender. See [`shorts/README.md`](shorts/README.md) for how to run it and [`shorts/PROMPT.md`](shorts/PROMPT.md) for the full brief for a coding agent.
+This is a pipeline for true-story comedy shorts in the Rick's Clips style, using this cast on realistic photo backgrounds, with no Blender. In Claude Code, run `/rickclip <story idea>` to make an episode. See [`shorts/README.md`](shorts/README.md) for how to run it and [`shorts/PROMPT.md`](shorts/PROMPT.md) for the full brief for a coding agent.
