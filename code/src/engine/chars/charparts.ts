@@ -40,7 +40,8 @@ const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
   | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker'   // + 7 added for the free kit (20 total)
-  | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang';                          // Philippine barrio cast (Fe del Mundo short)
+  | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang'                           // Philippine barrio cast (Fe del Mundo short)
+  | 'tomas' | 'engkanto1' | 'engkanto2' | 'engkanto3';                             // Ang Itim na Kanin cast (folklore / Dalaketnon)
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri';
@@ -81,6 +82,11 @@ export const LOOKS: Record<Who, Look> = {
   lolo: {skin: '#9a6640', hair: '#e6e2dc', hairStyle: 'part', hat: 'salakot', hatCol: '#c8955a', hatBand: '#7a4a22', outfit: 'vest', main: '#f1e8d4', second: '#f1e8d4', accent: '#f1e8d4', pants: '#3d4a66', noTie: true, scale: 0.96, shoe: '#4a2418'},
   aling: {skin: '#efcfae', hair: '#4a4450', hairStyle: 'bun', outfit: 'dress', main: '#f2e3c0', second: '#fbf3e0', accent: '#2f6f73', lace: true, skirt: '#2f6f73', skirtStripe: '#d0532f', scale: 0.95, shoe: '#4a2418'},
   mang: {skin: '#87573a', hair: '#1e1612', hairStyle: 'part', hat: 'buri', hatCol: '#e2c27a', hatBand: '#8a5a32', outfit: 'vest', main: '#5b7fb5', second: '#5b7fb5', accent: '#5b7fb5', pants: '#6b5240', noTie: true, bigArms: true, wide: 1.12, shoe: '#3a2620'},
+  // ---- Ang Itim na Kanin cast (folklore / Dalaketnon) ----
+  tomas: {skin: '#8c5c3c', hair: '#1e1612', hairStyle: 'part', hat: 'buri', hatCol: '#d9b56c', hatBand: '#7a4a22', outfit: 'vest', main: '#c47b47', second: '#c47b47', accent: '#8a4a24', pants: '#4a3d34', noTie: true, bigArms: true, wide: 1.05, shoe: '#3a2620'},
+  engkanto1: {skin: '#f6efe8', hair: '#1c1820', hairStyle: 'slick', outfit: 'suit', main: '#f5efe2', second: '#fbf7ee', accent: '#d4a642', pants: '#3a3444', noTie: true, shoe: '#1e1a24'},
+  engkanto2: {skin: '#f6efe8', hair: '#1c1820', hairStyle: 'wave', outfit: 'dress', main: '#f2e8d4', second: '#fbf7ee', accent: '#c89a38', lace: true, scale: 0.97, shoe: '#5a4430'},
+  engkanto3: {skin: '#f3e6db', hair: '#2a2430', hairStyle: 'bun', outfit: 'dress', main: '#2a5a58', second: '#f5efe2', accent: '#d4a642', skirt: '#24484a', skirtStripe: '#d4a642', scale: 0.95, shoe: '#2a2430'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -115,6 +121,10 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   lolo:       {w: 1.02, h: 0.96, jaw: 0.1, sq: 2.15, sk: -0.03, lean: 0.03, tilt: -0.08},    // soft, leans forward, salakot askew
   aling:      {w: 1.02, h: 0.96, jaw: 0.14, sq: 2.05, sk: -0.02, lean: 0.02, tilt: 0.0},     // soft pear
   mang:       {w: 1.05, h: 0.97, jaw: 0.13, sq: 2.45, sk: 0.03, lean: 0.0, tilt: 0.1},       // wide square jaw, farmer
+  tomas:      {w: 1.03, h: 0.98, jaw: 0.08, sq: 2.3, sk: 0.02, lean: 0.01, tilt: -0.06},    // earnest young man
+  engkanto1:  {w: 0.98, h: 1.01, jaw: -0.05, sq: 2.1, sk: 0.01, lean: -0.01, tilt: 0.0},    // tall, eerie stillness
+  engkanto2:  {w: 0.99, h: 1.0, jaw: -0.06, sq: 2.0, sk: -0.02, lean: 0.01, tilt: 0.0},     // graceful, uncanny
+  engkanto3:  {w: 1.01, h: 0.97, jaw: 0.06, sq: 2.05, sk: -0.02, lean: 0.015, tilt: 0.0},   // elder host
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */

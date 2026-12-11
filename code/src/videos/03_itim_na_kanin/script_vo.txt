@@ -1,0 +1,12 @@
+[hook] Itinapon niya sa lupa ang isang platong kanin… kahit tatlong araw na siyang gutom.
+[lost] Naligaw si Tomas sa gubat pagsapit ng gabi. Walang ilaw. Walang daan pauwi.
+[house] Hanggang sa may nakita siyang maliwanag na bahay sa gitna ng mga puno. Punong-puno ng handaan.
+[hosts] Inanyayahan siya ng mga nakatira. Mapuputi. Nakangiti. Pero tahimik ang buong silid.
+[rice] Inabutan siya ng isang platong umuusok na kanin. Pero pagtingin niya… kulay itim ang bawat butil.
+[tease] "Bakit ka huminto?" "Gutom ka na, hindi ba?" "Isang subo lang!"
+[warning] Pero naalala niya ang bilin ng lolo niya: huwag na huwag kakain ng itim na kanin.
+[lore] Sa kuwentong-bayan ng mga Dalaketnon, iyan ang handog ng mga engkanto. Walang asin. Walang balik. Isang subo lang—mananatili ka na sa mundo nila habambuhay.
+[drop] Kaya sa halip na kumain, ibinagsak ni Tomas ang plato sa lupa… at sumaboy ng asin mula sa bulsa.
+[vanish] Isang kisapmata. Isang malamig na hangin. Biglang naglaho ang bahay.
+[dawn] Pagsikat ng araw, nakaupo lang pala siya sa ilalim ng malaking puno ng balete.
+[ending] At ang kaning muntik na niyang kainin? Itim na lupa… at gumagalaw na uod.

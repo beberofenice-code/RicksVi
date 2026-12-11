@@ -5,3 +5,6 @@ __pycache__/
 *.tmp.mp4
 .DS_Store
 .env
+versions/
+*.wav
+voice_raw.mp3

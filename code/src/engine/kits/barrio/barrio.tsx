@@ -259,3 +259,117 @@ export const Clothesline: React.FC<{a: V3; b: V3; f: number}> = ({a, b, f}) => {
       return <mesh key={i} geometry={G.plane} material={col(c)} position={[x, y - 0.22, z]} rotation={[0.08 * Math.sin(f * 0.07 + i), Math.atan2(-(b[2] - a[2]), b[0] - a[0]), 0]} scale={[0.36, 0.42, 1]} castShadow />; })}
   </group>);
 };
+
+// =====================================================================================================================
+// FOLKLORE / FOREST / FEAST PROPS (Ang Itim na Kanin)
+// =====================================================================================================================
+/** iconic Philippine balete tree: gnarled trunk, buttress roots, wide layered canopy, hanging aerial vines */
+export const BaleteTree: React.FC<{p: V3; scale?: number}> = ({p, scale = 1}) => {
+  const bark = col('#4c382c'), barkD = col('#382820'), leaf = col('#2b4a2e'), leafL = col('#3c623a'), vine = col('#5a4636');
+  return (<group position={p} scale={[scale, scale, scale]}>
+    {/* massive trunk + buttress roots */}
+    <Cyl p={[0, 1.8, 0]} r={0.55} h={3.6} m={bark} />
+    {[0, 1.1, 2.2, 3.3, 4.4, 5.4].map((a, i) => (
+      <Pole key={'r' + i} a={[Math.cos(a) * 0.35, 1.1, Math.sin(a) * 0.35]} b={[Math.cos(a) * 1.25, 0.02, Math.sin(a) * 1.25]} r={0.14 - (i % 2) * 0.03} m={i % 2 ? bark : barkD} />
+    ))}
+    {/* major boughs */}
+    {[0.4, 1.8, 3.1, 4.6, 5.6].map((a, i) => (
+      <Pole key={'b' + i} a={[0, 2.7, 0]} b={[Math.cos(a) * 2.2, 3.8 + (i % 2) * 0.3, Math.sin(a) * 2.2]} r={0.16} m={bark} />
+    ))}
+    {/* wide dark-green layered canopy */}
+    {[[0, 4.4, 0, 3.8, 2.0, 3.6], [-1.7, 3.9, 0.9, 2.4, 1.6, 2.2], [1.8, 4.0, 0.7, 2.5, 1.6, 2.3],
+      [-1.1, 4.1, -1.5, 2.3, 1.5, 2.3], [1.3, 4.2, -1.4, 2.4, 1.6, 2.2], [0, 5.2, -0.2, 2.6, 1.4, 2.5]].map(([x, y, z, sx, sy, sz], i) => (
+      <mesh key={'c' + i} geometry={G.sph} material={i % 2 ? leaf : leafL} position={[x, y, z]} scale={[sx, sy, sz]} castShadow receiveShadow />
+    ))}
+    {/* hanging aerial vines */}
+    {[[-1.9, 1.1], [-1.2, 1.6], [1.5, 1.3], [2.1, 0.6], [-2.2, -0.4], [1.8, -1.1], [-0.8, -1.7], [0.7, 1.8]].map(([x, z], i) => (
+      <Pole key={'v' + i} a={[x, 3.5, z]} b={[x * 0.92, 0.15 + (i % 3) * 0.45, z * 0.92]} r={0.028} m={vine} />
+    ))}
+  </group>);
+};
+
+/** hero prop: ceramic plate with steaming mound of jet-black / deep-violet Dalaketnon rice */
+export const BlackRicePlate: React.FC<{p: V3; f: number; rot?: V3; steam?: number; scale?: number}> = ({p, f, rot = [0, 0, 0], steam = 1, scale = 1}) => {
+  const plate = col('#f6f0e4'), rim = col('#c8a86b'), riceD = col('#181122'), riceM = col('#281c38'), riceL = col('#3a294d');
+  const grains: [number, number, number, number][] = [
+    [0, 0.07, 0, 0.14], [-0.07, 0.055, 0.04, 0.09], [0.07, 0.055, 0.03, 0.095], [0.02, 0.06, -0.07, 0.09],
+    [-0.05, 0.05, -0.06, 0.085], [0.06, 0.045, -0.05, 0.08], [-0.02, 0.095, 0.01, 0.08], [0.04, 0.085, 0.02, 0.075],
+    [-0.08, 0.04, -0.01, 0.07], [0.09, 0.04, -0.01, 0.07], [0.0, 0.05, 0.08, 0.075], [0.0, 0.11, -0.01, 0.06],
+  ];
+  return (<group position={p} rotation={rot} scale={[scale, scale, scale]}>
+    {/* ceramic plate + gold rim */}
+    <Cyl p={[0, 0.012, 0]} r={0.19} h={0.022} m={plate} />
+    <mesh position={[0, 0.024, 0]} rotation={[Math.PI / 2, 0, 0]} material={rim}><torusGeometry args={[0.185, 0.01, 8, 24]} /></mesh>
+    {/* mound of black rice grains */}
+    {grains.map(([x, y, z, s], i) => (
+      <mesh key={i} geometry={G.sph} material={i % 3 === 0 ? riceD : i % 3 === 1 ? riceM : riceL} position={[x, y, z]} scale={[s * 1.15, s * 0.72, s * 1.15]} castShadow />
+    ))}
+    {/* rising animated steam wisps */}
+    {steam > 0.05 && [0, 1, 2].map((i) => {
+      const ph = ((f * 0.035 + i * 0.33) % 1), y = 0.13 + ph * 0.24, x = Math.sin(f * 0.12 + i * 2.1) * 0.035, op = Math.sin(ph * Math.PI) * 0.45 * steam;
+      const sm = mat('steam' + Math.round(op * 20), () => new THREE.MeshBasicMaterial({color: '#ece6f6', transparent: true, opacity: Math.round(op * 20) / 20, depthWrite: false}));
+      return <mesh key={'s' + i} geometry={G.sph} material={sm} position={[x + (i - 1) * 0.03, y, (i - 1) * 0.02]} scale={[0.045 + ph * 0.04, 0.06 + ph * 0.03, 0.045]} />;
+    })}
+  </group>);
+};
+
+/** ending reveal prop: dropped plate on forest floor with black dirt and wriggling worms */
+export const DirtWormsPlate: React.FC<{p: V3; f: number; scale?: number}> = ({p, f, scale = 1}) => {
+  const plate = col('#dfd6c6'), dirt1 = col('#261a14'), dirt2 = col('#38261c'), worm = col('#c97a72'), wormL = col('#dfa096');
+  return (<group position={p} scale={[scale, scale, scale]}>
+    {/* tilted/cracked plate */}
+    <group rotation={[0.08, 0.4, -0.1]}>
+      <Cyl p={[0, 0.012, 0]} r={0.19} h={0.022} m={plate} />
+      <Box p={[0.02, 0.025, 0]} s={[0.28, 0.004, 0.008]} r={[0, 0.6, 0]} m={col(C.ink)} />
+    </group>
+    {/* spilled dark dirt clods */}
+    {[[0, 0.05, 0, 0.17], [-0.08, 0.04, 0.06, 0.11], [0.09, 0.035, 0.04, 0.12], [0.04, 0.05, -0.07, 0.1],
+      [-0.14, 0.025, 0.12, 0.08], [0.16, 0.02, -0.08, 0.09]].map(([x, y, z, s], i) => (
+      <mesh key={i} geometry={G.sph} material={i % 2 ? dirt1 : dirt2} position={[x, y, z]} scale={[s * 1.2, s * 0.6, s]} castShadow />
+    ))}
+    {/* wriggling worms */}
+    {[[0.02, 0.085, 0.02, 0.2], [-0.06, 0.07, 0.07, 1.4], [0.08, 0.065, -0.03, 2.5], [-0.03, 0.075, -0.06, 0.8], [0.12, 0.045, 0.09, 1.9]].map(([x, y, z, ry], i) => {
+      const w = Math.sin(f * 0.25 + i * 1.7) * 0.018;
+      return (<group key={'w' + i} position={[x, y, z]} rotation={[0, ry + w * 4, 0]}>
+        {[-0.035, 0, 0.035].map((dx, j) => (
+          <mesh key={j} geometry={G.sph} material={i % 2 ? worm : wormL} position={[dx, Math.sin(f * 0.3 + i + j * 1.3) * 0.008, Math.cos(f * 0.25 + i + j) * 0.01]} scale={[0.045, 0.022, 0.024]} />
+        ))}
+      </group>);
+    })}
+  </group>);
+};
+
+/** festive feast dishes on a dulang table (banana leaf, bowls, roasted fruit, cups) */
+export const FeastDishes: React.FC<{p: V3}> = ({p}) => (
+  <group position={p}>
+    {/* banana leaf runner */}
+    <Box p={[0, 0.008, 0]} s={[1.15, 0.008, 0.38]} m={col('#3d6e35')} />
+    {/* golden platters & bowls */}
+    <Cyl p={[-0.36, 0.04, -0.04]} r={0.11} h={0.07} m={col('#d4a642')} />
+    <mesh geometry={G.sph} material={col('#c85a2a')} position={[-0.36, 0.085, -0.04]} scale={[0.16, 0.09, 0.14]} />
+    <Cyl p={[0.36, 0.035, -0.02]} r={0.1} h={0.06} m={col('#f2e8d4')} />
+    {[[-0.03, 0.02], [0.03, -0.02], [0, 0.03]].map(([x, z], i) => (
+      <mesh key={i} geometry={G.sph} material={col(i % 2 ? '#e6a82e' : '#c8432a')} position={[0.36 + x, 0.075, -0.02 + z]} scale={[0.07, 0.07, 0.07]} />
+    ))}
+    {/* brass goblets */}
+    <Cyl p={[-0.18, 0.055, 0.11]} r={0.032} h={0.11} m={col('#d4a642')} />
+    <Cyl p={[0.2, 0.055, 0.11]} r={0.032} h={0.11} m={col('#d4a642')} />
+  </group>
+);
+
+/** sparkling white salt shower thrown onto the plate (k = progress 0..1) */
+export const SaltShower: React.FC<{from: V3; to: V3; k: number}> = ({from, to, k}) => {
+  if (k <= 0.01 || k >= 0.99) return null;
+  const sm = col('#ffffff');
+  return (<group>
+    {Array.from({length: 18}, (_, i) => {
+      const u = Math.max(0, Math.min(1, k * 1.4 - (i % 6) * 0.07));
+      const spread = (i - 8.5) * 0.018;
+      const x = from[0] + (to[0] - from[0]) * u + spread * u;
+      const z = from[2] + (to[2] - from[2]) * u + ((i % 5) - 2) * 0.035 * u;
+      const y = from[1] + (to[1] - from[1]) * u + Math.sin(u * Math.PI) * 0.25;
+      return <mesh key={i} geometry={G.box} material={sm} position={[x, y, z]} scale={[0.018, 0.018, 0.018]} rotation={[i, i * 0.7, 0]} />;
+    })}
+  </group>);
+};
+

@@ -1,0 +1,202 @@
+[
+  {
+    "t": 4.5,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 0.98,
+    "peak_db": -26.09347027899584,
+    "rms_db": null
+  },
+  {
+    "t": 5.66,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 1.04,
+    "peak_db": -26.349965391441927,
+    "rms_db": null
+  },
+  {
+    "t": 6.44,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 0.99,
+    "peak_db": -24.430917392255296,
+    "rms_db": null
+  },
+  {
+    "t": 7.22,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 0.96,
+    "peak_db": -25.96870136182823,
+    "rms_db": null
+  },
+  {
+    "t": 8.24,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 1.04,
+    "peak_db": -26.94948662463268,
+    "rms_db": null
+  },
+  {
+    "t": 9.41,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 0.96,
+    "peak_db": -24.16591136076129,
+    "rms_db": null
+  },
+  {
+    "t": 10.51,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 1.03,
+    "peak_db": -23.677368041215278,
+    "rms_db": null
+  },
+  {
+    "t": 11.67,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 0.99,
+    "peak_db": -25.296250774384717,
+    "rms_db": null
+  },
+  {
+    "t": 12.58,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 1.02,
+    "peak_db": -25.7252908117309,
+    "rms_db": null
+  },
+  {
+    "t": 13.3,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 0.94,
+    "peak_db": -24.131247247894382,
+    "rms_db": null
+  },
+  {
+    "t": 14.36,
+    "sound": "crickets.mp3",
+    "tag": "crickets",
+    "len": 1.04,
+    "peak_db": -25.06020774588614,
+    "rms_db": null
+  },
+  {
+    "t": 34.62,
+    "sound": "cold-wind.mp3",
+    "tag": "eerie wind",
+    "len": 20.12,
+    "peak_db": null,
+    "rms_db": -37
+  },
+  {
+    "t": 54.54,
+    "sound": "morning-birds.mp3",
+    "tag": "dawn birds",
+    "len": 8.82,
+    "peak_db": null,
+    "rms_db": -38
+  },
+  {
+    "t": 0.87,
+    "sound": "plate-break.mp3",
+    "tag": "hook plate drop",
+    "len": 1.2,
+    "peak_db": -13,
+    "rms_db": null
+  },
+  {
+    "t": 4.3,
+    "sound": "whoosh.mp3",
+    "tag": "cut to forest",
+    "len": 3.16,
+    "peak_db": -14,
+    "rms_db": null
+  },
+  {
+    "t": 10.42,
+    "sound": "sparkle.mp3",
+    "tag": "glowing house",
+    "len": 1.5,
+    "peak_db": -18,
+    "rms_db": null
+  },
+  {
+    "t": 15.2,
+    "sound": "whoosh.mp3",
+    "tag": "cut inside",
+    "len": 3.16,
+    "peak_db": -15,
+    "rms_db": null
+  },
+  {
+    "t": 25.26,
+    "sound": "impact-bass-1.mp3",
+    "tag": "black rice reveal",
+    "len": 0.78,
+    "peak_db": -12,
+    "rms_db": null
+  },
+  {
+    "t": 30.18,
+    "sound": "whoosh.mp3",
+    "tag": "flashback whoosh",
+    "len": 2.87,
+    "peak_db": -15,
+    "rms_db": null
+  },
+  {
+    "t": 43.36,
+    "sound": "impact-bass-1.mp3",
+    "tag": "lore hit",
+    "len": 0.87,
+    "peak_db": -14,
+    "rms_db": null
+  },
+  {
+    "t": 46.09,
+    "sound": "plate-break.mp3",
+    "tag": "drop plate",
+    "len": 1.2,
+    "peak_db": -12,
+    "rms_db": null
+  },
+  {
+    "t": 48.9,
+    "sound": "salt-scatter.mp3",
+    "tag": "salt scatter",
+    "len": 1.4,
+    "peak_db": -14,
+    "rms_db": null
+  },
+  {
+    "t": 53.32,
+    "sound": "whoosh.mp3",
+    "tag": "house vanish",
+    "len": 3.71,
+    "peak_db": -11,
+    "rms_db": null
+  },
+  {
+    "t": 54.74,
+    "sound": "rooster-crowing.mp3",
+    "tag": "dawn rooster",
+    "len": 4.76,
+    "peak_db": -16,
+    "rms_db": null
+  },
+  {
+    "t": 62.82,
+    "sound": "impact-bass-1.mp3",
+    "tag": "ending reveal hit",
+    "len": 0.92,
+    "peak_db": -11,
+    "rms_db": null
+  }
+]
