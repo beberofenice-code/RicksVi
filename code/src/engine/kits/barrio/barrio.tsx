@@ -259,3 +259,70 @@ export const Clothesline: React.FC<{a: V3; b: V3; f: number}> = ({a, b, f}) => {
       return <mesh key={i} geometry={G.plane} material={col(c)} position={[x, y - 0.22, z]} rotation={[0.08 * Math.sin(f * 0.07 + i), Math.atan2(-(b[2] - a[2]), b[0] - a[0]), 0]} scale={[0.36, 0.42, 1]} castShadow />; })}
   </group>);
 };
+
+// =====================================================================================================================
+// Maria Labo short: kitchen + story props
+// =====================================================================================================================
+/** rising steam / smoke puffs above p. k = amount 0..1, h = column height */
+export const Steam: React.FC<{p: V3; k: number; f: number; cam: THREE.Vector3; h?: number; s?: number; grey?: boolean}> = ({p, k, f, cam, h = 0.6, s = 0.22, grey}) => {
+  if (k <= 0.01) return null;
+  const m = basic('steam' + (grey ? 'g' : ''), {map: P.steamTex(), transparent: true, depthWrite: false, toneMapped: false, color: grey ? '#9a9aa8' : '#ffffff'}) as THREE.Material;
+  return (<group>{Array.from({length: 6}, (_, i) => { const u = ((f * 0.012 + i / 6) % 1), x = 0.05 * Math.sin(f * 0.05 + i * 2.1) * (0.3 + u), sc = s * (0.5 + u) * k;
+    const q: V3 = [p[0] + x, p[1] + u * h, p[2]];
+    return <group key={i} position={q} rotation={[0, yawTo(q, cam), 0]}><mesh geometry={G.plane} material={m} scale={[sc, sc, 1]} /></group>; })}</group>);
+};
+/** dapog / kalan: clay hearth box with three stones and glowing firewood. Top at 0.42 */
+export const Dapog: React.FC<{p: V3; fire?: number; f: number; cam: THREE.Vector3}> = ({p, fire = 1, f, cam}) => {
+  const fl = 1 + 0.1 * Math.sin(f * 0.8);
+  return (<group position={p}>
+    <Box p={[0, 0.15, 0]} s={[0.62, 0.3, 0.5]} m={col('#9a5a3a')} shadow />
+    <Box p={[0, 0.305, 0]} s={[0.56, 0.02, 0.44]} m={col('#4a3a32')} />
+    {[[-0.14, -0.1], [0.14, -0.1], [0, 0.12]].map(([x, z], i) => <mesh key={i} geometry={G.sph} material={col('#7a7a80')} position={[x, 0.35, z]} scale={[0.11, 0.09, 0.11]} castShadow />)}
+    {[-0.06, 0.06].map((z, i) => <Cyl key={i} p={[0.05, 0.33, z]} r={0.022} h={0.4} m={col('#6b4a2a')} rot={[0, 0, Math.PI / 2 + 0.1]} />)}
+    {fire > 0.02 && <Card p={[0, 0.36, 0.05]} w={0.1} h={0.16} k={fire * fl} t={P.flame()} cam={cam} />}
+    <Glow p={[0, 0.38, 0.1]} s={0.9 * fire * fl} op={fire * 0.9} />
+  </group>);
+};
+/** kaldero: black pot (base at p) with a lid that lifts (0..1) and tilts toward the viewer; steam bursts out as it opens */
+export const Kaldero: React.FC<{p: V3; lid?: number; steam?: number; f: number; cam: THREE.Vector3}> = ({p, lid = 0, steam = 0.4, f, cam}) => {
+  const pot = col('#2a2630'), rim = col('#4a4650');
+  return (<group>
+    <group position={p}>
+      <mesh geometry={G.sph} material={pot} position={[0, 0.12, 0]} scale={[0.36, 0.26, 0.36]} castShadow />
+      <Cyl p={[0, 0.2, 0]} r={0.165} h={0.08} m={pot} />
+      <mesh position={[0, 0.24, 0]} rotation={[Math.PI / 2, 0, 0]} material={rim}><torusGeometry args={[0.165, 0.012, 8, 28]} /></mesh>
+      {[-1, 1].map((s) => <mesh key={s} position={[s * 0.19, 0.2, 0]} rotation={[0, Math.PI / 2, 0]} material={rim}><torusGeometry args={[0.03, 0.01, 6, 12, Math.PI]} /></mesh>)}
+      <group position={[0, 0.245 + 0.22 * lid, 0.05 * lid]} rotation={[-0.9 * lid, 0, 0]}>
+        <mesh geometry={G.sph} material={col('#3a3640')} scale={[0.34, 0.06, 0.34]} />
+        <Cyl p={[0, 0.035, 0]} r={0.025} h={0.03} m={col('#6b4a2a')} />
+      </group>
+    </group>
+    <Steam p={[p[0], p[1] + 0.26, p[2]]} k={steam + lid * 1.4} f={f} cam={cam} h={0.5 + lid * 0.4} s={0.2 + lid * 0.12} />
+  </group>);
+};
+/** itak (bolo) as a camera-facing cut-out held at a hand point; ang = blade angle on screen (0 = right, + = up) */
+export const Itak: React.FC<{p: V3; cam: THREE.Vector3; ang?: number; flip?: boolean}> = ({p, cam, ang = 0.6, flip}) => {
+  const m = basic('itak', {map: P.itakTex(), alphaTest: 0.5}) as THREE.Material;
+  return <group position={p} rotation={[0, yawTo(p, cam), 0]}><group rotation={[0, 0, ang]} scale={[flip ? -1 : 1, 1, 1]}><mesh geometry={G.plane} material={m} position={[0.24, 0, 0.01]} scale={[0.62, 0.155, 1]} /></group></group>;
+};
+/** maleta: suitcase standing on its side */
+export const Maleta: React.FC<{p: V3; ry?: number}> = ({p, ry = 0}) => (<group position={p} rotation={[0, ry, 0]}>
+  <Box p={[0, 0.2, 0]} s={[0.5, 0.36, 0.16]} m={col('#7a3b22')} shadow />
+  <Box p={[0, 0.2, 0]} s={[0.52, 0.04, 0.17]} m={col('#d8b040')} />
+  <Box p={[0, 0.41, 0]} s={[0.14, 0.03, 0.04]} m={col('#3a2418')} />
+</group>);
+/** tin plate with a mound of rice (k = how much rice is left) */
+export const Plato: React.FC<{p: V3; k?: number}> = ({p, k = 1}) => (<group position={p}>
+  <Cyl p={[0, 0.01, 0]} r={0.11} h={0.02} m={col('#dfe6ea')} />
+  {k > 0.01 && <mesh geometry={G.sph} material={col('#fbfaf4')} position={[0, 0.025, 0]} scale={[0.15 * k, 0.07 * k, 0.15 * k]} />}
+</group>);
+/** small pillow on a mat (kids' bed) */
+export const Unan: React.FC<{p: V3; ry?: number; tone?: string}> = ({p, ry = 0, tone = '#f4ead6'}) => (<group position={p} rotation={[0, ry, 0]}>
+  <mesh geometry={G.sph} material={col(tone)} position={[0, 0.04, 0]} scale={[0.3, 0.09, 0.18]} castShadow />
+</group>);
+/** notice board on two posts carrying a card texture (faces +z, rotated by ry) */
+export const Board: React.FC<{p: V3; t: THREE.Texture; w?: number; h?: number; ry?: number}> = ({p, t, w = 0.8, h = 1.0, ry = 0}) => (<group position={p} rotation={[0, ry, 0]}>
+  {[-1, 1].map((s) => <Cyl key={s} p={[s * (w / 2 + 0.04), (0.55 + h) / 2, -0.02]} r={0.04} h={0.55 + h} m={col(C.wood)} />)}
+  <Box p={[0, 0.55 + h / 2, -0.03]} s={[w + 0.12, h + 0.1, 0.04]} m={col(C.woodL)} />
+  <mesh geometry={G.plane} material={toon('board' + t.uuid, {map: t})} position={[0, 0.55 + h / 2, 0.0]} scale={[w, h, 1]} />
+</group>);

@@ -163,3 +163,55 @@ export const diagramTex = () => once('diag', () => { const [c, g] = cv(512, 560)
   for (const a of [0, 2.1, 4.2]) { const x = cx + Math.cos(a) * 40, y = cy + Math.sin(a) * 36; g.beginPath(); g.moveTo(x - 18, y + 30); g.bezierCurveTo(x - 30, y + 10, x + 4, y + 4, x - 6, y - 24); g.stroke(); g.beginPath(); g.moveTo(x - 18, y - 22); g.lineTo(x - 6, y - 30); g.lineTo(x + 4, y - 16); g.stroke(); }
   g.fillStyle = INK; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `900 44px ${FONT}`; g.fillText('HANGIN = PANANGGA', cx, 58);
   return tex(c, 8); });
+
+// ---------------- Maria Labo short: story cards + props ----------------
+/** itak (bolo) blade + wooden handle, alpha cut-out. Handle on the left (anchor), blade to the right */
+export const itakTex = () => once('itak', () => { const [c, g] = cv(512, 128); g.lineJoin = g.lineCap = 'round';
+  g.beginPath(); g.moveTo(150, 52); g.lineTo(420, 40); g.quadraticCurveTo(500, 46, 496, 70); g.quadraticCurveTo(430, 96, 150, 82); g.closePath(); fillInk(g, '#c9d2da', 8);
+  g.beginPath(); g.moveTo(160, 56); g.lineTo(440, 50); g.lineWidth = 5; g.strokeStyle = 'rgba(255,255,255,.75)'; g.stroke();
+  g.beginPath(); g.roundRect(16, 50, 140, 34, 14); fillInk(g, '#6b3a1e', 8);
+  for (const x of [52, 96]) { g.beginPath(); g.arc(x, 67, 5, 0, 7); g.fillStyle = '#d8b040'; g.fill(); }
+  return tex(c, 8); });
+/** woman's silhouette in a lit window (long loose hair), alpha */
+export const silhouetteTex = () => once('silh', () => { const [c, g] = cv(256, 256);
+  g.fillStyle = '#ffb054'; g.fillRect(0, 0, 256, 256);
+  const gr = g.createRadialGradient(128, 110, 10, 128, 128, 180); gr.addColorStop(0, 'rgba(255,230,160,.9)'); gr.addColorStop(1, 'rgba(160,60,20,.6)'); g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
+  g.fillStyle = '#140c12'; g.beginPath(); g.ellipse(128, 100, 40, 46, 0, 0, 7); g.fill();
+  g.beginPath(); g.moveTo(82, 96); g.bezierCurveTo(70, 170, 60, 210, 40, 256); g.lineTo(216, 256); g.bezierCurveTo(196, 210, 186, 170, 174, 96); g.closePath(); g.fill();
+  g.lineWidth = 12; g.strokeStyle = '#5a3a22'; g.strokeRect(6, 6, 244, 244); g.beginPath(); g.moveTo(128, 0); g.lineTo(128, 256); g.lineWidth = 8; g.stroke();
+  return tex(c); });
+/** boarding pass card */
+export const ticketTex = () => once('ticket', () => { const [c, g] = cv(768, 360);
+  g.beginPath(); g.roundRect(10, 10, 748, 340, 28); fillInk(g, '#fbf3e0', 12);
+  g.fillStyle = '#2f6f73'; g.beginPath(); g.roundRect(16, 16, 736, 86, [22, 22, 0, 0]); g.fill();
+  g.fillStyle = '#fff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = `900 48px ${FONT}`; g.fillText('BOARDING PASS', 44, 60);
+  g.fillStyle = INK; g.font = `900 76px ${FONT}`; g.fillText('MANILA', 44, 170); g.textAlign = 'right'; g.fillText('ABROAD', 724, 170);
+  g.textAlign = 'center'; g.font = `900 64px ${FONT}`; g.fillStyle = '#d0532f'; g.fillText('✈', 384, 168);
+  g.textAlign = 'left'; g.fillStyle = 'rgba(36,23,38,.75)'; g.font = `900 40px ${FONT}`; g.fillText('MARIA  •  CAREGIVER', 44, 262);
+  g.setLineDash([14, 12]); g.lineWidth = 5; g.strokeStyle = 'rgba(36,23,38,.5)'; g.beginPath(); g.moveTo(580, 220); g.lineTo(580, 340); g.stroke(); g.setLineDash([]);
+  for (let x = 610; x < 730; x += 12) { g.fillStyle = INK; g.fillRect(x, 236, (x * 7) % 3 + 3, 80); }
+  return tex(c, 8); });
+/** map of the Philippines (simplified) with pins; step 0 = map, 1 = Iloilo -> Capiz arrow, 2 = + Capiz -> Davao arrow, 3 = + "?" */
+export const mapTex = (step: number) => once('map' + step, () => { const [c, g] = cv(640, 800); g.lineJoin = g.lineCap = 'round';
+  g.beginPath(); g.roundRect(8, 8, 624, 784, 26); fillInk(g, '#9fd0e0', 12);
+  g.fillStyle = 'rgba(255,255,255,.25)'; for (let y = 40; y < 780; y += 46) { g.fillRect(30, y, 580, 3); }
+  const land = (pts: number[][]) => { g.beginPath(); g.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length]; g.quadraticCurveTo(a[0], a[1], (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); } g.closePath(); fillInk(g, '#a8c870', 8); };
+  land([[250, 60], [300, 70], [320, 150], [300, 230], [340, 280], [400, 300], [380, 340], [320, 330], [280, 300], [240, 250], [230, 160]]);   // Luzon
+  land([[220, 410], [280, 400], [300, 440], [270, 480], [220, 470]]);             // Panay
+  land([[320, 420], [350, 410], [360, 480], [330, 500]]);                          // Negros/Cebu
+  land([[400, 400], [440, 390], [450, 440], [410, 450]]);                          // Leyte/Samar
+  land([[300, 560], [420, 540], [520, 580], [540, 660], [470, 720], [380, 700], [320, 640]]);   // Mindanao
+  const pin = (x: number, y: number, t: string, col: string, right = true) => { g.beginPath(); g.moveTo(x, y); g.bezierCurveTo(x - 22, y - 24, x - 18, y - 48, x, y - 48); g.bezierCurveTo(x + 18, y - 48, x + 22, y - 24, x, y); fillInk(g, col, 6);
+    g.beginPath(); g.arc(x, y - 32, 7, 0, 7); g.fillStyle = '#fff'; g.fill();
+    g.font = `900 34px ${FONT}`; g.textAlign = right ? 'left' : 'right'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = '#fbf3e0'; g.strokeText(t, x + (right ? 18 : -18), y - 30); g.fillStyle = INK; g.fillText(t, x + (right ? 18 : -18), y - 30); };
+  const arrow = (a: number[], b: number[], m: number[]) => { g.beginPath(); g.moveTo(a[0], a[1]); g.quadraticCurveTo(m[0], m[1], b[0], b[1]); g.lineWidth = 24; g.strokeStyle = INK; g.stroke(); g.lineWidth = 14; g.strokeStyle = '#d0532f'; g.stroke();
+    const an = Math.atan2(b[1] - m[1], b[0] - m[0]); g.beginPath(); g.moveTo(b[0], b[1]); g.lineTo(b[0] - 48 * Math.cos(an - 0.5), b[1] - 48 * Math.sin(an - 0.5)); g.lineTo(b[0] - 48 * Math.cos(an + 0.5), b[1] - 48 * Math.sin(an + 0.5)); g.closePath(); fillInk(g, '#d0532f', 5); };
+  if (step >= 1) arrow([150, 520], [250, 380], [90, 420]);
+  if (step >= 2) arrow([300, 380], [500, 610], [560, 400]);
+  pin(240, 476, 'ILOILO', '#2f6f73', false); pin(266, 410, 'CAPIZ', '#f2b234'); pin(462, 660, 'DAVAO', '#b2391f');
+  if (step >= 3) { g.font = `900 150px ${FONT}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 16; g.strokeStyle = INK; g.strokeText('?', 520, 200); g.fillStyle = '#fbf3e0'; g.fillText('?', 520, 200); }
+  g.fillStyle = INK; g.font = `900 46px ${FONT}`; g.textAlign = 'center'; g.fillText('SAAN SI MARIA?', 320, 754);
+  return tex(c, 8); });
+/** soft grey-white steam puff (alpha) */
+export const steamTex = () => once('steam', () => { const [c, g] = cv(128, 128), gr = g.createRadialGradient(64, 64, 4, 64, 64, 62);
+  gr.addColorStop(0, 'rgba(250,250,250,.85)'); gr.addColorStop(0.6, 'rgba(235,235,240,.45)'); gr.addColorStop(1, 'rgba(230,230,240,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return tex(c); });

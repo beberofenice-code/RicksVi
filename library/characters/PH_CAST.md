@@ -15,3 +15,11 @@ outlines, ball heads, stick limbs. Skin follows the video's `SKIN` setting (see 
 
 Pairs well with: the barrio kit (nipa hut interior, stilt huts, palms, river, batya, clothesline).
 Actions added for them: `cradle`, `reach`, `laugh` (plus all kit actions).
+
+## Added for "Maria Labo" (03_maria_labo)
+| who | role idea | look | skin |
+|---|---|---|---|
+| maria | OFW mother leaving (caregiver) | bun, white caregiver dress | kayumanggi #a8714a |
+| mariah | the same mother back home, changed | long loose black hair, dark plum dress | kayumanggi #a8714a |
+| marias | the same, after the bolo | as mariah + stitched scar on the left cheek (`scar: true`) | kayumanggi #a8714a |
+| anak1 / anak2 | her son / daughter | kid proportions, brown skin, no hat | #a8714a / #b07a50 |

@@ -40,7 +40,8 @@ const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
   | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker'   // + 7 added for the free kit (20 total)
-  | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang';                          // Philippine barrio cast (Fe del Mundo short)
+  | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang'                           // Philippine barrio cast (Fe del Mundo short)
+  | 'maria' | 'mariah' | 'marias' | 'anak1' | 'anak2';                             // Maria Labo short: caregiver / at home / scarred + her two kids
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri';
@@ -49,7 +50,8 @@ export type Look = {
   skin: string; hair: string; hairStyle: HairStyle; hat?: HatKind; hatCol?: string; hatBand?: string;
   outfit: Outfit; main: string; second: string; accent: string; pants?: string; apron?: boolean; dots?: string; lace?: boolean;
   glasses?: boolean; mustache?: boolean; bigArms?: boolean; scale?: number; headK?: number; wide?: number; shoe?: string;
-  coat?: boolean; skirt?: string; skirtStripe?: string; noTie?: boolean;   // doctor's coat over the dress / patadyong skirt / camisa without bow tie
+  coat?: boolean; skirt?: string; skirtStripe?: string; noTie?: boolean;
+  scar?: boolean;   // diagonal stitched scar across the left cheek (accTex)   // doctor's coat over the dress / patadyong skirt / camisa without bow tie
 };
 // 1930s Oklahoma cast, palette kept to the set's oranges / teals / creams
 export const LOOKS: Record<Who, Look> = {
@@ -80,6 +82,11 @@ export const LOOKS: Record<Who, Look> = {
   nanay: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'bun', outfit: 'dress', main: '#f4ead6', second: '#fbf3e0', accent: '#b2391f', skirt: '#b2391f', skirtStripe: '#f2b234', scale: 0.97, shoe: '#6b5240'},
   lolo: {skin: '#9a6640', hair: '#e6e2dc', hairStyle: 'part', hat: 'salakot', hatCol: '#c8955a', hatBand: '#7a4a22', outfit: 'vest', main: '#f1e8d4', second: '#f1e8d4', accent: '#f1e8d4', pants: '#3d4a66', noTie: true, scale: 0.96, shoe: '#4a2418'},
   aling: {skin: '#efcfae', hair: '#4a4450', hairStyle: 'bun', outfit: 'dress', main: '#f2e3c0', second: '#fbf3e0', accent: '#2f6f73', lace: true, skirt: '#2f6f73', skirtStripe: '#d0532f', scale: 0.95, shoe: '#4a2418'},
+  maria: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'bun', outfit: 'dress', main: '#f4f1ea', second: '#f6f3ec', accent: '#3f9a8c', scale: 0.97, shoe: '#f4f1ea'},
+  mariah: {skin: '#a8714a', hair: '#141016', hairStyle: 'wave', outfit: 'dress', main: '#5a3a5a', second: '#e8dcc8', accent: '#3a2030', scale: 0.97, shoe: '#3a2620'},
+  marias: {skin: '#a8714a', hair: '#141016', hairStyle: 'wave', outfit: 'dress', main: '#5a3a5a', second: '#e8dcc8', accent: '#3a2030', scale: 0.97, shoe: '#3a2620', scar: true},
+  anak1: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'kid', outfit: 'kid', main: '#d0532f', second: '#4a6a9a', accent: '#7a3b22', scale: 0.62, headK: 1.12, shoe: '#3a2620'},
+  anak2: {skin: '#b07a50', hair: '#1e1612', hairStyle: 'bob', outfit: 'kid', main: '#f2b234', second: '#3f9a8c', accent: '#b2391f', scale: 0.58, headK: 1.12, shoe: '#7a3b22'},
   mang: {skin: '#87573a', hair: '#1e1612', hairStyle: 'part', hat: 'buri', hatCol: '#e2c27a', hatBand: '#8a5a32', outfit: 'vest', main: '#5b7fb5', second: '#5b7fb5', accent: '#5b7fb5', pants: '#6b5240', noTie: true, bigArms: true, wide: 1.12, shoe: '#3a2620'},
 };
 
@@ -114,6 +121,11 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   nanay:      {w: 1.0, h: 0.99, jaw: -0.05, sq: 2.0, sk: -0.03, lean: 0.016, tilt: 0.0},
   lolo:       {w: 1.02, h: 0.96, jaw: 0.1, sq: 2.15, sk: -0.03, lean: 0.03, tilt: -0.08},    // soft, leans forward, salakot askew
   aling:      {w: 1.02, h: 0.96, jaw: 0.14, sq: 2.05, sk: -0.02, lean: 0.02, tilt: 0.0},     // soft pear
+  maria:      {w: 1.0, h: 0.99, jaw: -0.05, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
+  mariah:     {w: 0.99, h: 1.0, jaw: -0.07, sq: 2.0, sk: -0.03, lean: 0.02, tilt: 0.0},
+  marias:     {w: 0.99, h: 1.0, jaw: -0.07, sq: 2.0, sk: -0.03, lean: 0.02, tilt: 0.0},
+  anak1:      {w: 1.02, h: 0.97, jaw: 0.04, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
+  anak2:      {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: -0.03, lean: 0.0, tilt: 0.0},
   mang:       {w: 1.05, h: 0.97, jaw: 0.13, sq: 2.45, sk: 0.03, lean: 0.0, tilt: 0.1},       // wide square jaw, farmer
 };
 type Pt = [number, number];
@@ -793,6 +805,8 @@ export function accTex(who: Who): PartTex {
     g.fillStyle = 'rgba(232,110,100,.14)'; for (const s of [-1, 1]) { g.beginPath(); ell(g, s * 0.128, 0.058, 0.03, 0.018); g.fill(); }
     if (L.mustache) { const P = () => { g.moveTo(0, 0.045); g.bezierCurveTo(-0.02, 0.03, -0.065, 0.03, -0.07, 0.065); g.quadraticCurveTo(-0.035, 0.062, 0, 0.07); g.quadraticCurveTo(0.035, 0.062, 0.07, 0.065); g.bezierCurveTo(0.065, 0.03, 0.02, 0.03, 0, 0.045); g.closePath(); };
       g.beginPath(); P(); fillInk(g, L.hair === '#dedbe4' ? '#bfbac6' : L.hair, 0.007); }
+    if (L.scar) { brush(g, [-0.17, -0.02], [-0.1, 0.03], [-0.03, 0.11], 0.004, 0.016, 0.003, '#7a2a26');
+      g.lineWidth = 0.005; g.strokeStyle = INK; for (const u of [0.25, 0.5, 0.75]) { const x = -0.17 + 0.14 * u, y = -0.02 + 0.13 * u; g.beginPath(); g.moveTo(x - 0.014, y + 0.012); g.lineTo(x + 0.014, y - 0.012); g.stroke(); } }
     if (L.glasses) { for (const s of [-1, 1]) { g.beginPath(); g.arc(s * EX, 0.006, 0.043, 0, 7); g.lineWidth = 0.0075; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(255,255,255,.12)'; g.fill(); }
       g.beginPath(); g.moveTo(-EX + 0.043, 0.001); g.quadraticCurveTo(0, -0.011, EX - 0.043, 0.001); g.lineWidth = 0.0065; g.stroke(); }
   });
