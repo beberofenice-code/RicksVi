@@ -1,0 +1,15 @@
+[hook] Alam niyo ba na totoo raw ang kwento ni Maria Labo?
+[abroad] Si Maria, isang nanay sa Visayas, nag-abroad bilang caregiver para sa dalawa niyang anak.
+[return] Pagkalipas ng tatlong taon, umuwi siya. Pero iba na siya.
+[change] Hindi na siya kumakain ng kanin. Gising siya buong gabi. Ayaw niya sa liwanag.
+[neighbors] Sabi ng mga kapitbahay: "Pagod lang 'yan." "Jet lag lang 'yan."
+[night] Isang gabi, umuwi ang asawa niya galing bukid.
+[smell] Ang bango ng niluluto sa kusina. Pero ang tahimik ng bahay.
+[kids] Tinawag niya ang mga anak. Isa. Dalawa. Walang sumagot.
+[pot] Binuksan niya ang kaldero… at doon niya naintindihan.
+[bolo] Kinuha niya ang itak, at tinaga niya sa mukha si Maria.
+[flee] Tumalon si Maria sa bintana at naglaho sa dilim.
+[name] Kaya raw "Labo" ang tawag sa kanya. Sa Ilonggo, ang ibig sabihin: taga.
+[sightings] Hanggang ngayon, may nakakakita raw sa kanya. Babaeng may peklat sa mukha.
+[twist] Pero heto ang twist. Sa Iloilo, sabi nila taga-Capiz siya. Sa Capiz, sabi nila taga-Davao.
+[end] Walang makapagturo kung saan talaga nakatira si Maria Labo. At 'yan ang nakakatakot.

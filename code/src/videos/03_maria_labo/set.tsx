@@ -8,7 +8,7 @@ import {HutInterior, Papag, Dulang, Banig, Gasera, Card, Sky, Moon, Ground, Gras
 import * as PT from '../../engine/kits/barrio/paint';
 import {charPts} from '../../engine/camera/camera';
 import {X0, DULANG, GASERA, PLATO, PAPAG, UNAN1, UNAN2, DAPOG, KALDERO, HOUSE, HWIN, MALETA, BOARD, type Stage} from './stage';
-export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_maria_labo/voice.wav', bed: null};   // '03_maria_labo/voice.wav' / 'sfx.wav' after references/09
+export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_maria_labo/voice.wav', bed: '03_maria_labo/sfx.wav'};   // '03_maria_labo/voice.wav' / 'sfx.wav' after references/09
 export const useSetData = () => null;
 type P = {d: unknown; f: number; st: Stage; cam: THREE.Vector3; vel: (THREE.Vector3 | null)[]; tod: Tod};
 

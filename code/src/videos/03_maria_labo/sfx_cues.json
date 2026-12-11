@@ -1,0 +1,546 @@
+[
+ {
+  "t": 0.15,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.01,
+  "peak_db": -20.810176864540544,
+  "rms_db": null
+ },
+ {
+  "t": 1.03,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.06,
+  "peak_db": -18.871398479459728,
+  "rms_db": null
+ },
+ {
+  "t": 2.04,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.94,
+  "peak_db": -20.70322992835996,
+  "rms_db": null
+ },
+ {
+  "t": 2.85,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.98,
+  "peak_db": -17.817692743628058,
+  "rms_db": null
+ },
+ {
+  "t": 14.05,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.0,
+  "peak_db": -18.825696708574057,
+  "rms_db": null
+ },
+ {
+  "t": 15.01,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.97,
+  "peak_db": -18.642942623152038,
+  "rms_db": null
+ },
+ {
+  "t": 15.88,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.96,
+  "peak_db": -20.493661702421438,
+  "rms_db": null
+ },
+ {
+  "t": 16.69,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.97,
+  "peak_db": -18.405880379670986,
+  "rms_db": null
+ },
+ {
+  "t": 17.75,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.0,
+  "peak_db": -20.02518297999628,
+  "rms_db": null
+ },
+ {
+  "t": 22.65,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.04,
+  "peak_db": -17.60566669830979,
+  "rms_db": null
+ },
+ {
+  "t": 23.32,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.98,
+  "peak_db": -17.172599305508985,
+  "rms_db": null
+ },
+ {
+  "t": 24.03,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.02,
+  "peak_db": -19.463785080854702,
+  "rms_db": null
+ },
+ {
+  "t": 24.91,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.98,
+  "peak_db": -19.078741035149005,
+  "rms_db": null
+ },
+ {
+  "t": 25.97,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.98,
+  "peak_db": -23.717997168016222,
+  "rms_db": null
+ },
+ {
+  "t": 27.1,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.95,
+  "peak_db": -23.69681233441866,
+  "rms_db": null
+ },
+ {
+  "t": 28.55,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.96,
+  "peak_db": -24.430914899129004,
+  "rms_db": null
+ },
+ {
+  "t": 30.01,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.96,
+  "peak_db": -26.575212690068973,
+  "rms_db": null
+ },
+ {
+  "t": 31.8,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.01,
+  "peak_db": -27.55740953445136,
+  "rms_db": null
+ },
+ {
+  "t": 32.92,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.96,
+  "peak_db": -26.53054376590469,
+  "rms_db": null
+ },
+ {
+  "t": 35.45,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.02,
+  "peak_db": -27.77529878251982,
+  "rms_db": null
+ },
+ {
+  "t": 37.16,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.94,
+  "peak_db": -23.0968212157833,
+  "rms_db": null
+ },
+ {
+  "t": 38.4,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.06,
+  "peak_db": -27.615146476472944,
+  "rms_db": null
+ },
+ {
+  "t": 39.56,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.04,
+  "peak_db": -25.960319321915044,
+  "rms_db": null
+ },
+ {
+  "t": 40.6,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.95,
+  "peak_db": -23.66110483036139,
+  "rms_db": null
+ },
+ {
+  "t": 42.31,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.0,
+  "peak_db": -26.11105380293909,
+  "rms_db": null
+ },
+ {
+  "t": 43.83,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.98,
+  "peak_db": -25.021748807990146,
+  "rms_db": null
+ },
+ {
+  "t": 45.58,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.97,
+  "peak_db": -25.464865920271702,
+  "rms_db": null
+ },
+ {
+  "t": 46.77,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.0,
+  "peak_db": -26.49456569412925,
+  "rms_db": null
+ },
+ {
+  "t": 48.21,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.99,
+  "peak_db": -27.942712568178905,
+  "rms_db": null
+ },
+ {
+  "t": 49.23,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.05,
+  "peak_db": -24.921010293468715,
+  "rms_db": null
+ },
+ {
+  "t": 50.73,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.02,
+  "peak_db": -25.66874785151646,
+  "rms_db": null
+ },
+ {
+  "t": 52.29,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.05,
+  "peak_db": -24.309828553739827,
+  "rms_db": null
+ },
+ {
+  "t": 59.81,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.0,
+  "peak_db": -17.183472098068712,
+  "rms_db": null
+ },
+ {
+  "t": 60.69,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.02,
+  "peak_db": -20.399873071259968,
+  "rms_db": null
+ },
+ {
+  "t": 61.44,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.01,
+  "peak_db": -19.021892470712316,
+  "rms_db": null
+ },
+ {
+  "t": 62.41,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.97,
+  "peak_db": -21.86539397495335,
+  "rms_db": null
+ },
+ {
+  "t": 63.13,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.03,
+  "peak_db": -20.887310786034046,
+  "rms_db": null
+ },
+ {
+  "t": 63.79,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.05,
+  "peak_db": -19.823828397335895,
+  "rms_db": null
+ },
+ {
+  "t": 64.51,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.01,
+  "peak_db": -20.331231747756622,
+  "rms_db": null
+ },
+ {
+  "t": 12.08,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.98,
+  "peak_db": -26.322863069774257,
+  "rms_db": null
+ },
+ {
+  "t": 13.51,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.05,
+  "peak_db": -25.19559126285911,
+  "rms_db": null
+ },
+ {
+  "t": 25.54,
+  "sound": "boiling-pot.mp3",
+  "tag": "pot bubbling",
+  "len": 8.74,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 34.28,
+  "sound": "boiling-pot.mp3",
+  "tag": "pot bubbling near",
+  "len": 6.64,
+  "peak_db": null,
+  "rms_db": -29
+ },
+ {
+  "t": 40.92,
+  "sound": "cold-wind.mp3",
+  "tag": "cold wind",
+  "len": 12.46,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 59.66,
+  "sound": "cold-wind.mp3",
+  "tag": "cold wind end",
+  "len": 5.09,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 0.1,
+  "sound": "dog-howl.mp3",
+  "tag": "hook howl",
+  "len": 3.0,
+  "peak_db": -13,
+  "rms_db": null
+ },
+ {
+  "t": 3.47,
+  "sound": "rooster-crowing.mp3",
+  "tag": "abroad morning",
+  "len": 4.76,
+  "peak_db": -15,
+  "rms_db": null
+ },
+ {
+  "t": 5.97,
+  "sound": "page-turn.mp3",
+  "tag": "ticket",
+  "len": 1.98,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 12.46,
+  "sound": "heartbeat.mp3",
+  "tag": "iba thump",
+  "len": 0.7,
+  "peak_db": -13,
+  "rms_db": null
+ },
+ {
+  "t": 22.6,
+  "sound": "dog-howl.mp3",
+  "tag": "night howl",
+  "len": 2.6,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 25.29,
+  "sound": "door-creak.mp3",
+  "tag": "door creak",
+  "len": 1.4,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 25.64,
+  "sound": "footsteps-wood.mp3",
+  "tag": "steps in",
+  "len": 1.05,
+  "peak_db": -8,
+  "rms_db": null
+ },
+ {
+  "t": 31.3,
+  "sound": "heartbeat.mp3",
+  "tag": "heart isa",
+  "len": 1.6,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 32.94,
+  "sound": "heartbeat.mp3",
+  "tag": "heart walang",
+  "len": 1.75,
+  "peak_db": -13,
+  "rms_db": null
+ },
+ {
+  "t": 34.85,
+  "sound": "pot-lid.mp3",
+  "tag": "lid lifts",
+  "len": 0.9,
+  "peak_db": -3,
+  "rms_db": null
+ },
+ {
+  "t": 36.56,
+  "sound": "heartbeat.mp3",
+  "tag": "heart naintindihan",
+  "len": 1.6,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 38.32,
+  "sound": "whoosh.mp3",
+  "tag": "grab bolo",
+  "len": 0.9,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 39.1,
+  "sound": "whoosh.mp3",
+  "tag": "swing",
+  "len": 2.52,
+  "peak_db": -13,
+  "rms_db": null
+ },
+ {
+  "t": 39.12,
+  "sound": "impact-bass-1.mp3",
+  "tag": "flash hit",
+  "len": 0.78,
+  "peak_db": -8,
+  "rms_db": null
+ },
+ {
+  "t": 40.97,
+  "sound": "whoosh.mp3",
+  "tag": "jump window",
+  "len": 3.16,
+  "peak_db": -11,
+  "rms_db": null
+ },
+ {
+  "t": 43.18,
+  "sound": "dog-howl.mp3",
+  "tag": "dark howl",
+  "len": 3.0,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 48.1,
+  "sound": "impact-bass-1.mp3",
+  "tag": "taga hit",
+  "len": 0.78,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 51.74,
+  "sound": "dog-howl.mp3",
+  "tag": "far howl",
+  "len": 2.6,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 53.13,
+  "sound": "whoosh.mp3",
+  "tag": "to day map",
+  "len": 3.16,
+  "peak_db": -11,
+  "rms_db": null
+ },
+ {
+  "t": 55.89,
+  "sound": "page-turn.mp3",
+  "tag": "arrow 1",
+  "len": 1.98,
+  "peak_db": -1,
+  "rms_db": null
+ },
+ {
+  "t": 58.69,
+  "sound": "page-turn.mp3",
+  "tag": "arrow 2",
+  "len": 1.8,
+  "peak_db": -3,
+  "rms_db": null
+ },
+ {
+  "t": 62.82,
+  "sound": "heartbeat.mp3",
+  "tag": "end heart",
+  "len": 0.7,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 63.77,
+  "sound": "impact-bass-1.mp3",
+  "tag": "silhouette hit",
+  "len": 0.78,
+  "peak_db": -8,
+  "rms_db": null
+ }
+]
