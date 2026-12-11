@@ -81,7 +81,7 @@ export function stage(f: number): Stage {
     case 'smell': {                                                           // hut: steaming pot, the house is silent
       st.loc = 'hut'; st.lamp = 0.5; st.steam = 1;
       const pe = W('smell', 'pero');
-      const w = walk(lf, [-2.3, 0, 0.35], [-1.1, 0, 0.45], 0, 36);
+      const w = walk(lf, [-1.95, 0, 0.35], [-1.1, 0, 0.45], 0, 30);
       Pp.push(P('mang', w.p, {...(w.moving ? {act: 'walk' as const, expr: 'happy' as const, lf} : seq(lf, [[0, 'idle', 'happy'], [pe, 'lookSide', 'worried']])), gaze: lf < pe ? [KALDERO[0], 0.6, KALDERO[2]] : [PAPAG[0], 0.6, PAPAG[2]]}));
       break; }
     case 'kids': {                                                            // he calls; the kids' pillows are empty

@@ -36,11 +36,11 @@ export const TAKES: Take[] = [
     K(T('night', 'galing'), ['mang', 'prop:smoke'], 'WS', 5, -4, 42, {move: 'arc', dur: 1.0})]},
   {name: 'smell', why: 'cut: inside; the steaming pot, then he turns to the silent room', keys: [
     K(R.smell, ['mang', 'prop:kitchen'], 'MS', 10, 10, 40),
-    K(T('smell', 'kusina'), 'prop:kaldero', 'MCU', 10, 18, 36, {move: 'arc', dur: 0.8, push: 1.06}),
+    K(T('smell', 'kusina'), 'prop:kaldero', 'MCU', 0, 34, 36, {move: 'arc', dur: 0.8, push: 1.06}),
     K(T('smell', 'tahimik'), 'mang', 'MCU', -10, 4, 36, {move: 'arc', dur: 0.8})]},
   {name: 'kids', why: 'he calls; the camera visits the empty pillows on "isa" / "dalawa"', keys: [
     K(R.kids, ['mang', 'prop:papag'], 'MS', 10, 10, 38),
-    K(T('kids', 'isa'), 'prop:unan1', 'MCU', 10, 22, 34, {move: 'arc', dur: 0.5}),
+    K(T('kids', 'isa'), 'prop:unan1', 'MCU', 35, 22, 34, {move: 'arc', dur: 0.5}),
     K(T('kids', 'dalawa'), 'prop:unan2', 'MCU', -10, 22, 34, {move: 'pan', dur: 0.4}),
     K(T('kids', 'walang'), 'mang', 'MCU', 0, 2, 36, {move: 'arc', dur: 0.7})]},
   {name: 'pot', why: 'slow push on the pot; the lid lifts, only steam; cut to his face on "naintindihan"', keys: [
